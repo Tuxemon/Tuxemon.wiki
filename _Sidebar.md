@@ -1,13 +1,9 @@
 # Development
 
----------------
-
 * [Roadmap](roadmap)
 * [Databases](databases)
 
 # Game
-
----------------
 
 #### Lore
 * [Creature Types](creature-types)
