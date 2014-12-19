@@ -35,7 +35,7 @@ http://docs.tuxemon.org/
 * [Techniques](techniques)
 
 #### Networking
-* [Asteria Networking](asteria-networking)
+* [Neteria Networking](neteria-networking)
 
 #  Map Editor
 
