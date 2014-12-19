@@ -1,0 +1,120 @@
+**Contents**
+* [Creating a new map](#creating-a-new-map)
+* [Setting Collision Areas](#setting-collision-areas)
+* [Actions and Conditions](#actions-and-conditions)
+
+## Introduction
+
+This tutorial will show you how you can create your own maps that can be used in Tuxemon. Tuxemon maps can all be created using the free and open source [Tiled](http://www.mapeditor.org) map editor. Once you've downloaded and installed Tiled, let's get started!
+
+## Creating a new map
+
+1. Open up [Tiled](http://www.mapeditor.org) and click on the ![New](http://www.tuxemon.org/images/wiki/tutorial/tiled-new-icon.png) icon to create a new map. Select **"Orthogonal"** for the map's orientation and set the tile size to **16 x 16** pixels. Then set the map size to any size you want. For this tutorial, we're going to make a 20 x 20 sized map.
+
+    ![New Map](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial01.png)
+
+ &nbsp;
+2. Next, we need to add the tilesets that we're going to use for our map. Tilesets are images that contain all the tiles we're going to use in our map. If you want to use your own tilesets, save them under *"resources/gfx/tilesets"*. Now, to add a tileset to our map, go to **Map**-> **New Tileset...**.
+
+    ![Add Tileset](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial02.png)
+
+ &nbsp;
+3. Click **"Browse"** and select a tileset image from *"resources/gfx/tilesets"*. In this tutorial, we'll select **"floorsandwalls.png"**. Then click **"OK"** to add the tileset to our map. You can do this multiple times to add additional available tilesets to our map.
+
+    ![New Tileset](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial03.png)
+
+ &nbsp;
+4. Now our **"Tilesets"** box should populate with the tilesets we added to our map.
+
+    ![Tileset Box](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial04.png)
+
+ &nbsp;
+5. Now that we've added our tilesets, next we need to create some tile layers. Layers allow us to build our maps by placing some tiles on top of others. You can have as many layers as you want, but note that any tiles on layers **above the 3rd tile layer** are drawn **above** the player. This is useful for parts of the map where you want the player to appear behind parts of the terrain. To create a new layer, click the ![New](http://www.tuxemon.org/images/wiki/tutorial/tiled-new-icon.png) icon under the **"Layers"** box. Then select **"Add Tile Layer"**.
+
+    ![New Tile Layer](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial05.png)
+
+ &nbsp;
+6. Add two additional tile layers and name the last layer **"Above Player"**. This will let you know that any tiles you add to this layer will be drawn *above* the player.
+
+    ![Tile Layer List](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial06.png)
+
+ &nbsp;
+7. Now let's select **"Tile Layer 1"** and start making a nice little room. Click on one of the floor tiles from our tilesets and start putting down some tiles! Here's a nice little room I whipped up:
+
+    ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial07.png)
+
+ &nbsp;
+8. This looks pretty sweet! Let's save our map and test it out! Click on the **"Save"** icon and save your newly created map under *"resources/maps"*. For this tutorial, I'll save the map as *"tutorial.tmx"*.
+
+    ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial08.png)
+
+ &nbsp;
+9. Now edit the *tuxemon.cfg* configuration file located in the Tuxemon directory and set the starting map to your newly created map!
+
+    ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial09.png)
+
+ &nbsp;
+10. Now launch Tuxemon and walk around your newly created map! You'll notice that you can walk through walls...
+
+    ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial10.png)
+
+So now we've created a pretty sweet looking room, but when you walk around, you can go straight through walls! How do we stop that from happening? Well, we can stop that by...
+
+## Setting Collision Areas
+
+If you don't want the player walking through walls, you'll need to set up some collision areas on the map to define where the player can or can't go. We can create these areas with the same [Tiled](http://www.mapeditor.org) map editor we used to create the map itself. So let's start adding some collision areas!
+
+1. First, ensure that you have "Snap to grid" enabled by going to *View* -> *Snap to grid*:
+
+    ![](http://www.tuxemon.org/images/wiki/tutorial/snap-to-grid.png)
+
+ &nbsp;
+2. Collision areas are defined in an **"Object Layer"**. Click on the **"Objects"** tab and click the ![](http://www.tuxemon.org/images/wiki/tutorial/tiled-new-obj.png) icon to create a new Object Layer.
+
+    ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial11.png)
+
+ &nbsp;
+3. Name the new object layer *"Collision"*. 
+
+    ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial12.png)
+
+ &nbsp;
+4. Next, with the **"Collision"** layer selected, go to **Layer**-> **Layer Properties...**.
+
+    ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial13.png)
+
+ &nbsp;
+5. Click on the color box and change the color of the layer to a red color. This isn't strictly needed, but it will let us differentiate our collision layer from other object layers. Once you have selected the layer color, click **"OK"** to close out of the layer properties.
+
+    ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial14.png)
+
+ &nbsp;
+6. Click on the ![rectangle](http://www.tuxemon.org/images/wiki/tutorial/tiled-rect.png) icon at the top of the screen to select the rectangle tool.
+
+    ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial15.png)
+
+ &nbsp;
+7. Now draw rough rectangles around the areas that you don't want the player the be able to pass through.
+
+    ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial16.png)
+
+ &nbsp;
+8. Next, we need to go to the object properties of each of these rectangles and set their **"type"** to **"collision"** as well as position and size to a *whole number*. You can do that by right clicking each rectangle and going to **Object Properties...**:
+
+    ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial17.png)
+
+ &nbsp;
+9. Now let's set the **"type"** of this area to **"collision"** and round these coordinates and sizes to a whole number:
+
+    ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial18.png) ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial19.png)
+
+ &nbsp;
+10. Save your map and launch Tuxemon. Now you can't walk through walls anymore!
+
+    ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial20.png)
+
+So now we have a room with collision areas so our character doesn't walk whereever they please. Now to really make it a fully fledged map, we need to add...
+
+## Actions and Conditions
+
+Actions and conditions are the heart of every map. They define events that happen on the map, what maps the map connects to, etc. In this part of the tutorial, we'll go through the steps of adding a few different actions and conditions. For a more in-depth guide on how to use actions and conditions, check out the [Event Handling](map-editor-events) page.
