@@ -5,14 +5,10 @@ http://docs.tuxemon.org/
 
 # Development
 
----------------
-
 * [Roadmap](roadmap)
 * [Databases](databases)
 
 # Game
-
----------------
 
 #### Lore
 * [Creature Types](creature-types)
@@ -38,8 +34,6 @@ http://docs.tuxemon.org/
 * [Neteria Networking](neteria-networking)
 
 #  Map Editor
-
----------------
 
 Tuxemon supports maps created with [Tiled](http://www.mapeditor.org/).
 
