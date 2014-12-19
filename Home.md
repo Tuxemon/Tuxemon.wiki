@@ -1,0 +1,47 @@
+Auto-generated documentation of the Tuxemon codebase can be found here:
+http://docs.tuxemon.org/
+
+![Keyboard scrolling](http://tuxemon.org/images/tuxemon_logo_bg.png)
+
+# Development
+
+---------------
+
+* [Roadmap](roadmap)
+* [Databases](databases)
+
+# Game
+
+---------------
+
+#### Lore
+* [Creature Types](creature-types)
+
+#### What can I create, and how?
+* [Maps](creating-maps) - the world the player walks around in
+* [Quests/Events](map-editor-events) - the events and stories that take place in the game
+* [Tilesets](creating-tilesets) - the tiles used to create maps
+* [Creatures](creating-creatures)
+* [Items](creating-items)
+* [Techniques](creating-techniques)
+* [Art](graphics-sizes)
+* [Music](creating-music)
+* [Writing](create-writing)
+* [Artificial Intelligence](creating-ais) - how to create and modify AI behavior
+* [Code Contributions](contributing-code)
+
+#### World
+* [Items](items)
+* [Techniques](techniques)
+
+#### Networking
+* [Asteria Networking](asteria-networking)
+
+#  Map Editor
+
+---------------
+
+Tuxemon supports maps created with [Tiled](http://www.mapeditor.org/).
+
+* [Tutorial: Creating your own maps](creating-maps)
+* [Event Handling](map-editor-events)
