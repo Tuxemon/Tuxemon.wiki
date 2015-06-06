@@ -17,15 +17,14 @@ The *encounter* directory contains details about random encounters that you can 
 #### **Technique**
 The *technique* folder contains details about individual techniques that Tuxemon monsters can use.
 
-* [Technique Database](technique-table)
+* [Technique Data](technique-data)
 
 #### **NPC**
 The npc database contains details about in-game NPCs. They contain data about what monsters an NPC has in their party and what moves those monsters have.
 
-* [NPC Table](npc-table)
-* [NPC Monsters Table](npc-monsters)
+* [NPC Data](npc-data)
 
 #### **Item**
 The item database contains details about all the items in the game.
 
-* [Item Database](item-table)
+* [Item Data](item-data)
