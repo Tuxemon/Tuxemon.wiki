@@ -1,7 +1,6 @@
 **Contents**
 * [Creating Items](#creating-items)
 * [Creating Item Graphics](#creature-item-graphics)
-* [Adding your item to the item database](#adding-your-item-to-the-item-database)
 * [Using your item in Tuxemon](#using-your-item-in-tuxemon)
 
 # Creating Items
