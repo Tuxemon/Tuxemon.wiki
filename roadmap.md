@@ -2,31 +2,31 @@
 
 ## Version 0.3 Goals
 
-- #4 ~~Implement Random Encounters~~
-- #5 In-combat and out-of-combat creature switching
-- #6 Battle animations
-- #7 Creature catching system
-- #8 Creature storage system
-- #10 Creature experience system
-- #9 Creature Pages
-- #11 Saving/Loading
-- #12 Out-of-combat techniques
-- #13 Smarter AI
-- #14 NPC wandering/pathfinding
+- ~~Implement Random Encounters~~
+- In-combat and out-of-combat creature switching
+- ~~Battle animations~~
+- Creature catching system
+- Creature experience system
+- Out-of-combat techniques
+- NPC wandering/pathfinding
 - ~~Create player sprites~~
-- Create NPC sprites
+- ~~Create NPC sprites~~
 - ~~Create starting room tilesets~~
-- Create starting creature sprites
-- Create item sprites
+- ~~Create starting creature sprites~~
+- ~~Create item sprites~~
 
 ## Version 0.4 Goals
 
+- Saving/Loading
+- Creature storage system
+- Creature Pages
 - Add single-player campaign
 - Community map repository
 - Working Android port
 
 ## Version 0.5 Goals
 
+- Smarter AI
 - Polished mobile controller
-- #17 Creature Breeding/Fusion
-- #16 Online multiplayer
+- Creature Breeding/Fusion
+- Online multiplayer
