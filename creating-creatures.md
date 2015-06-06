@@ -14,7 +14,7 @@ When creating content, you might want to create a cool new creature. This page w
 
 --------------------
 
-Creatures in Tuxemon can have up to **two types**. Consider looking at the [creature types page](creature-types) for the current list of available types. If your creature doesn't fall into one of these types, you may want to propose a new type to be included in the game either on the [Tuxemon subreddit](http://www.reddit.com/r/tuxemon) or [emailing us](mailto:info@tuxemon.org) directly.
+Creatures in Tuxemon can have up to **two types**. Consider looking at the [creature types page](creature-types) for the current list of available types. If your creature doesn't fall into one of these types, you may want to propose a new type to be included in the game on the [Tuxemon Ideas Forum](http://forum.tuxemon.org/viewforum.php?id=9), the [Tuxemon subreddit](http://www.reddit.com/r/tuxemon), or [emailing us](mailto:info@tuxemon.org) directly.
 
 Once you have decided on the type(s) of your creature, consider what the creature might morph into, what [techniques](techniques) your creature might learn, and at what level it will learn them.
 
@@ -47,22 +47,8 @@ All creature sprites should be PNG images placed under `resources/gfx/sprites/ba
 
 -------------------------------
 
-After creating your creature's sprites, you'll need to add your creature to the [monsters database](monster-table). This database contains all of the details of each monster available in the game. You can access this database by using a SQLite management utility (like [sqliteman](http://sourceforge.net/projects/sqliteman/)) and opening up the `resources/db/monster.db` database. Here you will specify your monster's name, and stats.
+After creating your creature's sprites, you'll need to add your creature's details to the [monsters directory](monster-table). You can do this by creating a simple text file under `resources/db/monster` that ends in ".json". Monsters' details are defined in [JSON format](http://en.wikipedia.org/wiki/JSON) and contain everything about the monster, including stats, name, descriptions, techniques they learn, etc. The simplest way to do this is to copy an existing monster file and edit it to your liking.
 
-![Screenshot from 2014-08-28 18:19:05](https://git.tuxemon.org:3000/uploads/tuxemon/tuxemon/61997d0ead/Screenshot_from_2014-08-28_18_19_05.png)
-
-After adding your monster's details to the [monster table](monster-table), you'll need to add your monster's sprite graphics locations in the [sprite table](sprite-table) in the `resources/db/monster.db` database. The **"monster_id"** should be the id of your monster that you created in the [monster table](monster-table).
-
-![Screenshot from 2014-08-28 18:20:17](https://git.tuxemon.org:3000/uploads/tuxemon/tuxemon/0d479b4183/Screenshot_from_2014-08-28_18_20_17.png)
-
-
-# Adding techniques to your monster
-
--------------------------------
-
-Once you have added your creature to the monster database, now you can specify what techniques your monster will learn and at what level they will learn them at. To add the techniques your monster will learn, open up the same `resources/db/monster.db` database using a SQLite management utility and add entries to the [moveset table](moveset-table). The **"monster_id"** should be the same id that you used for your monster in the [monster table](monster-table). The **"technique_id"** should be the id of the technique you'd like your monster to learn from the [technique table](technique-table).
-
-![Screenshot from 2014-08-28 18:21:58](https://git.tuxemon.org:3000/uploads/tuxemon/tuxemon/2eb2972862/Screenshot_from_2014-08-28_18_21_58.png)
 
 # Using your creature in Tuxemon
 
