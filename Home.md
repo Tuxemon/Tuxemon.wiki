@@ -6,7 +6,7 @@ http://docs.tuxemon.org/
 # Development
 
 * [Roadmap](roadmap)
-* [Databases](databases)
+* [Game Data](Game-Data)
 
 # Game
 
