@@ -48,6 +48,7 @@ Here is a list of currently implemented conditions:
 | npc_exists | npc_name | Check to see if an NPC exists on the current map with *npc_name*.
 | facing_npc | npc_name | Check to see if the player is facing an NPC with the name *npc_name*.
 | party_size | check,party_size | Perform a check on the player's party size. The "check" parameter can be: "equals", "less_than", or "greater_than".
+| music_playing | music_file | Check to see if the specified music file is currently playing.
 
 
  &nbsp;
@@ -84,5 +85,4 @@ Here is a list of currently supported actions. New event actions can be created 
 | start_battle | npc_id  | Start a battle with an NPC defined in the npc.db database.
 | add_monster | monster_name | Add the specified monster to the player's party.
 | random_encounter | encounter_id | Randomly start a battle based on the encounter group looked up via the encounter_id. In most circumstances you will pair this action with the "player_at" and "player_moved" conditions.
-
-
+| play_map_animation | animation_name,duration,loop,pos_x,pos_y | Plays an animation on the map. "pos_x,pos_y" can also be "player" if you want to draw the animation at the player's location. Loop can be either "loop" or "noloop".
