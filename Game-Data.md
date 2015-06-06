@@ -8,7 +8,6 @@ Tuxemon uses JSON to store details about monsters, techniques, encounters, etc.,
 The *monster* directory contains data about individual Tuxemon monsters, their stats, what moves they can learn, what images are associated with them, and where they can be encountered.
 
 * [Monster Data](monster-data)
-* [Moveset Data](moveset-data)
 
 #### **Encounter**
 The *encounter* folder contains details about random encounters that you can specify in custom maps. An encounter group includes the monsters you can encounter as well as their level range and encounter rate.
