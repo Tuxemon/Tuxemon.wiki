@@ -7,6 +7,14 @@
 
 This tutorial will show you how you can create your own maps that can be used in Tuxemon. Tuxemon maps can all be created using the free and open source [Tiled](http://www.mapeditor.org) map editor. Once you've downloaded and installed Tiled, let's get started!
 
+## Tile Layers
+
+Tiles are drawn in-game in the following way:
+
+* **Layers 1-3**: Tile is drawn below the player completely.
+* **Layer 4**: Bottom-half of the sprite is drawn below tile, but top-half is drawn above tile.
+* **Layer 5 and up**: Tile is drawn above the player completely.
+
 ## Creating a new map
 
 1. Open up [Tiled](http://www.mapeditor.org) and click on the ![New](http://www.tuxemon.org/images/wiki/tutorial/tiled-new-icon.png) icon to create a new map. Select **"Orthogonal"** for the map's orientation and set the tile size to **16 x 16** pixels. Then set the map size to any size you want. For this tutorial, we're going to make a 20 x 20 sized map.
