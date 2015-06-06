@@ -10,9 +10,9 @@ The *monster* directory contains data about individual Tuxemon monsters, their s
 * [Monster Data](monster-data)
 
 #### **Encounter**
-The *encounter* folder contains details about random encounters that you can specify in custom maps. An encounter group includes the monsters you can encounter as well as their level range and encounter rate.
+The *encounter* directory contains details about random encounters that you can specify in custom maps. An encounter group includes the monsters you can encounter as well as their level range and encounter rate.
 
-* [Encounter Database](encounter-table)
+* [Encounter Data](encounter-data)
 
 #### **Technique**
 The *technique* folder contains details about individual techniques that Tuxemon monsters can use.
