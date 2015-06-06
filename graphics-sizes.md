@@ -1,12 +1,5 @@
 This page describes the sizes of the various graphical assets used in Tuxemon. If you want to create graphical assets for Tuxemon, adhere to the sizes listed on this page and submit your work to us! Graphical assets are all located under `resources/`. All sizes listed here are listed in pixels (width x height).
 
-# Color Palette
-In order to maintain a consistent look and feel for all Tuxemon art assets, try and use colors from the [ItsBobberson color palette](https://github.com/ItsBobberson/ColorPalette):
-
-![colors](https://raw.githubusercontent.com/ItsBobberson/ColorPalette/master/v2/PalletDisplay4X.png)
-
-You can also download the palette as a GIMP Palette File to import into GIMP [here](https://github.com/ItsBobberson/ColorPalette/blob/master/v2/ItsBobbersonPalette_v2.gpl).
-
 # Monster Sprites
 You can view a very good spriting tutorial [here](http://the-godlings-rapture.deviantart.com/art/Spriting-Fakemon-Tutorial-V-3-280927794) for pointers on creating monster sprites.
 
