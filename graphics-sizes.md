@@ -18,7 +18,7 @@ Menu Sprite: 24 x 24
 
 Menu sprites are two frames of animation in *separate* PNG files.
 
-![Menu Sprite](http://placehold.it/24x24) ![Menu Tuxemon Sprite 1](http://tuxemon.org/images/wiki/gfx/sprites/battle/bulbatux-menu.gif) ![Menu Tuxemon Sprite 1](http://tuxemon.org/images/wiki/gfx/sprites/battle/bulbatux-menu01.png) ![Menu Tuxemon Sprite 2](http://tuxemon.org/images/wiki/gfx/sprites/battle/bulbatux-menu01.png)
+![Menu Sprite](http://placehold.it/24x24) 
 
 
 # Status Icons
