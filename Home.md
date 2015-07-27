@@ -1,3 +1,5 @@
+![build-status](https://travis-ci.org/Tuxemon/Tuxemon.svg?branch=master)
+
 Auto-generated documentation of the Tuxemon codebase can be found here:
 http://docs.tuxemon.org/
 
