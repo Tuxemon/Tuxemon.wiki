@@ -12,7 +12,7 @@ There are two components to an event: **conditions** and **actions**. A **condit
 Try loading an existing map under `resources/maps` in [Tiled map editor](http://www.mapeditor.org/) and see how existing events are set up as an example. Looking at existing maps is a great way to get started.
 
 # Creating an event
-Events are defined in an **"Object Layer"**. Click on the **"Objects"** tab and click the ![](http://www.tuxemon.org/images/wiki/tutorial/tiled-new-obj.png) icon to create a new Object Layer. Try and create an object layer called "Conditions" and an object layer called "Actions".
+Events are defined in an **"Object Layer"**. Click on the **"Objects"** tab and click the ![](http://www.tuxemon.org/images/wiki/tutorial/tiled-new-obj.png) icon to create a new Object Layer and name it "Events".
 
 ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial11.png)
 
