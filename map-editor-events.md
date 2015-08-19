@@ -7,12 +7,12 @@
 # Introduction
 Quests and dialog in-game are created through Tuxemon's event system. All events in the Tuxemon event system are stored as objects in each individual map file using a TMX map editor like the free and open source [Tiled map editor](http://www.mapeditor.org/). This way it is possible to quickly and easily add new events such as dialog, trainer battles, etc. to each map.
 
-There are two components to an event: **event conditions** and **event actions**. An **event condition** is a certain condition or set of conditions such as *"player at location"* that must be true in order to execute an action or group of actions. An **event action** is an action such as *"display dialog"* that will be executed in the event that all of its conditions are true.
+There are two components to an event: **conditions** and **actions**. A **condition** is a certain condition or set of conditions such as *"player at location"* that must be true in order to execute an action or group of actions. An **action** is an action such as *"display dialog"* or *"start battle"* that will be executed in the event that all of its conditions are true.
 
-Try loading an existing map under `resources/maps` in [Tiled map editor](http://www.mapeditor.org/) and see how actions and conditions are configured.
+Try loading an existing map under `resources/maps` in [Tiled map editor](http://www.mapeditor.org/) and see how existing events are set up as an example. Looking at existing maps is a great way to get started.
 
 # Creating an event
-Event actions and conditions are defined in an **"Object Layer"**. Click on the **"Objects"** tab and click the ![](http://www.tuxemon.org/images/wiki/tutorial/tiled-new-obj.png) icon to create a new Object Layer. Try and create an object layer called "Conditions" and an object layer called "Actions".
+Events are defined in an **"Object Layer"**. Click on the **"Objects"** tab and click the ![](http://www.tuxemon.org/images/wiki/tutorial/tiled-new-obj.png) icon to create a new Object Layer. Try and create an object layer called "Conditions" and an object layer called "Actions".
 
 ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial11.png)
 
