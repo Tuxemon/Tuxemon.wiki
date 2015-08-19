@@ -1,7 +1,7 @@
 **Contents**
 * [Creating a new map](#creating-a-new-map)
 * [Setting Collision Areas](#setting-collision-areas)
-* [Actions and Conditions](#map-events)
+* [Map Events](#map-events)
 
 ## Introduction
 
