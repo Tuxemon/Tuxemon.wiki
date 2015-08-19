@@ -125,4 +125,6 @@ So now we have a room with collision areas so our character doesn't walk whereev
 
 ## Map Events
 
-Actions and conditions are the heart of every map. They define events that happen on the map, what maps the map connects to, etc. In this part of the tutorial, we'll go through the steps of adding a few different actions and conditions. For a more in-depth guide on how to use actions and conditions, check out the [Event Handling](map-editor-events) page.
+Actions and conditions are the heart of every map. They define events that happen on the map, what maps the map connects to, etc. 
+
+[Continue to Map Events](map-editor-events)
