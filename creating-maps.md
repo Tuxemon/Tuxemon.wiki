@@ -1,7 +1,7 @@
 **Contents**
 * [Creating a new map](#creating-a-new-map)
 * [Setting Collision Areas](#setting-collision-areas)
-* [Actions and Conditions](#actions-and-conditions)
+* [Actions and Conditions](#map-events)
 
 ## Introduction
 
@@ -123,6 +123,6 @@ If you don't want the player walking through walls, you'll need to set up some c
 
 So now we have a room with collision areas so our character doesn't walk whereever they please. Now to really make it a fully fledged map, we need to add...
 
-## Actions and Conditions
+## Map Events
 
 Actions and conditions are the heart of every map. They define events that happen on the map, what maps the map connects to, etc. In this part of the tutorial, we'll go through the steps of adding a few different actions and conditions. For a more in-depth guide on how to use actions and conditions, check out the [Event Handling](map-editor-events) page.
