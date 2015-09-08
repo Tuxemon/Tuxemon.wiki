@@ -7,7 +7,7 @@
 - ~~Implement Random Encounters~~
 - In-combat and out-of-combat creature switching
 - ~~Battle animations~~
-- Creature catching system
+- ~~Creature catching system~~
 - Creature experience system
 - Out-of-combat techniques
 - NPC wandering/pathfinding
