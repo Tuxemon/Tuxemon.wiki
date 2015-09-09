@@ -21,7 +21,7 @@ This page is a reference for all the available actions and conditions available 
 
 # Condition Reference
 
-Here is a list of currently implemented conditions:
+Here is a list of currently implemented conditions. New event conditions can be created by creating a new function under the **core.components.event.Event** class:
 
 ## true
 The `true` condition will always evaluate to *True* (unless the "not" operator is used)
@@ -159,15 +159,84 @@ Check to see if the specified music file is currently playing.
 
 Here is a list of currently supported actions. New event actions can be created by creating a new function under the **core.components.event.Action** class:
 
-| type | parameters | description
-|:-----------|:-----------|:-----------|
-| teleport | map_name,x,y | Teleports the player to a given position on a map.
-| transition_teleport | map_name,x,y,transition_time | Teleports the player to a given position on a map with a screen transition over x seconds.
-| set_variable | variable_name:value | Sets an arbitrary variable to a particular value.
-| play_sound | filename | Plays an audio file located under "sounds/".
-| play_music | filename | Plays an audio file located under "music/" on a loop.
-| player_face | direction | Makes the player face a particular direction. Parameter can be set to: "left", "right", "up", or "down".
-| pause_music | None | Pauses the currently playing music.
+## teleport
+Teleports the player to a given position on a map. This teleport is immediate and does not have any transition animation.
+
+**Parameters**  
+`map_name`: The map file to teleport the player to.  
+`x`: The X-tile coordinate to teleport the player to.  
+`y`: The Y-tile coordinate to teleport the player to.
+
+**Examples**  
+`teleport map1.tmx,3,4`  
+`teleport room1.tmx,8,1`
+
+
+## transition_teleport
+Teleports the player to a given position on a map with a screen transition over `x` seconds.
+
+**Parameters**  
+`map_name`: The map file to teleport the player to.  
+`x`: The X-tile coordinate to teleport the player to.  
+`y`: The Y-tile coordinate to teleport the player to.  
+`transition_time`: The time in seconds the transition will last.
+
+**Examples**  
+`teleport map2.tmx,1,6,1.5`  
+`teleport room1.tmx,8,1,4`
+
+
+## set_variable
+Sets an arbitrary variable to a particular value. This action is good for seeing if battles with NPCs have been fought or not. These variables are also saved when the player saves the game.
+
+**Parameters**  
+`variable_name:value`: A key, value pair of the `variable_name` to set with `value`.  
+
+**Examples**  
+`set_variable battle_won:yes`  
+`set_variable talked_to_prof:true`
+
+
+## play_sound
+Plays an audio file located under "sounds/".
+
+**Parameters**  
+`filename`: The name of the sound file to play under "sounds/"  
+
+**Examples**  
+`play_sound combat/falling_Macro.ogg`  
+
+
+## play_music
+Plays an audio file located under "music/" on a loop.
+
+**Parameters**  
+`filename`: The name of the music file to play under "music/"  
+
+**Examples**  
+`play_music 472452_8-Bit-Ambient.ogg` 
+
+
+## player_face
+Makes the player face a particular direction. Parameter can be set to: `left`, `right`, `up`, or `down`.
+
+**Parameters**  
+`direction`: Direction to make the player face. Can be set to: `left`, `right`, `up`, or `down`.
+
+**Examples**  
+`player_face left`  
+`player_face up`
+
+
+## pause_music
+Pauses the currently playing music.
+
+**Parameters**  
+`None`
+
+**Examples**  
+
+| pause_music | None | 
 | fadeout_music | time_seconds | Fades out music over x seconds.
 | dialog | text | Opens the dialog box with provided text.
 | screen_transition | transition_time | Fades the screen to black over x seconds.
