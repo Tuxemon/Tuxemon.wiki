@@ -22,7 +22,7 @@
 * [Code Contributions](contributing-code)
 
 #### World
-* [Items](items)
+* [Items](current-items)
 * [Techniques](techniques)
 
 #### Networking
