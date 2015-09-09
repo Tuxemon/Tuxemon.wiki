@@ -11,7 +11,8 @@ Techniques can be created by creating a simple [JSON](http://en.wikipedia.org/wi
 | `type2`              | The secondary type of technique. Used for super-effectiveness, etc. |
 | `power`              | Amount of power the technique has. Used in "effect" calculations (such as damage). |
 | `category`           | The kind of technique. Can be either "physical" or "special". Coincides with the monster's attack and special attack stats. |
-| `animation`          | Name of the animation to use when the move is used. |
+| `animation`          | Name of the animation under `resources/animations/technique` to use when the move is used. |
+| `sfx`                | The sound effect under `resources/sounds/technique` to play when using the move.
 
 Here is an example of what a technique file might look like:
 
@@ -19,7 +20,8 @@ Here is an example of what a technique file might look like:
 
 ```json
 {
-    "animation": null,
+    "animation": "spike",
+    "sfx": "bite1.ogg",
     "category": "special",
     "effects": [
         "damage",
