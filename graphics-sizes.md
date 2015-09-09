@@ -54,7 +54,7 @@ Back Sprite: 24 x 24
 
 Front Sprite: 64 x 64
 
-![Front Sprite](http://placehold.it/64x64)
+![Front Sprite](http://placehold.it/64x64) ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/player/player_front.png)
 
 # Items
 
