@@ -45,7 +45,7 @@ Each action property's values are formatted in the following way separated by sp
 
 `<action> <parameters>`
 
-* **action**: The name of the action to check for. Check the [Action Reference](#action-reference) for a list of available actions.
+* **action**: The name of the action to execute. Check the [Action Reference](#action-reference) for a list of available actions.
 * **parameters**: The action's parameters such as tile position, etc.. Check the [Action Reference](#action-reference) for a list of available action parameters.
 
 Here are some example event actions:
