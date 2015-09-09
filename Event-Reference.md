@@ -1,4 +1,5 @@
 **Contents**
+* [Introduction](#introduction)
 * [Condition Reference](#condition-reference)
     * [true](#true)
     * [player_at](#player_at)
@@ -13,6 +14,10 @@
     * [party_size](#party_size)
     * [music_playing](#music_playing)
 * [Action Reference](#action-reference)
+
+# Introduction
+
+This page is a reference for all the available actions and conditions available in Tuxemon. You can use this reference to create new map events for your own maps. All action and condition parameters are separated with a comma (`,`).
 
 # Condition Reference
 
