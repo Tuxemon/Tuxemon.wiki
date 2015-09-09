@@ -65,7 +65,7 @@ Here is a list of currently implemented conditions:
 
 | type | parameters | description
 |:-----------|:-----------|:-----------|
-| true | None | This condition will always evaluate to *True* (unless the "is_not" operator is used)
+| true | None | This condition will always evaluate to *True* (unless the "not" operator is used)
 | player_at | None | Check to see if the player is inside the condition's area. This includes condition areas that are greater than one tile in size. 
 | player_facing | direction | Check to see if the player is facing: "up", "down", "left" or "right".
 | player_moved | None | Checks to see if the player has just moved. If the player is standing still, this condition will return False.
