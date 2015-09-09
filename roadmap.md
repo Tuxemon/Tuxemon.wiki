@@ -5,10 +5,10 @@
 ## Version 0.3 Goals
 
 - ~~Implement Random Encounters~~
-- In-combat and out-of-combat creature switching
+- ~~In-combat creature switching~~
 - ~~Battle animations~~
 - ~~Creature catching system~~
-- Creature experience system
+- ~~Creature experience system~~
 - Out-of-combat techniques
 - NPC wandering/pathfinding
 - ~~Create player sprites~~
@@ -20,6 +20,9 @@
 ## Version 0.4 Goals
 
 - Saving/Loading
+- Experience animations
+- Capture animations
+- Out of combat creature sorting
 - Creature storage system
 - Creature Pages
 - Add single-player campaign
