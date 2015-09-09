@@ -54,7 +54,7 @@ After creating your creature's sprites, you'll need to add your creature's detai
 
 To test out your new creature in Tuxemon, you'll need to use the [Tiled map editor](http://www.mapeditor.org) to edit one of the existing maps in `resources/maps` and add an **event action** to add your new creature to your party! For more information on adding event actions and conditions to a map, check out the [Quests/Events](map-editor-events) page.
 
-![get-monster](https://git.tuxemon.org:3000/uploads/tuxemon/tuxemon/96dce8e334/get-monster.png)
+![get-monster](http://www.tuxemon.org/images/wiki/tutorial/action_example.png)
 
 Now when you launch Tuxemon, get your newly created monster and enter combat to see them in action!
 
