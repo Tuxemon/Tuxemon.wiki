@@ -26,8 +26,8 @@ Each condition property's values are formatted in the following way separated by
 `<operator> <condition> <parameters>`
 
 * **operator**: Whether or not this condition should be true. Can be either `is` or `not`.
-* **condition**: The name of the condition to check for. Check the [Condition Reference](#condition-reference) for a list of available conditions.
-* **parameters**: The condition's parameters such as tile position, etc.. Check the [Condition Reference](#condition-reference) for a list of available condition parameters.
+* **condition**: The name of the condition to check for. Check the [Condition Reference](event-reference) for a list of available conditions.
+* **parameters**: The condition's parameters such as tile position, etc.. Check the [Condition Reference](event-reference) for a list of available condition parameters.
 
 Here are some example event conditions:
 
@@ -43,8 +43,8 @@ Each action property's values are formatted in the following way separated by sp
 
 `<action> <parameters>`
 
-* **action**: The name of the action to execute. Check the [Action Reference](#action-reference) for a list of available actions.
-* **parameters**: The action's parameters such as tile position, etc.. Check the [Action Reference](#action-reference) for a list of available action parameters.
+* **action**: The name of the action to execute. Check the [Action Reference](event-reference) for a list of available actions.
+* **parameters**: The action's parameters such as tile position, etc.. Check the [Action Reference](event-reference) for a list of available action parameters.
 
 Here are some example event actions:
 
