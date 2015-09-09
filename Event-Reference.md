@@ -235,13 +235,160 @@ Pauses the currently playing music.
 `None`
 
 **Examples**  
+`pause_music`
 
-| pause_music | None | 
-| fadeout_music | time_seconds | Fades out music over x seconds.
-| dialog | text | Opens the dialog box with provided text.
-| screen_transition | transition_time | Fades the screen to black over x seconds.
-| create_npc | name,tile_pos_x,tile_pos_y,animations,behavior | Creates an NPC and places him on the current map.
-| start_battle | npc_id  | Start a battle with an NPC defined in the npc.db database.
-| add_monster | monster_name | Add the specified monster to the player's party.
-| random_encounter | encounter_id | Randomly start a battle based on the encounter group looked up via the encounter_id. In most circumstances you will pair this action with the "player_at" and "player_moved" conditions.
-| play_map_animation | animation_name,duration,loop,pos_x,pos_y | Plays an animation on the map. "pos_x,pos_y" can also be "player" if you want to draw the animation at the player's location. Loop can be either "loop" or "noloop".
+
+## fadeout_music
+Fades out music over `x` seconds.
+
+**Parameters**  
+`time_seconds`: Time in seconds to fade out the currently playing music.
+
+**Examples**  
+`fadeout_music 2`
+
+
+## dialog
+Opens the dialog box with provided text. For line breaks, use the `\n` character. You may also use special variables in dialog events. Here is a list of available variables:
+    
+* `${{name}}` - The current player's name.
+
+**Parameters**  
+`text`: The text to display in a dialog window.
+
+**Examples**  
+`dialog Red:\n This is some dialog!`  
+`dialog ${{name}}:\n Hello there! \nHow are you?`  
+
+
+## screen_transition
+Fades the screen to black and back over `x` seconds.
+
+**Parameters**  
+`transition_time`: Time in seconds to fade the screen to black.
+
+**Examples**  
+`screen_transition 2`
+
+
+## create_npc
+Creates an NPC and places him on the current map.
+
+**Parameters**  
+`name`: The name of the NPC to create. This NPC should exist in `resources/db/npc` in JSON format.  
+`tile_pos_x`: The X-tile coordinate to place the NPC.  
+`tile_pos_y`: The Y-tile coordinate to place the NPC.  
+`animations`: The name of the sprite to use for the animations in `resources/sprites`.  
+`behavior`: The NPC's movement behavior. Currently not implemented.  
+
+ **Examples**  
+`create_npc Maple,2,3,maple,wander`  
+`create_npc Pine,1,6,maple,stand`  
+
+
+## start_battle  
+Start a battle with an NPC defined in `resources/db/npc`.
+
+Here is an example NPC file:
+
+*resources/db/npc/maple.json*  
+```json
+{
+    "monsters": [
+        {
+            "attack": 50, 
+            "defense": 7, 
+            "name": "Snowball", 
+            "special_attack": 9, 
+            "level": 5, 
+            "monster_id": 1, 
+            "hp": 50, 
+            "speed": 7, 
+            "special_defense": 7,
+            "exp_give_mod": 3,
+            "exp_req_mod": 27
+        }
+    ], 
+    "id": 1, 
+    "name": "Maple"
+}
+```
+
+**Parameters**  
+`npc_id`: The NPC's ID as defined in the NPC's JSON file in `resources/db/npc`.
+
+**Examples**  
+`start_battle 1`
+
+
+## add_monster
+Add the specified monster to the player's party.
+
+**Parameters**  
+`monster_name`: The name of the monster to add as defined in the monster JSON under `resources/db/monster`.  
+`monster_lvl`: The level of the monster to start at.
+
+**Examples**  
+`add_monster Fruitera,10`
+
+
+## random_encounter
+Randomly start a battle based on the encounter group looked up via the `encounter_id`. Encounter groups contain a list of monsters that can be encountered as well as their level and encounter rate. In most circumstances you will pair this action with the `player_at` and `player_moved` conditions.
+
+Here is an example encounter file:
+
+*resources/db/encounter/1.json*  
+```json
+{
+    "id": 1, 
+    "monsters": [
+        {
+            "monster_id": 1, 
+            "encounter_rate": 10, 
+            "level_range": [
+                1, 
+                6
+            ]
+        },
+        {
+            "monster_id": 4, 
+            "encounter_rate": 10, 
+            "level_range": [
+                1, 
+                6
+            ]
+        },
+        {
+            "monster_id": 2, 
+            "encounter_rate": 10, 
+            "level_range": [
+                1, 
+                6
+            ]
+        }
+    ]
+}
+```
+
+**Parameters**  
+`encounter_id`: The id of the encounter JSON file to use for random battles under `resources/db/encounter`.
+
+**Examples**  
+`random_encounter 1`
+
+
+## play_map_animation
+Plays an animation on the map. The `position` parameter can also be `player` if you want to draw the animation at the player's location. Loop can be either `loop` or `noloop`.
+
+**Parameters**  
+`animation_name`: The name of the animation to play under `resources/animations/tileset`.  
+`duration`: The amount of time in seconds between each frame.  
+`loop`: Whether or not to loop the animation. Can be either `loop` or `noloop` to loop the animation.  
+`position`: The position to draw the animation. Can either be an `x,y` coordinate or `player` to draw the animation over the player.
+
+**Examples**  
+`play_map_animation grass,0.1,noloop,player`  
+`play_map_animation sign01,0.4,loop,33,10`
+
+
+
