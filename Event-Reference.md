@@ -1,7 +1,18 @@
 **Contents**
-* [Event Reference](#event-reference)
-    * [Condition Reference](#condition-reference)
-    * [Action Reference](#action-reference)
+* [Condition Reference](#condition-reference)
+    * [true](#true)
+    * [player_at](#player_at)
+    * [player_facing](#player_facing)
+    * [player_moved](#player_moved)
+    * [inventory_contains](#inventory_contains)
+    * [combat_started](#combat_started)
+    * [button_pressed](#button_pressed)
+    * [variable_set](#variable_set)
+    * [npc_exists](#npc_exists)
+    * [facing_npc](#facing_npc)
+    * [party_size](#party_size)
+    * [music_playing](#music_playing)
+* [Action Reference](#action-reference)
 
 # Condition Reference
 
