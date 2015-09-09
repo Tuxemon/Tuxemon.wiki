@@ -1,8 +1,12 @@
 **Contents**
 * [Introduction](#introduction)
 * [Creating an event](#creating-an-event)
-* [Event Conditions](#event-conditions)
-* [Event Actions](#event-actions)
+    * [Event Conditions](#event-conditions)
+    * [Event Actions](#event-actions)
+* [Examples](#example)
+* [Event Reference](#event-reference)
+    * [Condition Reference](#condition-reference)
+    * [Action Reference](#action-reference)
 
 # Introduction
 Quests and dialog in-game are created through Tuxemon's event system. All events in the Tuxemon event system are stored as objects in each individual map file using a TMX map editor like the free and open source [Tiled map editor](http://www.mapeditor.org/). This way it is possible to quickly and easily add new events such as dialog, trainer battles, etc. to each map.
@@ -16,22 +20,46 @@ Events are defined in an **"Object Layer"**. Click on the **"Objects"** tab and 
 
 ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial11.png)
 
-# Event Conditions
-You can create an event condition by adding an object with a type of "condition" to an object layer using a TMX map editor like [Tiled](http://www.mapeditor.org/).
+## Event Conditions
+You can create an event condition by adding an object with a type of "event" to an object layer using a TMX map editor like [Tiled](http://www.mapeditor.org/). After creating an event, add a custom property and name it "**cond1**". You can have any number of conditions tied to a single event.
 
-Here is an example of how you would define a condition using [Tiled](http://www.mapeditor.org/):
+Each condition property's values are formatted in the following way separated by spaces:
 
-![Screenshot from 2014-08-27 17:56:32](https://git.tuxemon.org:3000/uploads/tuxemon/tuxemon/4331b930b5/Screenshot_from_2014-08-27_17_56_32.png)
+`<operator> <condition> <parameters>`
 
-These properties are required for every condition:
+* **operator**: Whether or not this condition should be true. Can be either `is` or `not`.
+* **condition**: The name of the condition to check for. Check the [Condition Reference](#condition-reference) for a list of available conditions.
+* **parameters**: The condition's parameters such as tile position, etc.. Check the [Condition Reference](#condition-reference) for a list of available condition parameters.
 
-* **name:** An arbitrary label of the condition. This is not used and is only present for human readability.
-* **type:** Must be set to *condition*.
-* **id:** The condition group that this condition belongs to. If multiple conditions have the same id, then ALL of those conditions must be true in order to execute an action.
-* **action_id:** The action group id to execute if all conditions are true. If all conditions with the same id are *True*, then all of the actions with this *action id* will be executed.
-* **condition_type:** The name of the function to execute that will check to see if its conditions are true. (See the table below for available condition types)
-* **operator:** Can be set to "is" or "is_not" to evaluate the condition.
-* **parameters:** A comma-separated list of parameters needed for the condition function to run.
+Here are some example event conditions:
+
+![Condition Example](http://www.tuxemon.org/images/wiki/tutorial/condition_example.png)
+
+
+ &nbsp;
+ &nbsp;
+## Event Actions
+Event actions can be defined within a map editor such as [Tiled](http://www.mapeditor.org/). After creating an event, add a custom property and name it "**act1**". You can have any number of actions tied to a single event.
+
+Each action property's values are formatted in the following way separated by spaces:
+
+`<action> <parameters>`
+
+* **action**: The name of the action to check for. Check the [Action Reference](#action-reference) for a list of available actions.
+* **parameters**: The action's parameters such as tile position, etc.. Check the [Action Reference](#action-reference) for a list of available action parameters.
+
+Here are some example event actions:
+
+![Action Example](http://www.tuxemon.org/images/wiki/tutorial/action_example.png)
+
+# Example
+
+Here is an example of how you would define an event using [Tiled](http://www.mapeditor.org/):  
+![Event Example](http://www.tuxemon.org/images/wiki/tutorial/event_example.png)
+
+# Event Reference
+
+## Condition Reference
 
 Here is a list of currently implemented conditions:
 
@@ -50,22 +78,7 @@ Here is a list of currently implemented conditions:
 | party_size | check,party_size | Perform a check on the player's party size. The "check" parameter can be: "equals", "less_than", or "greater_than".
 | music_playing | music_file | Check to see if the specified music file is currently playing.
 
-
- &nbsp;
- &nbsp;
-# Event Actions
-Event actions can be defined within a map editor such as [Tiled](http://www.mapeditor.org/). Here is an example of how you would define an action with [Tiled](http://www.mapeditor.org/):
-
-![Tiled Map Editor Action](http://tuxemon.org/docs/_images/map_editor_action01.png)
-
-These properties are required for every action:
-
-* **name:** An arbitrary label of the action. This is not used and is only present for human readability.
-* **type:** Must be set to *action*.
-* **action_type:** The name of the function that this action will execute. (See the table below for available action types)
-* **id:** The action group id this action belongs to. All actions with this id will be executed if all conditions are met.
-* **parameters:** Comma-separated parameters for the function that will execute.
-* **priority:** The execution order of this action in the action group. Lower numbered priorities will execute first.
+## Action Reference
 
 Here is a list of currently supported actions. New event actions can be created by creating a new function under the **core.components.event.Action** class:
 
