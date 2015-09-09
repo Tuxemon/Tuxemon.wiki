@@ -45,7 +45,7 @@ All creature sprites should be PNG images placed under `resources/gfx/sprites/ba
 
 -------------------------------
 
-After creating your creature's sprites, you'll need to add your creature's details to the [monsters directory](monster-table). You can do this by creating a simple text file under `resources/db/monster` that ends in ".json". Monsters' details are defined in [JSON format](http://en.wikipedia.org/wiki/JSON) and contain everything about the monster, including stats, name, descriptions, techniques they learn, etc. The simplest way to do this is to copy an existing monster file and edit it to your liking.
+After creating your creature's sprites, you'll need to add your creature's details to the [monsters directory](monster-data). You can do this by creating a simple text file under `resources/db/monster` that ends in ".json". Monsters' details are defined in [JSON format](http://en.wikipedia.org/wiki/JSON) and contain everything about the monster, including stats, name, descriptions, techniques they learn, etc. The simplest way to do this is to copy an existing monster file and edit it to your liking.
 
 
 # Using your creature in Tuxemon
