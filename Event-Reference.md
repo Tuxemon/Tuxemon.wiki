@@ -3,26 +3,141 @@
     * [Condition Reference](#condition-reference)
     * [Action Reference](#action-reference)
 
-# Event Reference
-
-## Condition Reference
+# Condition Reference
 
 Here is a list of currently implemented conditions:
 
-| type | parameters | description
-|:-----------|:-----------|:-----------|
-| true | None | This condition will always evaluate to *True* (unless the "not" operator is used)
-| player_at | None | Check to see if the player is inside the condition's area. This includes condition areas that are greater than one tile in size. 
-| player_facing | direction | Check to see if the player is facing: "up", "down", "left" or "right".
-| player_moved | None | Checks to see if the player has just moved. If the player is standing still, this condition will return False.
-| inventory_contains | item | Not yet implemented.
-| combat_started | None | Check to see if combat has currently started.
-| button_pressed | pygame_key | Check to see if a particular key has been pressed. E.g. "K_RETURN".
-| variable_set | variable_name:value | Check to see if *variable_name* has been set to *value*.
-| npc_exists | npc_name | Check to see if an NPC exists on the current map with *npc_name*.
-| facing_npc | npc_name | Check to see if the player is facing an NPC with the name *npc_name*.
-| party_size | check,party_size | Perform a check on the player's party size. The "check" parameter can be: "equals", "less_than", or "greater_than".
-| music_playing | music_file | Check to see if the specified music file is currently playing.
+## true
+The `true` condition will always evaluate to *True* (unless the "not" operator is used)
+
+**Parameters**  
+`None`
+
+**Examples**  
+`is true`  
+`not true`
+
+
+## player_at
+Check to see if the player is inside the event's area. This event will check the event object's `X`, `Y`, `Width`, and `Height` properties and checks to see if the player is within those bounds. That includes event areas that are greater than one tile in size. You can optionally include an `x,y` parameter to specify a single tile location.
+
+**Parameters**  
+`x`: X tile coordinates that the player is at (optional)  
+`y`: Y tile coordinate that the player is at (optional)
+
+**Examples**  
+`is player_at`  
+`is player_at 4,3`
+
+
+## player_facing
+Check to see if the player is facing: `up`, `down`, `left` or `right`.
+
+**Parameters**  
+`direction`: Direction to check for: (`up`, `down`, `left`, `right`)
+
+**Examples**  
+`is player_facing up`  
+`not player_facing down`
+
+
+## player_moved
+Checks to see if the player has just moved. If the player is standing still, this condition will return `False`.
+
+**Parameters**  
+`None`
+
+**Examples**  
+`is player_moved`  
+`not player_moved`
+
+
+## inventory_contains
+Not yet implemented
+
+**Parameters**  
+`item`: The item name to check for.
+
+**Examples**  
+`is inventory_contains Potion`
+
+
+## combat_started
+Check to see if combat has currently started.
+
+**Parameters**  
+`None`
+
+**Examples**  
+`is combat_started`
+
+
+## button_pressed
+Check to see if a particular key has been pressed. E.g. `K_RETURN`.
+
+**Parameters**  
+`key`: A pygame key constant such as `K_RETURN`. For a list of all possible keys, refer to the [Pygame Key Page](https://www.pygame.org/docs/ref/key.html)
+
+**Examples**  
+`is button_pressed K_RETURN`  
+`is button_pressed K_ESCAPE`  
+`not button_pressed K_SPACE`
+
+
+## variable_set
+Check to see if `variable_name` has been set to `value`.
+
+**Parameters**  
+`variable_name:value`: A key, value pair of the variable to look up and the expected value.
+
+**Examples**  
+`is variable_set battle_won:yes`  
+`not variable_set current_badges:4`  
+`is variable_set talked_to_prof:false`
+
+
+## npc_exists
+Check to see if an NPC exists on the current map with `npc_name`.
+
+**Parameters**  
+`npc_name`: The name of the NPC on the current map.
+
+**Examples**  
+`not npc_exists Apple`
+
+
+## facing_npc
+Check to see if the player is facing an NPC with the name `npc_name`.
+
+**Parameters**  
+`npc_name`: The name of the NPC on the current map.
+
+**Examples**  
+`is facing_npc Apple`
+
+
+## party_size
+Perform a check on the player's party size. The `check` parameter can be: `equals`, `less_than`, or `greater_than`.
+
+**Parameters**  
+`check`: The check to run against the party size. Can be: `equals`, `less_than`, or `greater_than`.
+`party_size`: The size of the party to check against.
+
+**Examples**  
+`is party_size less_than,1`  
+`not party_size equals,0`  
+`is party_size greater_than,4`
+
+
+## music_playing
+Check to see if the specified music file is currently playing.
+
+**Parameters**  
+`music_file`: The music file to check.
+
+**Examples**  
+`is music_playing 472452_8-Bit-Ambient.ogg`  
+
 
 ## Action Reference
 
