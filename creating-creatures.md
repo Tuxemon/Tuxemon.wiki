@@ -26,20 +26,18 @@ Once you have an idea about your creature's [types](creature-types) and [techniq
 
 Front Sprite: 64 x 64
 
-![Front Sprite](http://placehold.it/64x64) ![Front Tuxemon Sprite](http://tuxemon.org/images/wiki/gfx/sprites/battle/bamboon-front.png)
+![Front Sprite](http://placehold.it/64x64) ![Front Tuxemon Sprite](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bigfin-front.png)
 
 Back Sprite: 64 x 64
 
-![Back Sprite](http://placehold.it/64x64) ![Back Tuxemon Sprite](http://tuxemon.org/images/wiki/gfx/sprites/battle/bamboon-back.png)
+![Back Sprite](http://placehold.it/64x64) ![Back Tuxemon Sprite](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bigfin-back.png)
 
- &nbsp;
- &nbsp;
 
 Menu Sprite: 24 x 24
 
 Menu sprites are two frames of animation in *separate* PNG files.
 
-![Menu Sprite](http://placehold.it/24x24) 
+![Menu Sprite](http://placehold.it/24x24) ![Tuxemon Menu Sprite](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bigfin-menu01.png) ![Tuxemon Menu Sprite](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bigfin-menu02.png) ![Tuxemon Menu Sprite](http://i.imgur.com/IGxf46S.gif)
 
 All creature sprites should be PNG images placed under `resources/gfx/sprites/battle`.
 
