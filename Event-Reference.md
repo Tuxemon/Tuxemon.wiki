@@ -14,6 +14,21 @@
     * [party_size](#party_size)
     * [music_playing](#music_playing)
 * [Action Reference](#action-reference)
+    * [teleport](#teleport)
+    * [transition_teleport](#transition_teleport)
+    * [set_variable](#set_variable)
+    * [play_sound](#play_sound)
+    * [play_music](#play_music)
+    * [player_face](#player_face)
+    * [pause_music](#pause_music)
+    * [fadeout_music](#fadeout_music)
+    * [dialog](#dialog)
+    * [screen_transition](#screen_transition)
+    * [create_npc](#create_npc)
+    * [start_battle](#start_battle)
+    * [add_monster](#add_monster)
+    * [random_encounter](#random_encounter)
+    * [play_map_animation](#play_map_animation)
 
 # Introduction
 
