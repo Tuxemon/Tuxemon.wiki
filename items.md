@@ -1,7 +1,0 @@
-## Current Items
-Here is a list of the current items in Tuxemon. The current list of item effects can be found [here](item-effects).
-
-| Item Name  | [Effects](item-effects) | Type | Sprite | Description
-|:-----------|:-----------|:-----------|:-----------|:-----------|
-| Potion | heal | Consumable | ![](http://www.tuxemon.org/images/wiki/gfx/items/potion.png) | Restores 50 HP to a creature.
-| Super Potion | heal | Consumable | ![](http://www.tuxemon.org/images/wiki/gfx/items/super_potion.png) | Restores 150 HP to a creature.
