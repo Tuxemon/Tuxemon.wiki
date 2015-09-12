@@ -73,7 +73,7 @@ Here's an example of what this might look like with two separate events:
 `act3` `set_variable npc_defeated:yes`  
 
 **event2**
-`cond1` `is variable_set npc_defeated:yes`
+`cond1` `is variable_set npc_defeated:yes`  
 `act1` `dialog Arrrggg! You beat me!!`
 
 ## Custom actions and conditions
