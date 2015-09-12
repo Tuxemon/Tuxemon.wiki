@@ -35,14 +35,13 @@ The `game` parameter will give you the main Tuxemon game object which will give 
 
 The `condition` parameter will give you access to the condition that was defined in the map file. This is good if you want to check for other parameters that your condition might require.
 
-Here's an example of what you might get back as a condition:  
+Here's an example of what you might get back as a condition you define in [Tiled](http://www.mapeditor.org):  
 ```python
 >>> condition
-{'action_id': '3',
-'id': 3,
+{'id': 3,
 'operator': 'is',
-'parameters': 'K_RETURN',
-'type': 'button_pressed',
+'parameters': '1',
+'type': 'always_true',
 'x': 1,
 'y': 3}
 ```
@@ -53,3 +52,31 @@ After creating your condition, you can now open up [Tiled](http://www.mapeditor.
 
 
 ## Creating actions
+Creating actions is very similar to creating conditions. Instead of returning `True` or `False` if a condition is met or not though, you can create actions that will make in-game changes. To create our first action, we'll need to define a new method in any of the files located in the `core.components.event.actions`. Your action will work in any file in this module, but try and include it in the most relevant one (e.g. if it's NPC related, put it in the `npc.py` file).
+
+To make things simple, we'll create an action that will simply print "Hello World!" on the command line. We'll also print out the `action` parameter so you can see what that looks like. Let's call our new action "say_hello":
+
+**core/components/event/actions/core.py**  
+```python
+def say_hello(self, game, action):
+    print "Hello World!"
+    print "    Action:", action
+```
+
+Notice that *every* action must have these two parameters:  
+* `game`
+* `action`
+
+The `game` parameter will give you the main Tuxemon game object which will give you access to all in-game methods and variables. You can use these in-game methods and variables to carry out any action you'd like.
+
+The `action` parameter will give you access to the action that was defined in the map file. This is good if you want to check for other parameters that your action might require.
+
+Here's an example of what an action might look like:  
+```python
+>>> action
+('say_hello', 'Hi', '3', 1)
+```
+
+After creating your action, you can now open up [Tiled](http://www.mapeditor.org) and include it in your event!
+
+![Action Example](http://i.imgur.com/WlKvYkL.png)
