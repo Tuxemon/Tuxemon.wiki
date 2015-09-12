@@ -4,6 +4,9 @@
     * [Event Conditions](#event-conditions)
     * [Event Actions](#event-actions)
 * [Examples](#example)
+* [Advanced Events](#advanced-events)
+    * [Using multiple events together](#using-multiple-events-together)
+    * [Custom actions and conditions](#custom-actions-and-conditions)
 * [Event Reference](#event-reference)
 
 # Introduction
@@ -54,6 +57,29 @@ Here are some example event actions:
 
 Here is an example of how you would define an event using [Tiled](http://www.mapeditor.org/):  
 ![Event Example](http://www.tuxemon.org/images/wiki/tutorial/event_example.png)
+
+# Advanced Events
+This section describes some more advanced ways you can use events in Tuxemon and even ways you can create brand new custom actions and conditions to use in Tuxemon.
+
+## Using multiple events together
+The best way to string multiple events together is using the `set_variable` action and the `is variable_set` condition. These two kinds of events will let you set arbitrary game variables that you can use for any purpose. One example of this might be changing the dialog of NPC after you defeat them in battle.
+
+Here's an example of what this might look like with two separate events:
+
+**event1**  
+`cond1` `not variable_set npc_defeated:yes`  
+`act1` `dialog It's time to BATTLE!`  
+`act2` `start_battle 1`  
+`act3` `set_variable npc_defeated:yes`  
+
+**event2**
+`cond1` `is variable_set npc_defeated:yes`
+`act1` `dialog Arrrggg! You beat me!!`
+
+## Custom actions and conditions
+If a built-in action or condition doesn't exist on the [Event Reference](event-reference) page for something you'd like to do, Tuxemon provides a way to easily create your own custom actions and events. Creating custom events requires some Python programming knowledge.
+
+For a more in-depth guide to creating your own custom event actions or conditions, check out the [Creating Custom Events](Creating-Custom-Events) page. 
 
 # Event Reference
 
