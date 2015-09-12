@@ -58,9 +58,11 @@ To make things simple, we'll create an action that will simply print "Hello Worl
 
 **core/components/event/actions/core.py**  
 ```python
+...
 def say_hello(self, game, action):
     print "Hello World!"
     print "    Action:", action
+...
 ```
 
 Notice that *every* action must have these two parameters:  
@@ -80,3 +82,5 @@ Here's an example of what an action might look like:
 After creating your action, you can now open up [Tiled](http://www.mapeditor.org) and include it in your event!
 
 ![Action Example](http://i.imgur.com/WlKvYkL.png)
+
+Now run Tuxemon and go to your map and see what happens! You should see the console printing everything you defined in your action and condition!
