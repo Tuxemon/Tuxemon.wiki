@@ -1,3 +1,9 @@
+# Contents
+* [Introduction](#introduction)
+* [Hello World Example](#hello-world-example)
+    * [Creating conditions](#creating-conditions)
+    * [Creating actions](#creating-actions)
+
 # Introduction
 The Tuxemon event system is designed to easily allow users to create new actions and conditions that you can use in-game. This page will show you how to create your own "Hello World" action, but first, a brief explanation about *how* the event system works.
 
