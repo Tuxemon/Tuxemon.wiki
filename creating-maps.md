@@ -117,7 +117,14 @@ If you don't want the player walking through walls, you'll need to set up some c
     ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial18.png) ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial19.png)
 
  &nbsp;
-10. Save your map and launch Tuxemon. Now you can't walk through walls anymore!
+
+10. You can also use polylines to set boundaries that are smaller than a single tile in width. This is useful for many areas, including the boundaries of a map. Creating polyline collisions is done just like collisions described in steps 6-9. Instead of selecting the rectangle tool, select the polyline tool.
+
+
+Now left click at the beginning of where you want a line. For example, if you want to create a boundary at the top, click at the top-left or top-right corner. Now move the mouse across the top and click where you want it to end (in this example, the other corner). Now right click to end this polyline. (Right now only single edge polylines are supported.). Instead of giving it the type **"collision"**, you need to give it the type **"collision-line"**. Now you have a collision line!
+   
+ &nbsp;
+11. Save your map and launch Tuxemon. Now you can't walk through walls anymore!
 
     ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial20.png)
 
