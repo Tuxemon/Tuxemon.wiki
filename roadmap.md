@@ -1,6 +1,6 @@
 ![build-status](https://travis-ci.org/Tuxemon/Tuxemon.svg?branch=master)
 
-![versions_progress](https://git.tuxemon.org:3000/uploads/tuxemon/tuxemon/31bbc65903/versions_progress.png)
+![versions_progress](https://i.imgur.com/9YGjyal.png)
 
 ## Version 0.3 Goals
 
