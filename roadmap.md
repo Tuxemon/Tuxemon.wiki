@@ -9,8 +9,8 @@
 - ~~Battle animations~~
 - ~~Creature catching system~~
 - ~~Creature experience system~~
-- Out-of-combat techniques
-- NPC wandering/pathfinding
+- ~~Out-of-combat techniques~~
+- ~~NPC pathfinding~~
 - ~~Create player sprites~~
 - ~~Create NPC sprites~~
 - ~~Create starting room tilesets~~
