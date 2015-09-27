@@ -1,4 +1,8 @@
-This page describes the sizes of the various graphical assets used in Tuxemon. If you want to create graphical assets for Tuxemon, adhere to the sizes listed on this page and submit your work to us! Graphical assets are all located under `resources/`. All sizes listed here are listed in pixels (width x height).
+This page describes the rules for making various graphical assets in Tuxemon. If you want to make graphics, adhere to the sizes listed on this page and submit your work to us! Graphical assets are all located under `resources/`. All sizes listed here are listed in pixels (width x height).
+
+New art should adhere to the palette in this image: ![Need a graphical web browser.](http://i.imgur.com/cSZhLZE.png)
+
+If the palette lacks a color you need, mention it on the forums! :)
 
 # Monster Sprites
 You can view a very good spriting tutorial [here](http://the-godlings-rapture.deviantart.com/art/Spriting-Fakemon-Tutorial-V-3-280927794) for pointers on creating monster sprites.
