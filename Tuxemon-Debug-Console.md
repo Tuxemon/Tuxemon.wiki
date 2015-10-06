@@ -1,4 +1,14 @@
+**Contents**
+* [Enabling the CLI](#Enabling-the-CLI)
+* [Using the CLI](#Using-the-CLI)
+    * [Introduction](#Introduction)
+    * [Adding Monsters](#Adding-Monsters)
+    * [Adding Items](#Adding-Items)
+    * [Start NPC Battle](#Start-NPC-Battle)
+    * [Start Random Battle](#Start-Random-Battle)
+
 Tuxemon comes with command line that you can use for debugging purposes. The Tuxemon command line console provides you with a *full* python shell and access to all in-game functions and variables. This page will give you some examples on how you can use the Tuxemon CLI to do things like give yourself monsters or start battles.
+
 
 # Enabling the CLI
 To enable to Tuxemon command line, edit the `tuxemon.cfg` configuration file with a text editor and change `cli_enabled` to `1`.
