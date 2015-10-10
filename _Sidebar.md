@@ -15,7 +15,7 @@
 * [Creatures](creating-creatures)
 * [Items](creating-items)
 * [Techniques](creating-techniques)
-* [Art](graphics-sizes)
+* [Art](contributing-art)
 * [Music](creating-music)
 * [Writing](create-writing)
 * [Artificial Intelligence](creating-ais)
