@@ -4,8 +4,6 @@ New art should adhere to the palette in this image: ![Need a graphical web brows
 
 If the palette lacks a color you need, mention it on the forums! :)
 
-***
-
 # [Monster Sprites](creating-creatures)
 **For more information, please check out the [Creating Creatures](creating-creatures) guide.**
 You can view a very good spriting tutorial [here](http://the-godlings-rapture.deviantart.com/art/Spriting-Fakemon-Tutorial-V-3-280927794) for pointers on creating monster sprites. 
@@ -27,15 +25,11 @@ Menu sprites are two frames of animation in *separate* PNG files.
 
 ![Menu Sprite](http://placehold.it/24x24) ![Tuxemon Menu Sprite](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bigfin-menu01.png) ![Tuxemon Menu Sprite](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bigfin-menu02.png) ![Tuxemon Menu Sprite](http://i.imgur.com/IGxf46S.gif)
 
-***
-
 # Status Icons
 
 Icon Sprite: 7 x 7
 
 ![Icon Sprite](http://placehold.it/7x7) ![Icon Sprite](http://tuxemon.org/images/wiki/gfx/ui/icons/status/poison-icon.png)
-
-***
 
 # [Maps](creating-maps) and [Tilesets](creating-tilesets)
 
@@ -48,8 +42,6 @@ Tileset Size: *Any*
 Tile Size: 16 x 16
 
 ![Tile Size](http://placehold.it/16x16) ![Sign Sprite](http://tuxemon.org/images/wiki/gfx/sign.png)
-
-***
 
 # Character/NPC
 
@@ -69,8 +61,6 @@ Back Sprite: 24 x 24
 Front Sprite: 64 x 64
 
 ![Front Sprite](http://placehold.it/64x64) ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/player/player_front.png)
-
-***
 
 # [Items](creating-items)
 
