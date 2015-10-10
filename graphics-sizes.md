@@ -5,7 +5,7 @@ New art should adhere to the palette in this image: ![Need a graphical web brows
 If the palette lacks a color you need, mention it on the forums! :)
 
 # Monster Sprites
-You can view a very good spriting tutorial [here](http://the-godlings-rapture.deviantart.com/art/Spriting-Fakemon-Tutorial-V-3-280927794) for pointers on creating monster sprites.
+You can view a very good spriting tutorial [here](http://the-godlings-rapture.deviantart.com/art/Spriting-Fakemon-Tutorial-V-3-280927794) for pointers on creating monster sprites. Also check out our [Creating Creatures](https://github.com/Tuxemon/Tuxemon/wiki/creating-creatures) guide.
 
 Front Sprite: 64 x 64
 
