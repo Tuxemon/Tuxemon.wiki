@@ -4,8 +4,10 @@ New art should adhere to the palette in this image: ![Need a graphical web brows
 
 If the palette lacks a color you need, mention it on the forums! :)
 
-# Monster Sprites
-**For more information, please check out the [Creating Creatures](https://github.com/Tuxemon/Tuxemon/wiki/creating-creatures) guide.**
+***
+
+# [Monster Sprites](creating-creatures)
+**For more information, please check out the [Creating Creatures](creating-creatures) guide.**
 You can view a very good spriting tutorial [here](http://the-godlings-rapture.deviantart.com/art/Spriting-Fakemon-Tutorial-V-3-280927794) for pointers on creating monster sprites. 
 
 Front Sprite: 64 x 64
@@ -25,6 +27,7 @@ Menu sprites are two frames of animation in *separate* PNG files.
 
 ![Menu Sprite](http://placehold.it/24x24) ![Tuxemon Menu Sprite](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bigfin-menu01.png) ![Tuxemon Menu Sprite](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bigfin-menu02.png) ![Tuxemon Menu Sprite](http://i.imgur.com/IGxf46S.gif)
 
+***
 
 # Status Icons
 
@@ -32,9 +35,11 @@ Icon Sprite: 7 x 7
 
 ![Icon Sprite](http://placehold.it/7x7) ![Icon Sprite](http://tuxemon.org/images/wiki/gfx/ui/icons/status/poison-icon.png)
 
-# Map
+***
 
-**For more information, please look at the [Creating Tilesets](https://github.com/Tuxemon/Tuxemon/wiki/creating-tilesets) and [Creating Maps](https://github.com/Tuxemon/Tuxemon/wiki/creating-maps) guides.**
+# [Maps](creating-maps) and [Tilesets](creating-tilesets)
+
+**For more information, please look at the [Creating Tilesets](creating-tilesets) and [Creating Maps](creating-maps) guides.**
 
 Tileset Size: *Any*
 
@@ -43,6 +48,8 @@ Tileset Size: *Any*
 Tile Size: 16 x 16
 
 ![Tile Size](http://placehold.it/16x16) ![Sign Sprite](http://tuxemon.org/images/wiki/gfx/sign.png)
+
+***
 
 # Character/NPC
 
@@ -63,9 +70,11 @@ Front Sprite: 64 x 64
 
 ![Front Sprite](http://placehold.it/64x64) ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/player/player_front.png)
 
-# Items
+***
 
-**For more information, please check out the [Creating Items](https://github.com/Tuxemon/Tuxemon/wiki/creating-items) guide.**
+# [Items](creating-items)
+
+**For more information, please check out the [Creating Items](creating-items) guide.**
 
 Item Sprite: 24 x 24
 
