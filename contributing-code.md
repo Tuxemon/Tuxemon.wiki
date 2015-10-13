@@ -5,3 +5,5 @@ Any of the issues on the [Tuxemon issue list](https://github.com/Tuxemon/Tuxemon
 
 # How do I contribute code?
 Tuxemon uses the ["Fork & Pull"](https://help.github.com/articles/using-pull-requests#fork--pull) method for code contributions. The *fork & pull* model lets anyone fork an existing repository and push changes to their personal fork without requiring access be granted to the source repository. The changes must then be pulled into the source repository by the project maintainer. This model reduces the amount of friction for new contributors and is popular with open source projects because it allows people to work independently without upfront coordination.
+
+**When you're ready to make a pull request, submit your pull to the "development" branch.** The "master" branch is used for releases.
