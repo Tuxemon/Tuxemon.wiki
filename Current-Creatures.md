@@ -3,13 +3,13 @@
 | Creature Name  | [Credits](https://github.com/Tuxemon/Tuxemon/blob/master/CREDITS.md) | Type | Sprite | Description
 |:-----------|:-----------|:-----------|:-----------|:-----------|
 | Bamboon | Mike Bramson | Wood | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bamboon-front.png) | .
-| Bigfin | Cavalcadeur and rsg167 | Water, Wood | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bigfin-front.png) | Evolution of Dollfin (tentative).
-| Djinnbo | Cavalcadeur and rsg167 | Water, Wood (error?) | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/djinnbo-front.png) | .
+| Bigfin | Cavalcadeur and rsg167 | Water | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bigfin-front.png) | Evolution of Dollfin (tentative).
+| Djinnbo | Cavalcadeur and rsg167 | Fire, Spectre | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/djinnbo-front.png) | .
 | Eyenemy | Cavalcadeur | Wood, Poison (error?) | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/eyenemy-front.png) | .
 | Bolt | TacoBot | Metal | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bolt-front.png) | Some relation to Nut.
 | Fruitera | Rawng, based on "Fruit bat starter" by jozzer26 | Wood | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/fruitera-front.png) | See [full-sized art](http://jozzer26.deviantart.com/art/Fruit-bat-starter-504344836).
 | Nut | TacoBot | Metal | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/nut-front.png) | Some relation to Bolt.
-| Rockitten | (Unattributed) | Earth | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/rockitten-front.png) | 
+| Rockitten | ShadowApex | Earth | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/rockitten-front.png) | 
 
 ## Proposed Creatures
 
