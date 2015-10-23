@@ -2,17 +2,19 @@
 
 | Creature Name  | [Credits](https://github.com/Tuxemon/Tuxemon/blob/master/CREDITS.md) | Type | Sprite | Description
 |:-----------|:-----------|:-----------|:-----------|:-----------|
-| Bamboon | Mike Bramson | Wood | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/bamboon-front.png) | .
-| Bigfin | Cavalcadeur and rsg167 | Water, Wood | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/bigfin-front.png) | Evolution of Dollfin (tentative).
-| Djinnbo | Cavalcadeur and rsg167 | Water, Wood (error?) | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/djinnbo-front.png) | .
-| Eyenemy | Cavalcadeur | Wood, Poison (error?) | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/eyenemy-front.png) | .
-| Bolt | TacoBot | Metal | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/bolt-front.png) | Some relation to Nut.
-| Fruitera | Rawng, based on "Fruit bat starter" by jozzer26 | Wood | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/fruitera-front.png) | See [full-sized art](http://jozzer26.deviantart.com/art/Fruit-bat-starter-504344836).
-| Nut | TacoBot | Metal | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/nut-front.png) | Some relation to Bolt.
-| Rockitten | (Unattributed) | Earth | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/rockitten-front.png) | 
+| Bamboon | Mike Bramson | Wood | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/bamboon-front.png?raw=true) | .
+| Bigfin | Cavalcadeur and rsg167 | Water, Wood | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/bigfin-front.png?raw=true) | Evolution of Dollfin (tentative).
+| Djinnbo | Cavalcadeur and rsg167 | Water, Wood (error?) | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/djinnbo-front.png?raw=true) | .
+| Eyenemy | Cavalcadeur | Wood, Poison (error?) | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/eyenemy-front.png?raw=true) | .
+| Bolt | TacoBot | Metal | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/bolt-front.png?raw=true) | Some relation to Nut.
+| Fruitera | Rawng, based on "Fruit bat starter" by jozzer26 | Wood | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/fruitera-front.png?raw=true) | See [full-sized art](http://jozzer26.deviantart.com/art/Fruit-bat-starter-504344836).
+| Nut | TacoBot | Metal | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/nut-front.png?raw=true) | Some relation to Bolt.
+| Rockitten | (Unattributed) | Earth | ![](https://github.com/Tuxemon/Tuxemon/tree/master/tuxemon/resources/gfx/sprites/battle/rockitten-front.png?raw=true) | 
 
 ## Proposed Creatures
 
+| Name | Credits | Type | Picture | Notes | Not in main game yet because ... 
+|:-----------|:-----------|:-----------|:-----------|:-----------|
 | Dandy Lion | ProfessorGreen | Wood | ![](http://i.imgur.com/7Do4Kwi.png?1) | [From the forum](https://forum.tuxemon.org/viewtopic.php?id=53) | No front or back sprites
 | Hoarse, Hoarseleg (deprecated), Equill, Hoarseshoo | rsg167 | | ![](http://i.imgur.com/4BlQlAf.png) ![](http://i.imgur.com/XuqzvRx.png) ![](http://i.imgur.com/NYlNmnP.png) ![](http://i.imgur.com/y1E1oa9.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=48) Hoarse evolves into Equill, Equill into Hoarseshoo. | No back sprite
 | "Axylightl" | Cavalcadeur | Water, Light (tentative) | ![](https://cloud.githubusercontent.com/assets/10488222/9065312/0fdc9112-3ad1-11e5-8646-8e909692c135.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43) | No back sprite.
