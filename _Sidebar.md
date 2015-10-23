@@ -24,6 +24,7 @@
 #### World
 * [Items](current-items)
 * [Techniques](techniques)
+* [Creatures](Current-Creatures)
 
 #### Networking
 * [Neteria Networking](neteria-networking)
