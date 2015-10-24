@@ -1,6 +1,6 @@
 This page describes the rules for making various graphical assets in Tuxemon. If you want to make graphics, adhere to the sizes listed on this page and submit your work to us! Graphical assets are all located under `resources/`. All sizes listed here are listed in pixels (width x height).
 
-New art should adhere to the palette in this image: ![Need a graphical web browser.](http://i.imgur.com/cSZhLZE.png)
+New art should adhere to the palette in this image: ![Need a graphical web browser.](http://i.imgur.com/cSZhLZE.png) - [download the GPL file from the forums](https://forum.tuxemon.org/viewtopic.php?id=58).
 
 If the palette lacks a color you need, mention it on the forums! :)
 
