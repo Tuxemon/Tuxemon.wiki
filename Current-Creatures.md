@@ -4,7 +4,7 @@
 |:-----------|:-----------|:-----------|:-----------|:-----------|
 | Bamboon | Mike Bramson | Wood | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bamboon-front.png) | .
 | Bigfin | Cavalcadeur and rsg167 | Water | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bigfin-front.png) | Evolution of Dollfin (tentative).
-| Djinnbo | Cavalcadeur and rsg167 | Fire, Spectre | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/djinnbo-front.png) | .
+| Djinnbo | Cavalcadeur and rsg167 | Fire, Spectre (error?) | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/djinnbo-front.png) | .
 | Eyenemy | Cavalcadeur | Wood, Poison (error?) | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/eyenemy-front.png) | .
 | Bolt | TacoBot | Metal | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bolt-front.png) | Some relation to Nut.
 | Fruitera | Rawng, based on "Fruit bat starter" by jozzer26 | Wood | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/fruitera-front.png) | See [full-sized art](http://jozzer26.deviantart.com/art/Fruit-bat-starter-504344836).
@@ -21,3 +21,4 @@
 | Dollfin | Cavalcadeur | Water, Wood | ![](https://cloud.githubusercontent.com/assets/10488222/9083137/cd878fea-3b68-11e5-80f4-d1530f85d666.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43) | Unclear why not in main game. Proposed prevolution of Bigfin.
 | Magma Turtle | Cavalcadeur | Fire, Earth (assumed) | ![](https://cloud.githubusercontent.com/assets/10488222/9083117/b0facb26-3b68-11e5-8f08-538d440941fb.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43) | Unclear why not in main game.
 | Nudiflot | Chris Sakkas | Water | ![](http://faow.referata.com/w/images/Nudiflot_Cropped.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite.
+| Miaownolith | Chris Sakkas | Earth | ![](http://faow.referata.com/w/images/Miaonolith.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite.
