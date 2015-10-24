@@ -21,4 +21,5 @@
 | Dollfin | Cavalcadeur | Water, Wood | ![](https://cloud.githubusercontent.com/assets/10488222/9083137/cd878fea-3b68-11e5-80f4-d1530f85d666.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43) | Unclear why not in main game. Proposed prevolution of Bigfin.
 | Magma Turtle | Cavalcadeur | Fire, Earth (assumed) | ![](https://cloud.githubusercontent.com/assets/10488222/9083117/b0facb26-3b68-11e5-8f08-538d440941fb.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43) | Unclear why not in main game.
 | Nudiflot | Chris Sakkas | Water | ![](http://faow.referata.com/w/images/Nudiflot_Cropped.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite.
-| Miaownolith | Chris Sakkas | Earth | ![](http://faow.referata.com/w/images/Miaonolith.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite.
+| Miaownolith | Chris Sakkas | Earth | ![](http://faow.referata.com/w/images/Miaonolith.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite. Evolution of Memnomnom.
+| Memnomnom | Chris Sakkas | Earth | ![](http://faow.referata.com/w/images/Memnomnom.png) [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite. Evolves into Miaownolith.
