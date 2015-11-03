@@ -2,6 +2,7 @@
 
 * [Roadmap](roadmap)
 * [Game Data](Game-Data)
+* [Debug Console](Tuxemon-Debug-Console)
 
 # Game
 
