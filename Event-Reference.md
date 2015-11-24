@@ -306,7 +306,7 @@ Creates an NPC and places him on the current map.
 Moves an NPC to a certain tile on the map.
 
 **Parameters**  
-`name`: The name of the NPC to be moved. 
+`name`: The name of the NPC to be moved.\n
 `tile_pos_x`: The X-tile coordinate to have the NPC to walk to.  
 `tile_pos_y`: The Y-tile coordinate to have the NPC to walk to.     
 
