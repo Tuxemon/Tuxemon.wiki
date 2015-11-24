@@ -25,6 +25,7 @@
     * [dialog](#dialog)
     * [screen_transition](#screen_transition)
     * [create_npc](#create_npc)
+    * [pathfind](#pathfind)
     * [start_battle](#start_battle)
     * [add_monster](#add_monster)
     * [random_encounter](#random_encounter)
@@ -301,6 +302,18 @@ Creates an NPC and places him on the current map.
 `create_npc Pine,1,6,maple,stand`  
 
 
+## pathfind
+Moves an NPC to a certain tile on the map.
+
+**Parameters**  
+`name`: The name of the NPC to be moved. 
+`tile_pos_x`: The X-tile coordinate to have the NPC to walk to.  
+`tile_pos_y`: The Y-tile coordinate to have the NPC to walk to.     
+
+ **Examples**  
+`pathfind Maple,2,3 
+`pathfind Pine,1,6
+
 ## start_battle  
 Start a battle with an NPC defined in `resources/db/npc`.
 
@@ -404,6 +417,5 @@ Plays an animation on the map. The `position` parameter can also be `player` if 
 **Examples**  
 `play_map_animation grass,0.1,noloop,player`  
 `play_map_animation sign01,0.4,loop,33,10`
-
 
 
