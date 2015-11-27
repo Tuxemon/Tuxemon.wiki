@@ -22,5 +22,5 @@
 | Magma Turtle | Cavalcadeur | Fire, Earth (assumed) | ![](https://cloud.githubusercontent.com/assets/10488222/9083117/b0facb26-3b68-11e5-8f08-538d440941fb.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43) | Unclear why not in main game.
 | Nudiflot | Chris Sakkas | Water | ![](http://faow.referata.com/w/images/Nudiflot_Cropped.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite.
 | Miaownolith | Chris Sakkas | Earth | ![](http://faow.referata.com/w/images/Miaonolith.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite. Evolution of Memnomnom.
-| Memnomnom | Chris Sakkas | Earth | ![](http://faow.referata.com/w/images/Memnomnom.png) [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite. Evolves into Miaownolith.
-| Pigabyte | josepharaoh99 | Metal | ![](https://cloud.githubusercontent.com/assets/15201616/11159504/19dfe2f2-8a2e-11e5-879d-3eb114bdde73.png) [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=72) | No menu sprites. 
+| Memnomnom | Chris Sakkas | Earth | ![](http://faow.referata.com/w/images/Memnomnom.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite. Evolves into Miaownolith.
+| Pigabyte | josepharaoh99 | Metal | ![](https://cloud.githubusercontent.com/assets/15201616/11159504/19dfe2f2-8a2e-11e5-879d-3eb114bdde73.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=72) | No menu sprites. 
