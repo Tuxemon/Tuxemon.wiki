@@ -1,6 +1,7 @@
 **Contents**
 * [Creating a new map](#creating-a-new-map)
 * [Setting Collision Areas](#setting-collision-areas)
+* [Using Animated Tiles](#using-animated-tiles)
 * [Map Events](#map-events)
 
 ## Introduction
@@ -125,10 +126,24 @@ If you don't want the player walking through walls, you'll need to set up some c
 
     ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial20.png)
 
-So now we have a room with collision areas so our character doesn't walk whereever they please. Now to really make it a fully fledged map, we need to add...
+So now we have a room with collision areas so our character doesn't walk wherever they please. 
+
+## Using Animated Tiles
+
+Tuxemon and the Tiled map editor also supports the use of animated tiles. This is great for things like water tiles or animated signs that can add more life to your map. If you want to include animated tiles in your map, use these simple steps:
+
+1. Open up the "Tile Animation Editor" after you have a new map created and tileset added.
+
+![](https://i.imgur.com/cXR820e.gif)
+
+2. Select the frames used in the animation and the time in milliseconds between each frame (defaults to 100ms)
+
+![](https://i.imgur.com/tkXIhHQ.gif)
+
+After that, you should be able to select the animated tile from the tilesheet (it will have a little film stripe across it) and place it on the map! 
 
 ## Map Events
 
-Actions and conditions are the heart of every map. They define events that happen on the map, what maps the map connects to, etc. 
+Now to really make it a fully fledged map, we need to add map events. Actions and conditions are the heart of every map. They define events that happen on the map, what maps the map connects to, etc. 
 
 [Continue to Map Events](map-editor-events)
