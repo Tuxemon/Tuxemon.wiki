@@ -13,7 +13,7 @@
 
 ## Proposed Creatures
 
-| Name | Credits | Type | Picture | Notes | Not in main game yet because ... 
+| Name | Credits | Type | Picture | Notes | Status
 |:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|
 | Dandy Lion | ProfessorGreen | Wood | ![](http://i.imgur.com/7Do4Kwi.png?1) | [From the forum](https://forum.tuxemon.org/viewtopic.php?id=53) | No front or back sprites
 | Hoarse, Hoarseleg (deprecated), Equill, Hoarseshoo | rsg167 | | ![](http://i.imgur.com/4BlQlAf.png) ![](http://i.imgur.com/XuqzvRx.png) ![](http://i.imgur.com/NYlNmnP.png) ![](http://i.imgur.com/y1E1oa9.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=48) Hoarse evolves into Equill, Equill into Hoarseshoo. | No back sprite
@@ -27,4 +27,6 @@
 | Foofle | josepharaoh99 |  | ![](https://cloud.githubusercontent.com/assets/15201616/11225394/ea02c0e6-8d47-11e5-9e49-df093e3e802b.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43) | No menu sprites. A fluffy, mischievous creature.
 | Shammer | josepharaoh99 | | ![](https://cloud.githubusercontent.com/assets/15201616/11225393/e67566e0-8d47-11e5-8393-37f1e0077f9d.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43) | No menu sprites. A tough cave dog. 
 | Rhincus | josepharaoh99 | | ![](https://cloud.githubusercontent.com/assets/15201616/11304967/52adccee-8f78-11e5-89b8-0146b43dd1f2.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=72) | No menu sprites.
-| Drokoro | moritz_gunz | | ![](http://orig15.deviantart.net/4665/f/2015/322/9/1/drokoro_by_jorgeob-d9h370m.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=71) | No menu sprites.
+| Drokoro | moritz_gunz | | ![](http://orig15.deviantart.net/4665/f/2015/322/9/1/drokoro_by_jorgeob-d9h370m.png) ![](http://orig14.deviantart.net/e89e/f/2015/322/3/d/drokoro_back_by_jorgeob-d9h370k.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=71) | No menu sprites.
+| "Eyenemy's Evolution" | Cavalcadeur | | ![](https://cloud.githubusercontent.com/assets/10488222/11157390/6493be2c-8a51-11e5-844b-7a0838c57731.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43&p=2) | No menu or back sprites.
+| "Weird Cat" | Cavalcadeur | | ![](https://cloud.githubusercontent.com/assets/10488222/11164213/1bb47f72-8aea-11e5-872a-e598749f1a44.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43&p=2) | No menu or back sprites.
