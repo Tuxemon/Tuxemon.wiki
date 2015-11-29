@@ -12,6 +12,12 @@
 | Type 2 | n/a
 | Weight | 25
 
+## Sprites
+
+| Front | Back | Menu
+|:------|:-----|:-----|
+| ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/fruitera-front.png) | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/fruitera-back.png) | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/fruitera-menu01.png) ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/fruitera-menu02.png)
+
 ## Game Locations
 
 | Location | Details
@@ -35,12 +41,6 @@
 |:-----|:--------------|
 | [Pound](Pound-Technique) | 2
 | [Poison Sting](Poison-Sting-Technique) | 2
-
-## Sprites
-
-| Front | Back | Menu
-|:------|:-----|:-----|
-| ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/fruitera-front.png) | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/fruitera-back.png) | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/fruitera-menu01.png) ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/fruitera-menu02.png)
 
 ## Attribution
 
