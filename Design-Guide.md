@@ -6,6 +6,7 @@ With that out of the way, if you would like to see what has already been done, o
 
 * [Design Guide (this page)](Design-Guide)    
 * [Contributing Art](contributing-art)    
+* [Current Creatures](Current-Creatures)
 * [Creating Creatures](creating-creatures)    
 * [Creating Tilesets](creating-tilesets)    
 * [Creating Technique Animations](creating-technique-animations)
