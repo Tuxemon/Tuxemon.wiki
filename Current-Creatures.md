@@ -30,3 +30,4 @@
 | Drokoro | moritz_gunz | | ![](http://orig15.deviantart.net/4665/f/2015/322/9/1/drokoro_by_jorgeob-d9h370m.png) ![](http://orig14.deviantart.net/e89e/f/2015/322/3/d/drokoro_back_by_jorgeob-d9h370k.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=71) | No menu sprites.
 | "Eyenemy's Evolution" | Cavalcadeur | | ![](https://cloud.githubusercontent.com/assets/10488222/11157390/6493be2c-8a51-11e5-844b-7a0838c57731.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43&p=2) | No menu or back sprites.
 | "Weird Cat" | Cavalcadeur | | ![](https://cloud.githubusercontent.com/assets/10488222/11164213/1bb47f72-8aea-11e5-872a-e598749f1a44.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43&p=2) | No menu or back sprites.
+| Sumobug | tamashihoshi | | ![](https://i.imgur.com/Jua9CVB.png) ![](http://i.imgur.com/gTY0BA9.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=74) | 
