@@ -23,7 +23,8 @@ http://docs.tuxemon.org/
 * [Creatures](creating-creatures)
 * [Items](creating-items)
 * [Techniques](creating-techniques)
-* [Art](graphics-sizes)
+* [Graphic Sizes](graphics-sizes)
+* [Art](Design-Guide)
 * [Music](creating-music)
 * [Writing](create-writing)
 * [Artificial Intelligence](creating-ais) - how to create and modify AI behavior
