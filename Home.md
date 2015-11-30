@@ -19,7 +19,7 @@ http://docs.tuxemon.org/
 #### Artwork
 * [Design Style Guide](Design-Guide)
 * [Contributing Art](contributing-art)
-* [Graphic Sizes](graphic-sizes)
+* [Graphic Sizes](graphics-sizes)
 
 #### What can I create, and how?
 * [Maps](creating-maps) - the world the player walks around in
