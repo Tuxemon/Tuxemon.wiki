@@ -15,3 +15,15 @@ With that out of the way, if you would like to see what has already been done, o
 ### Getting Started
 [Spriting tutorial link](http://the-godlings-rapture.deviantart.com/art/Spriting-Fakemon-Tutorial-V-3-280927794)
 
+With enough time and practice, anyone can make sprites. There are many free and open source tools available that you can use for creating sprites. Many use [GIMP](https://www.gimp.org/) or [Aseprite](http://www.aseprite.org/), but even a basic paint program will work fine.
+
+Your first attempts at spriting may be met with criticism, but this criticism should be viewed constructively to help make your sprites better. Ignore the people who say "it's garbage" and take the advice of the others where you can. No one can sprite perfectly at first. 
+
+### Style
+Tuxemon sprites should be created with minimal highlights and dithering. The color limit for a sprite should be 16 unique colors: transparency, white, black, and 13 other colors. If black or white is not being used, then that color space can be used for an extra color. All sprite images should also be saved as .png files. The PNG format is a lossless image format that will make sure that your images do not degrade in quality when you save them.
+
+When creating your sprite, ensure that it is not facing you head-on. All monster sprites should be facing in way that makes it look like they are facing their opponent.
+
+### Sizing
+Both front sprites and back sprites have a limit of 64x64 pixels, but very few should get close to that. Only large monsters should reach this full size limit. Monsters that are physically smaller should have smaller sprites, so they look smaller in comparison to the larger monsters in the game.
+
