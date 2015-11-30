@@ -22,6 +22,11 @@
 * [Artificial Intelligence](creating-ais)
 * [Code Contributions](contributing-code)
 
+#### Artwork
+* [Design Style Guide](Design-Guide)
+* [Contributing Art](contributing-art)
+* [Graphic Sizes](graphics-sizes)
+
 #### World
 * [Items](current-items)
 * [Techniques](techniques)
