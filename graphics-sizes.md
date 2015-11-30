@@ -1,14 +1,7 @@
 This page describes the rules for making various graphical assets in Tuxemon. If you want to make graphics, adhere to the sizes listed on this page and submit your work to us! Graphical assets are all located under `resources/`. All sizes listed here are listed in pixels (width x height).
 
-New art should adhere to the palette in this image, which can also download this palette as a GPL file [here](http://www.tuxemon.org/files/Tuxemon.gpl):     
-![Need a graphical web browser.](https://i.imgur.com/6CkNRC9.png)
-
-If the palette lacks a color you need, mention it on the forums! :)
-
-Alternatively, artwork colors can be converted to fit the Tuxemon palette by using the [PySNESify](https://github.com/ShadowApex/pysnesify) utility, which will change each pixel color to its closest color available from the SNES/GBA era platforms.
-
 # [Monster Sprites](creating-creatures)
-**For more information, please check out the [Creating Creatures](creating-creatures) guide.**
+**For more information, please check out the [Artwork Design Guide](Design-Guide) and the [Creating Creatures](creating-creatures) guide.**
 You can view a very good spriting tutorial [here](http://the-godlings-rapture.deviantart.com/art/Spriting-Fakemon-Tutorial-V-3-280927794) for pointers on creating monster sprites. 
 
 Front Sprite: 64 x 64
