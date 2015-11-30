@@ -14,6 +14,8 @@ When creating content, you might want to create a cool new creature. This page w
 
 --------------------
 
+Before creating your creature, consider reading the [Tuxemon Design Guide](Design-Guide) for more information on the style your monster should have.
+
 Creatures in Tuxemon can have up to **two types**. Consider looking at the [creature types page](creature-types) for the current list of available types. If your creature doesn't fall into one of these types, you may want to propose a new type to be included in the game on the [Tuxemon Ideas Forum](http://forum.tuxemon.org/viewforum.php?id=9), the [Tuxemon subreddit](http://www.reddit.com/r/tuxemon), or [emailing us](mailto:info@tuxemon.org) directly.
 
 Once you have decided on the type(s) of your creature, consider what the creature might morph into, what [techniques](techniques) your creature might learn, and at what level it will learn them.
