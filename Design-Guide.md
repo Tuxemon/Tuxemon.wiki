@@ -22,7 +22,13 @@ With enough time and practice, anyone can make sprites. There are many free and 
 Your first attempts at spriting may be met with criticism, but this criticism should be viewed constructively to help make your sprites better. Ignore the people who say "it's garbage" and take the advice of the others where you can. No one can sprite perfectly at first. 
 
 ### Style
-Tuxemon sprites should be created with minimal highlights and dithering. The color limit for a sprite should be 16 unique colors: transparency, white, black, and 13 other colors. If black or white is not being used, then that color space can be used for an extra color. All sprite images should also be saved as .png files. The PNG format is a lossless image format that will make sure that your images do not degrade in quality when you save them.
+Tuxemon sprites should be created with minimal highlights and dithering. The color limit for a sprite should be 16 unique colors: transparency, white, black, and 13 other colors. If black or white is not being used, then that color space can be used for an extra color. New art should adhere to the palette in this image, which can also download this palette as a GPL file [here](http://www.tuxemon.org/files/Tuxemon.gpl):     
+
+![Need a graphical web browser.](https://i.imgur.com/6CkNRC9.png)
+
+If the palette lacks a color you need, mention it on the forums! Alternatively, artwork colors can be converted to fit the Tuxemon palette by using the [PySNESify](https://github.com/ShadowApex/pysnesify) utility, which will change each pixel color to its closest color available from the SNES/GBA era platforms.
+
+All sprite images should also be saved as .png files. The PNG format is a lossless image format that will make sure that your images do not degrade in quality when you save them.
 
 When creating your sprite, ensure that it is not facing you head-on. All monster sprites should be facing in way that makes it look like they are facing their opponent.
 
