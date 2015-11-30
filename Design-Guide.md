@@ -36,4 +36,7 @@ Monster sprites should try using "selective outlining" for your monster's outlin
 When creating outlines, you should also try to avoid using "jaggies" in the outline:    
 ![](http://i.imgur.com/S2dbRxm.gif)
 
+You should also try and avoid using too much anti-aliasing. You only want to use as much AA as is necessary to smooth the edge. If you use too much, the edges can look blurry, and you lose the crispness of the line.
+![](https://i.imgur.com/SQu3W0U.png)
+
 These examples come from [this tutorial](http://pixeljoint.com/forum/forum_posts.asp?TID=11299) which has a lot of great spriting tips that recommend these things.
