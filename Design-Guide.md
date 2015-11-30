@@ -29,6 +29,11 @@ When creating your sprite, ensure that it is not facing you head-on. All monster
 ### Sizing
 Both front sprites and back sprites have a limit of 64x64 pixels, but very few should get close to that. Only large monsters should reach this full size limit. Monsters that are physically smaller should have smaller sprites, so they look smaller in comparison to the larger monsters in the game.
 
+### Dithering
+As mentioned in the style section, sprites should use a minimal amount of dithering. Here is an example of too much dithering compared to one with minimal dithering:
+
+![](https://i.imgur.com/Q1EJDgZ.png)
+
 ### Outlining
 Monster sprites should try using "selective outlining" for your monster's outlines, instead of black lines, like this:    
 ![](http://i.imgur.com/Wy2dNeD.png)
