@@ -27,3 +27,11 @@ When creating your sprite, ensure that it is not facing you head-on. All monster
 ### Sizing
 Both front sprites and back sprites have a limit of 64x64 pixels, but very few should get close to that. Only large monsters should reach this full size limit. Monsters that are physically smaller should have smaller sprites, so they look smaller in comparison to the larger monsters in the game.
 
+### Outlining
+Monster sprites should try using "selective outlining" for your monster's outlines, instead of black lines, like this:    
+![](http://i.imgur.com/Wy2dNeD.png)
+
+When creating outlines, you should also try to avoid using "jaggies" in the outline:    
+![](http://i.imgur.com/S2dbRxm.gif)
+
+These examples come from [this tutorial](http://pixeljoint.com/forum/forum_posts.asp?TID=11299) which has a lot of great spriting tips that recommend these things.
