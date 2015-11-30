@@ -14,12 +14,11 @@
 ## Proposed Creatures
 
 | Name | Credits | Type | Sprites | Menu Sprites | Notes | Status
-|:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|
+|:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|
 | Dandy Lion | ProfessorGreen | Wood | ![](http://i.imgur.com/7Do4Kwi.png?1) | | [From the forum](https://forum.tuxemon.org/viewtopic.php?id=53) | No front or back sprites
 | Hoarse, Hoarseleg (deprecated), Equill, Hoarseshoo | rsg167 | | ![](http://i.imgur.com/4BlQlAf.png) ![](http://i.imgur.com/XuqzvRx.png) ![](http://i.imgur.com/NYlNmnP.png) ![](http://i.imgur.com/y1E1oa9.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=48) Hoarse evolves into Equill, Equill into Hoarseshoo. | No back sprite
 | Axylightl | Cavalcadeur | Water, Light (tentative) | ![](https://cloud.githubusercontent.com/assets/10488222/9065312/0fdc9112-3ad1-11e5-8646-8e909692c135.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43) | No back sprite.
 | Dollfin | Cavalcadeur | Water, Wood | ![](https://cloud.githubusercontent.com/assets/10488222/9083137/cd878fea-3b68-11e5-80f4-d1530f85d666.png) ![](https://cloud.githubusercontent.com/assets/10488222/9566432/a0906eca-4f05-11e5-92df-1384b0f9e14a.png) | ![](https://cloud.githubusercontent.com/assets/10488222/9566298/eb2717ea-4f00-11e5-92e6-4b902fae7269.png) ![](https://cloud.githubusercontent.com/assets/10488222/9566300/f25dfa42-4f00-11e5-8ed9-dbc40252c596.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43) | Unclear why not in main game. Proposed prevolution of Bigfin.
-
 | Magma Turtle | Cavalcadeur | Fire, Earth (assumed) | ![](https://cloud.githubusercontent.com/assets/10488222/9083117/b0facb26-3b68-11e5-8f08-538d440941fb.png) | ![](https://cloud.githubusercontent.com/assets/10488222/9566303/12fe2998-4f01-11e5-8375-0c7a75b33c5d.png) ![](https://cloud.githubusercontent.com/assets/10488222/9566305/18c2a368-4f01-11e5-81d3-ffd1a33cff1b.png)  | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43) | Unclear why not in main game.
 | Nudiflot | Chris Sakkas | Water | ![](http://faow.referata.com/w/images/Nudiflot_Cropped.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite.
 | Miaownolith | Chris Sakkas | Earth | ![](http://faow.referata.com/w/images/Miaonolith.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite. Evolution of Memnomnom.
