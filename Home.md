@@ -16,11 +16,6 @@ http://docs.tuxemon.org/
 #### Lore
 * [Creature Types](creature-types)
 
-#### Artwork
-* [Design Style Guide](Design-Guide)
-* [Contributing Art](contributing-art)
-* [Graphic Sizes](graphics-sizes)
-
 #### What can I create, and how?
 * [Maps](creating-maps) - the world the player walks around in
 * [Quests/Events](map-editor-events) - the events and stories that take place in the game
@@ -33,6 +28,11 @@ http://docs.tuxemon.org/
 * [Writing](create-writing)
 * [Artificial Intelligence](creating-ais) - how to create and modify AI behavior
 * [Code Contributions](contributing-code)
+
+#### Artwork
+* [Design Style Guide](Design-Guide)
+* [Contributing Art](contributing-art)
+* [Graphic Sizes](graphics-sizes)
 
 #### World
 * [Items](current-items)
