@@ -31,3 +31,8 @@ Currently there are five proposed type matchups based on this cycle:
 
 ![wuxing](https://git.tuxemon.org:3000/uploads/tuxemon/tuxemon/6e8043833a/wuxing.png)
 
+In A, an attack is weak against the element that it Generates and strong against the element that it Overcomes. 
+In B, an attack is weak against the element that Overcomes it and strong against the element that Generates it.
+In C, an attack is weak against the element that it Generates, strong against the element that it Overcomes and strong against the element that Generates it. 
+In D, an attack is weak against the element that Overcomes it, strong against the element that Generates it and strong against the element that it Overcomes.
+In E, an attack is weak against the element that it Generates, strong against the element that it Overcomes, weak against the element that Overcomes it and strong against the element that Generates it.
