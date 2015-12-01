@@ -37,7 +37,7 @@ This page is a reference for all the available actions and conditions available 
 
 # Condition Reference
 
-Here is a list of currently implemented conditions. New event conditions can be created by creating a new function under the **core.components.event.Event** class:
+Here is a list of currently implemented conditions. New event conditions can be created by creating a new method under the **core.components.event.condition** module:
 
 ## true
 The `true` condition will always evaluate to *True* (unless the "not" operator is used)
