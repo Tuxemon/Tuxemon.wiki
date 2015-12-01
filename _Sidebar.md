@@ -7,6 +7,7 @@
 # Game
 
 #### Lore
+* [World Lore](World-Lore)
 * [Creature Types](creature-types)
 
 #### What can I create, and how?
