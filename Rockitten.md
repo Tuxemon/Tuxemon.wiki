@@ -2,9 +2,9 @@
 
 **Rockitten** is an [Earth-type](Earth-Type) monster.
 
-![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/tuxemon_zpssn0lh5l2.jpg)
+![](http://i.imgur.com/cqYEEnn.png)
 
-[source](https://forum.tuxemon.org/viewtopic.php?pid=374)
+[source 1](https://forum.tuxemon.org/viewtopic.php?pid=374) [2](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/tuxemon_zpssn0lh5l2.jpg)
 
 | Name | Stat
 |:-------|:--------|
@@ -18,8 +18,10 @@
 |:------|:-----|:-----|
 | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/rockitten-front.png) | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/rockitten-back.png) | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/rockitten-menu01.png) ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/rockitten-menu02.png)
 
-Alternative sprite by Leo
+#### Alternative Sprites
 ![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/rokitten_zpss65ojtlb.png)
+
+by Leo
 
 ## Game Locations
 
