@@ -4,7 +4,7 @@
 
 *This world lore was made by [jobashi](https://forum.tuxemon.org/profile.php?id=27) as is currently considered cannon.*
 
-I also that as an open-source implementation, it'd be interesting if it'd play around with some of the concepts & teach a little about open-source software.
+As an open-source implementation, it'd be interesting if it'd play around with some of the concepts & teach a little about open-source software.
  
 I think it would be interesting if the inhabitants of the game were (to varying degrees) aware that they lived in a virtual reality. Tuxemon are sentient beings just like the humans of their world, but metaphysically their reality is a video-game (again, not everyone in the setting is aware of this fact). As such, while game-mechanics should be logical and internally-consistent, there's no need to explain them further within the setting. Game mechanics work the way they do in their universe because their universe is a game coded to have those mechanics.   
  
