@@ -7,3 +7,4 @@ Here is a list of the current techniques available in Tuxemon. The current list 
 | 2 | Poison Sting | poison,damage | Poison | | 40 | special | ![greendrip](http://i.imgur.com/okiTnlO.gif)
 | 3 | Water Shot | damage | Water | | 40 | special | ![watershot](http://i.imgur.com/ycqQuZ2.gif)
 | 4 | Bite | damage | Normal | | 50 | physical | ![teeth](http://i.imgur.com/AfepcXM.gif)
+| 5 | Ground Spike | damage | Earth | | 60 | physical | ![spike](http://i.imgur.com/fTOHZq6.gif)
