@@ -5,5 +5,5 @@ Here is a list of the current techniques available in Tuxemon. The current list 
 |:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|
 | 1 | Pound | damage | Normal | | 50 | physical | powerslash
 | 2 | Poison Sting | poison,damage | Poison | | 40 | special | greendrip
-| 3 | Water Shot | damage | Water | | 40 | special | watershot
+| 3 | Water Shot | damage | Water | | 40 | special | ![](http://i.imgur.com/ycqQuZ2.gif)
 | 4 | Bite | damage | Normal | | 50 | physical | teeth
