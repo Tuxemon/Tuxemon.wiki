@@ -20,7 +20,7 @@
 
 | Name | Credits | Type | Sprites | Menu Sprites | Notes | Status
 |:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|
-| Dandy Lion | ProfessorGreen | Wood | ![](http://i.imgur.com/7Do4Kwi.png?1) | | [From the forum](https://forum.tuxemon.org/viewtopic.php?id=53) | No front or back sprites
+| [Dandy Lion](Dandy-Lion) | ProfessorGreen | Wood | ![](http://i.imgur.com/7Do4Kwi.png?1) | | [From the forum](https://forum.tuxemon.org/viewtopic.php?id=53) | No front or back sprites
 | Hoarse, Hoarseleg (deprecated), Equill, Hoarseshoo | rsg167 | | ![](http://i.imgur.com/4BlQlAf.png) ![](http://i.imgur.com/XuqzvRx.png) ![](http://i.imgur.com/NYlNmnP.png) ![](http://i.imgur.com/y1E1oa9.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=48) Hoarse evolves into Equill, Equill into Hoarseshoo. | No back sprite
 | Nudiflot | Chris Sakkas | Water | ![](http://faow.referata.com/w/images/Nudiflot_Cropped.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite.
 | Miaownolith | Chris Sakkas | Earth | ![](http://faow.referata.com/w/images/Miaonolith.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite. Evolution of Memnomnom.
