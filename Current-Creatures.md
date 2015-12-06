@@ -33,7 +33,7 @@
 | "Weird Cat" | Cavalcadeur | | ![](https://cloud.githubusercontent.com/assets/10488222/11164213/1bb47f72-8aea-11e5-872a-e598749f1a44.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43&p=2) | No menu or back sprites.
 | Unnamed | Cavalcadeur | | ![](https://cloud.githubusercontent.com/assets/10488222/11154238/63aad134-8a3e-11e5-8e0d-739a7e582bf6.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=43&p=2) |
 | Tigrock | Leo | Metal | ![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/tigrock_zps8e7m6mmq.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?pid=378) | Second evolution of Rockitten.
-| Firefox | Chris Sakkas | Fire | ![](http://faow.referata.com/w/images/TXMN-Firefox.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) |
+| Foxfire | Chris Sakkas | Fire | ![](http://faow.referata.com/w/images/TXMN-Firefox.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) |
 | Rockat | Leo | Earth | ![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/rockat_zps6t6kpenk.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=76) | First evolution of Rockitten.
 | Ghosteeth | tamashihoshi | Metal | ![](http://i.imgur.com/ovpFK7A.png) ![](http://i.imgur.com/lR8FURn.png) | ![](http://i.imgur.com/9IaBHYf.png) ![](http://i.imgur.com/QRximra.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=74) | 
 | Propellercat | tamashihoshi, TheSplashDragon | Metal | ![](http://i.imgur.com/few2GmD.png) ![](http://i.imgur.com/ywJsWUj.png) | ![](http://i.imgur.com/fUc3w5n.png) ![](http://i.imgur.com/jqrY89w.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=74) | 
