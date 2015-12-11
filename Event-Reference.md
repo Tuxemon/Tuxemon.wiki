@@ -215,7 +215,7 @@ Teleports the player to a given position on a map with a screen transition over 
 
 
 ## call_event
-Executes the actions from another event. This can be especially useful for scenarios where you might need multiple sets of conditions that could be true, such as executing an action when the player is at a certain position OR has a certain item in their inventory.
+Executes the actions from another event, ignoring its conditions. This can be especially useful for scenarios where you might need multiple sets of conditions that could be true, such as executing an action when the player is at a certain position OR has a certain item in their inventory.
 
 **Parameters**  
 `event_id`: The id of the event whos actions should be executed.  
