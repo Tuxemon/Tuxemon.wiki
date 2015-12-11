@@ -4,6 +4,7 @@
     * [true](#true)
     * [player_at](#player_at)
     * [player_facing](#player_facing)
+    * [player_facing_tile](#player_facing_tile)
     * [player_moved](#player_moved)
     * [inventory_contains](#inventory_contains)
     * [combat_started](#combat_started)
@@ -16,6 +17,7 @@
 * [Action Reference](#action-reference)
     * [teleport](#teleport)
     * [transition_teleport](#transition_teleport)
+    * [call_event](#call_event)
     * [set_variable](#set_variable)
     * [play_sound](#play_sound)
     * [play_music](#play_music)
@@ -71,6 +73,16 @@ Check to see if the player is facing: `up`, `down`, `left` or `right`.
 **Examples**  
 `is player_facing up`  
 `not player_facing down`
+
+
+## player_facing_tile
+Check to see if the player is facing a particular tile. This event will check the event object's `X`, `Y` coordinates for the tile to check for.
+
+**Parameters**  
+`None`
+
+**Examples**  
+`is player_facing_tile`  
 
 
 ## player_moved
@@ -200,6 +212,17 @@ Teleports the player to a given position on a map with a screen transition over 
 **Examples**  
 `teleport map2.tmx,1,6,1.5`  
 `teleport room1.tmx,8,1,4`
+
+
+## call_event
+Executes the actions from another event. This can be especially useful for scenarios where you might need multiple sets of conditions that could be true, such as executing an action when the player is at a certain position OR has a certain item in their inventory.
+
+**Parameters**  
+`event_id`: The id of the event whos actions should be executed.  
+
+**Examples**   
+`call_event 11`    
+`call_event 8`
 
 
 ## set_variable
