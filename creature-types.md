@@ -22,7 +22,7 @@ Tuxemon's creature types are based on the five-element theory of [Wu Xing](https
 * Metal fortifies Water (minerals in water)
 * Water nourishes Wood
 
-![wuxing-cycle](https://git.tuxemon.org:3000/uploads/tuxemon/tuxemon/1d37e5c522/wuxing-cycle.png)
+![wuxing-cycle](http://www.macrobiotics.co.uk/articles/images/five-elements.jpg)
 
  &nbsp;
 
