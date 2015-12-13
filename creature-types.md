@@ -8,6 +8,8 @@
 ## Origins
 Tuxemon's creature types are based on the five-element theory of [Wu Xing](https://en.wikipedia.org/wiki/Wu_Xing). The doctrine of five phases describes this:
 
+![wuxing-cycle](http://www.macrobiotics.co.uk/articles/images/five-elements.jpg)
+
 ### Overcoming Cycle
 * Wood parts Earth (such as roots; or, Trees can prevent soil erosion)
 * Earth dams (or muddles or absorbs) Water
@@ -22,7 +24,7 @@ Tuxemon's creature types are based on the five-element theory of [Wu Xing](https
 * Metal fortifies Water (minerals in water)
 * Water nourishes Wood
 
-![wuxing-cycle](http://www.macrobiotics.co.uk/articles/images/five-elements.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/9/91/Wu_Xing.png)
 
  &nbsp;
 
