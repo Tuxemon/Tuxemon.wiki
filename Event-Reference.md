@@ -25,6 +25,7 @@
     * [pause_music](#pause_music)
     * [fadeout_music](#fadeout_music)
     * [dialog](#dialog)
+    * [dialog_chain](#dialog_chain)
     * [screen_transition](#screen_transition)
     * [create_npc](#create_npc)
     * [pathfind](#pathfind)
@@ -298,6 +299,20 @@ Opens the dialog box with provided text. For line breaks, use the `\n` character
 **Examples**  
 `dialog Red:\n This is some dialog!`  
 `dialog ${{name}}:\n Hello there! \nHow are you?`  
+
+
+## dialog_chain
+Opens a chain of dialog with provided text. For line breaks, use the `\n` character. To end a chain of dialog, you **must** have the `${{end}}` special keyword as its own action. You may also use special variables in dialog events. Here is a list of available variables:
+    
+* `${{name}}` - The current player's name.
+
+**Parameters**  
+`text`: The text to display in a dialog window.
+
+**Examples**  
+`dialog_chain Red:\n This is some dialog!`  
+`dialog_chain ${{name}}:\n Hello there! \nHow are you?`  
+`dialog_chain ${{end}}`    
 
 
 ## screen_transition
