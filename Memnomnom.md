@@ -14,8 +14,15 @@
 |:------|:-----|:-----|
 | ![](http://faow.referata.com/w/images/Memnonnom_64x64.png) | N/A | ![](http://faow.referata.com/w/images/Memnomnom-Menu-1.png) ![](http://faow.referata.com/w/images/Memnomnom-Menu-2.png)
 
-![](http://faow.referata.com/w/images/Memnomnom.png)
+### Alternative Sprites
 Original sprite.
+![](http://faow.referata.com/w/images/Memnomnom.png)
+
+Red/Blue-style Devamp
+![](http://faow.referata.com/w/images/Memnomnom_RBG_devamp.png)
+
+Gold/Silver-style Devamp
+![](http://faow.referata.com/w/images/Memnomnon-devamp.png) ![](http://faow.referata.com/w/images/Memnomnom_devamp_-_diff_colours.png)
 
 ## Game Locations
 
@@ -40,6 +47,8 @@ Original sprite.
 |:-----|:--------------|
 | ? | ?
 
+## Evolution
+Evolves into [[Miaownolith]]
 
 ## Attribution
 
