@@ -20,6 +20,7 @@
 
 #### Alternative Sprites
 ![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/rokitten_zpss65ojtlb.png)
+![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/portraits_zpsnbu1gkwf.png)
 
 by Leo
 
@@ -45,3 +46,6 @@ by Leo
 | Name | Level Learned
 |:-----|:--------------|
 | ?? | ??
+
+## Evolutions
+[[Rockat]], then [[Tigrock]]
