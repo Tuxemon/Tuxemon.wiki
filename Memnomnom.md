@@ -50,6 +50,10 @@ Gold/Silver-style Devamp
 ## Evolution
 Evolves into [[Miaownolith]]
 
+## Basis
+* Memnomnom's dead tail is based on the Ancient Egyptian practice of mummifying cats.
+* The name comes from Agamemnon, whose burial mask Memnomnom's mask is based upon, and "nom nom nom". 
+
 ## Attribution
 
 **Memnomnom** was created by [Chris Sakkas](Chris Sakkas) and [posted on the forums](https://forum.tuxemon.org/viewtopic.php?pid=381#p381).
