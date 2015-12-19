@@ -48,4 +48,4 @@ Unknown, then [[Maloch]]
 ## Basis
 * Lambert is based on the seeds of the mountain devil shrub, which look like devil heads. Its seed armour is based on the gum nut. 
 * Lambert comes from the mountain devil's Latin name, Lambertia formosa
-* Its final evolution, Maloch, is based on the thorny devil, which is also sometimes called "moloch" or "mountain devil". Like the mountain devil shrub, it is found in Australia.
+* Its final evolution, Maloch, is based on the thorny devil lizard, which is also sometimes called "moloch" or "mountain devil". Like the mountain devil shrub, it is found in Australia.
