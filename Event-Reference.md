@@ -28,6 +28,7 @@
     * [dialog_chain](#dialog_chain)
     * [screen_transition](#screen_transition)
     * [create_npc](#create_npc)
+    * [remove_npc](#remove_npc)
     * [pathfind](#pathfind)
     * [start_battle](#start_battle)
     * [add_monster](#add_monster)
@@ -326,7 +327,7 @@ Fades the screen to black and back over `x` seconds.
 
 
 ## create_npc
-Creates an NPC and places him on the current map.
+Creates an NPC and places them on the current map.
 
 **Parameters**  
 `name`: The name of the NPC to create. This NPC should exist in `resources/db/npc` in JSON format.  
@@ -338,6 +339,17 @@ Creates an NPC and places him on the current map.
  **Examples**  
 `create_npc Maple,2,3,maple,wander`  
 `create_npc Pine,1,6,maple,stand`  
+
+
+## remove_npc
+Removes an NPC from the current map.
+
+**Parameters**  
+`name`: The name of the NPC to remove.  
+
+ **Examples**  
+`remove_npc Maple`  
+`remove_npc Pine`  
 
 
 ## pathfind
