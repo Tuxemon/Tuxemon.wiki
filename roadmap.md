@@ -19,11 +19,11 @@
 
 ## Version 0.4 Goals
 
-- Saving/Loading
+- ~~Saving/Loading~~
 - Experience animations
 - Capture animations
 - Out of combat creature sorting
-- Creature storage system
+- ~~Creature storage system~~
 - Creature Pages
 - Add single-player campaign
 - Community map repository
