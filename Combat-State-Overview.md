@@ -1,5 +1,5 @@
 # Combat State Overview
-This page provides a general overview of how the `Combat` state works. The combat state is divided into two main "phases": the "decision phase" and the "action phase". For non-server games, there is also an additional "draw phase" which draws and animates the results of the action phase.
+This page provides a general overview of how the `Combat` state works. The combat state is divided into two main "phases": the **"decision phase"** and the **"action phase"**. For non-server games, there is also an additional **"draw phase"** which draws and animates the results of the action phase.
 
 # Summary
 Here is a short summary of the game logic for combat:
