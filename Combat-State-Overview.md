@@ -15,9 +15,12 @@ The action phase is responsible for carrying out the actions that the players ha
 
 Here is an explanation for each of these sub-phases:
 
-* **Pre-Action Phase** - Effects on monsters that happen *before* the players' actions are carried out.
+* **Pre-Action Phase** - Effects on monsters that happen *before* **all** players' actions are carried out.
 * **Action Phase** - Each player's actions are carried out.
-* **Post-Action Phase** - Effects on monsters that happen *after* all players' actions have been carried out
+  * **Pre-Action** - Effects on monster *before* they carry out their individual action.
+  * **Action** - Single player's action is resolved.
+  * **Post-Action** - Effects on monster *after* they carry out their individual action.
+* **Post-Action Phase** - Effects on monsters that happen *after* **all** players' actions have been carried out
 
 Here is a break-down of exactly how the action phase should be resolved:
 
