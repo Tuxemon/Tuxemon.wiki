@@ -1,9 +1,3 @@
-# Development
-
-* [Roadmap](roadmap)
-* [Game Data](Game-Data)
-* [Debug Console](Tuxemon-Debug-Console)
-
 # Game
 
 #### Lore
@@ -32,6 +26,16 @@
 * [Items](current-items)
 * [Techniques](techniques)
 * [Creatures](Current-Creatures)
+
+# Development
+
+#### General
+* [Roadmap](roadmap)
+* [Game Data](Game-Data)
+* [Debug Console](Tuxemon-Debug-Console)
+
+#### Combat
+* [Combat State Overview](Combat-State-Overview)
 
 #### Networking
 * [Neteria Networking](neteria-networking)
