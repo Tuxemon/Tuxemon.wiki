@@ -5,16 +5,6 @@ http://docs.tuxemon.org/
 
 ![Keyboard scrolling](http://tuxemon.org/images/tuxemon_logo.png)
 
-# Development
-
-#### General
-* [Roadmap](roadmap)
-* [Game Data](Game-Data)
-* [Debug Console](Tuxemon-Debug-Console)
-
-#### Combat
-* [Combat State Overview](Combat-State-Overview)
-
 # Game
 
 #### Lore
@@ -43,6 +33,16 @@ http://docs.tuxemon.org/
 * [Items](current-items)
 * [Techniques](techniques)
 * [Creatures](Current-Creatures)
+
+# Development
+
+#### General
+* [Roadmap](roadmap)
+* [Game Data](Game-Data)
+* [Debug Console](Tuxemon-Debug-Console)
+
+#### Combat
+* [Combat State Overview](Combat-State-Overview)
 
 #### Networking
 * [Neteria Networking](neteria-networking)
