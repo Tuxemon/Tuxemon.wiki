@@ -11,7 +11,7 @@ The decision phase is part of combat where all players in a match choose the act
   * Decision phase ends.
 
 ## Action Phase
-The action phase is responsible for carrying out the actions that the players have chosen and any combat effects (such as poison effects, etc.) in the appropriate order. This is also known as "resolving" the actions and effects. The action phase can be further sub-divided into the **"Pre-Action Phase"**, **"Phase"**, and **"Post-Action Phase"** phases.
+The action phase is responsible for carrying out the actions that the players have chosen and any combat effects (such as poison effects, etc.) in the appropriate order. This is also known as "resolving" the actions and effects. The action phase can be further sub-divided into the **"Pre-Action Phase"**, **"Action Phase"**, and **"Post-Action Phase"** phases.
 
 Here is an explanation for each of these sub-phases:
 
