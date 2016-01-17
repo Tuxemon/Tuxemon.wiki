@@ -27,7 +27,7 @@ Here is a break-down of exactly how the action phase should be resolved:
     * Check if run away is successful.
   * Resolve all **"Monster Switch"** actions.
     * Check if monster can be switched out. (Effects may prevent monster switching)
-    * Resolve **"Post-Action"** effect for monster. (E.g. poison damage, etc.)
+    * Resolve **"Post-Action"** effect for monster if they could not be switched. (E.g. poison damage, etc.)
     * Check if match is over.
   * Resolve all **"Use Item"** actions in order of monster speed in the following way:
     * Resolve **"Pre-Action"** effects for player using item. (E.g. effects that happen before the monster can perform their action)
