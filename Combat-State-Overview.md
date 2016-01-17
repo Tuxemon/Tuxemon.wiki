@@ -4,6 +4,8 @@ This page provides a general overview of how the `Combat` state works. The comba
 # Summary
 Here is a short summary of the game logic for combat:
 
+![](http://i.imgur.com/Xfhmp0b.png)
+
 ## Decision Phase
 The decision phase is part of combat where all players in a match choose the action they'd like to perform. After all players have made a decision, the action phase starts and resolves the actions that the players chose. 
 
