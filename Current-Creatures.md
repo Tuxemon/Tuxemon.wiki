@@ -41,4 +41,4 @@
 | Propellercat | tamashihoshi, TheSplashDragon | Metal | ![](http://i.imgur.com/few2GmD.png) ![](http://i.imgur.com/hycXgcD.png) | ![](http://i.imgur.com/fUc3w5n.png) ![](http://i.imgur.com/jqrY89w.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=74) | 
 | Maloch | Chris Sakkas | Wood | ![](http://faow.referata.com/w/images/Sprite-0001.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | Second evolution of Lambert.
 | Dandicub | Chris Sakkas | Wood | ![](http://faow.referata.com/w/images/Dandycub_2.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?pid=472#p472) | Prevolution of Dandy Lion
-| Shocker | josepharaoh99 | Metal | ![](https://i.imgur.com/DwAZniB.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?pid=527#p527) 
+| Carabolt or Arthrobolt | josepharaoh99 | Metal | ![](https://i.imgur.com/DwAZniB.png) ![](http://i.imgur.com/UIojAZX.png) | ![](http://i.imgur.com/L3L6OnM.png) ![](http://i.imgur.com/qCJhMCH.png) ![](http://i.imgur.com/1YnOP7p.gif) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?pid=527#p527) 
