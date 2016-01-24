@@ -28,6 +28,14 @@ I like the idea of an early cutscene that establishes how powerful your enemies 
  
 I also think it'd be interesting to give Gill Bates a motive beyond just power and control--maybe he/she really believes in the Cathedral model, thinks that the Seven Pillars competing against each other will lead to better Tuxemon than the old free-for-all, thinks that Tuxemon creators should get to decide how their Tuxemon are used, etc. Not to say (s)he's not the bad guy, but the more shades of grey in a setting the better.  
 
+# Characters
+
+## Protagonists
+
+![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/tux_trainers_zpsuxfp2xg5.jpg)
+
+![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/draft_zpskndrydpq.jpg)
+
 ## World
 
 ![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/env_4drafts_zpso065v6ai.jpeg)
