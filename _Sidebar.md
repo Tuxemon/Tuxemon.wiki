@@ -2,6 +2,7 @@
 
 #### Lore
 * [World Lore](World-Lore)
+* [Characters](Characters)
 * [Creature Types](creature-types)
 
 #### What can I create, and how?
