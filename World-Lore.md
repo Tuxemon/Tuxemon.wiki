@@ -27,3 +27,7 @@ I know that's not a fair representation of the Cathedral vs. Bazaar models, sinc
 I like the idea of an early cutscene that establishes how powerful your enemies are, although the boss-type figure (Gill Bates? Jk, lol) should probably not make an appearance until the end of the game. Maybe witness Team-Rocket-like enforcers bust up an illegal Also, I think the antagonist's power would be evident everywhere you go, since the restrictions on Tuxemon and their enforcement is a direct application of that power. That's more of a subtle display of force, though, not the world-changing hack that allowed them to establish such power in the first place. But it should still be very obvious (via scenery, dialogue and mechanics) who's in charge. I'm thinking the cities under Cathedral control would be filled with competing ads from each of the pillars, ads against Tuxemon Piracy, ads promoting Cathedral Tuxemon over Bazaar Tuxemon, ominous pictures of Gill Bates, or the Cathedral logo, etc. 
  
 I also think it'd be interesting to give Gill Bates a motive beyond just power and control--maybe he/she really believes in the Cathedral model, thinks that the Seven Pillars competing against each other will lead to better Tuxemon than the old free-for-all, thinks that Tuxemon creators should get to decide how their Tuxemon are used, etc. Not to say (s)he's not the bad guy, but the more shades of grey in a setting the better.  
+
+## World
+
+![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/env_4drafts_zpso065v6ai.jpeg)
