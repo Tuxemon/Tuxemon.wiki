@@ -1,3 +1,5 @@
+***NOTE: This page contains spoilers***
+
 *NOTE: The lore of Tuxemon is still very much a work in progress and is still evolving. If you have any suggestions to further expand the Tuxemon lore, post in the [writer's forum](https://forum.tuxemon.org/viewforum.php?id=6)!*
 
 ![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/tux_concept_zpsymbxddn4.jpg)
