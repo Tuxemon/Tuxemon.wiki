@@ -42,3 +42,4 @@
 | Ghosteeth | tamashihoshi | Metal | ![](http://i.imgur.com/ovpFK7A.png) ![](http://i.imgur.com/lR8FURn.png) | ![](http://i.imgur.com/9IaBHYf.png) ![](http://i.imgur.com/QRximra.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=74) | 
 | Maloch | Chris Sakkas | Wood | ![](http://faow.referata.com/w/images/Sprite-0001.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | Second evolution of Lambert.
 | Dandicub | Chris Sakkas | Wood | ![](http://faow.referata.com/w/images/Dandycub_2.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?pid=472#p472) | Prevolution of Dandy Lion
+| VolcanoTurtle | Leo, josepharaoh99 | Metal | ![](http://i.imgur.com/sSlUBD1.png) | | [From the forum.](https://forum.tuxemon.org/thread.php?pid=598#p598) | Older version of MagmaTurtle
