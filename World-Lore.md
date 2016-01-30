@@ -36,11 +36,22 @@ The hero of Tuxemon was raised in a small Bazaar town just outside one of the gr
 
 Dameon is the leader and founder of the Great Cathedral. With the help of a group of other like-minded programs, he initiated the great ritual to reshape the world and form the 7 pillars of the Great Cathedral. Dameon truly believes in the Cathedral model, and believes that the Seven Pillars competing against each other will lead to better Tuxemon than the old free-for-all and thinks that Tuxemon creators should get to decide how their Tuxemon are used.
 
-## World
+# World
 
 The world of Tuxemon has many diverse landscapes inspired by Egyptian themes.
 
 ![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/env_4drafts_zpso065v6ai.jpeg)
+
+## Towns
+### Taba
+Taba is a small town at the outer edges of the first pillar.
+
+## Pillars
+### Pillar 1
+### Pillar 2
+### Pillar 3
+### Pillar 4
+### Pillar 5
 
 # Original Proposed Lore
 
