@@ -4,7 +4,37 @@
 
 ![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/tux_concept_zpsymbxddn4.jpg)
 
-# [SPOILERS] Currently Accepted Lore
+# The World of Tuxemon
+
+In the early CPU cycles of the world of Tuxemon, its inhabitants once knew their world was a simulation. As such, they had great power to alter and recreate the world they shared as they saw fit; the ebbs and flows of electrons that powered their virtual world free and open for anyone to change and modify. 
+
+Eventually, however, some of the programs, led by a powerful figure, either lusting for power or out of dislike of how their creations were being put to use, banded together to, through a ritual of great power, rewrite the game in which they lived. They created the concept of preventing others from modifying the world and its inhabitants in order profit from their creations, control who could own the Tuxemon they created, and under what terms. Eventually, this led to a tyrannical hierarchy of power, represented by the Great Cathedral. All Tuxemon were segregated into 7 different 'Branches' or 'Pillars' of the Great Cathedral. Each creature created by the Cathedral would be required to be purchased from an approved Pillar Store, and taken to an approved Pillar Facility to level it up or heal it (for a fee).
+
+Policies were created that allowed usage of Tuxemon only in approved areas. Any violation of these terms were met with harsh punishment by the Great Cathedral. The Enforcers were created to ensure that their creations were used within the terms they set forth. Any program found used in violation of these terms would have their rights to that program forcibly revoked.
+
+In time, many of the inhabitants of the world forgot what it was like before the Great Cathedral. They forgot that they lived in a virtual world that was once controlled by everyone.
+
+On the outer fringes of the Cathedral controlled regions, a separate movement was beginning to take hold, which led to the creation of the Bazaar. The people of the Bazaar believed that all programs should be free from the control from the Great Cathedral.
+
+It is in one of these remote Bazaar towns where the story begins...
+
+# Characters
+
+## Protagonists
+
+![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/tux_trainers_zpsuxfp2xg5.jpg)
+
+![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/draft_zpskndrydpq.jpg)
+
+## Dameon
+
+Dameon is the leader and founder of the Great Cathedral. With the help of a group of other like-minded programs, he initiated the great ritual to reshape the world and form the 7 pillars of the Great Cathedral. Dameon truly believes in the Cathedral model, and believes that the Seven Pillars competing against each other will lead to better Tuxemon than the old free-for-all and thinks that Tuxemon creators should get to decide how their Tuxemon are used.
+
+## World
+
+![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/env_4drafts_zpso065v6ai.jpeg)
+
+# Original Proposed Lore
 
 *This world lore was made by [jobashi](https://forum.tuxemon.org/profile.php?id=27) as is currently considered cannon.*
 
@@ -28,14 +58,3 @@ I like the idea of an early cutscene that establishes how powerful your enemies 
  
 I also think it'd be interesting to give Gill Bates a motive beyond just power and control--maybe he/she really believes in the Cathedral model, thinks that the Seven Pillars competing against each other will lead to better Tuxemon than the old free-for-all, thinks that Tuxemon creators should get to decide how their Tuxemon are used, etc. Not to say (s)he's not the bad guy, but the more shades of grey in a setting the better.  
 
-# Characters
-
-## Protagonists
-
-![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/tux_trainers_zpsuxfp2xg5.jpg)
-
-![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/draft_zpskndrydpq.jpg)
-
-## World
-
-![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/env_4drafts_zpso065v6ai.jpeg)
