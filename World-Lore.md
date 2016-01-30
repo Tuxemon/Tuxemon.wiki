@@ -18,9 +18,15 @@ On the outer fringes of the Cathedral controlled regions, a separate movement wa
 
 It is in one of these remote Bazaar towns where the story begins...
 
+# Introduction
+
+Tuxemon begins in the small town of Taba. One day our hero decides to visit the nearby pillar and purchase their first Tuxemon with what little money they saved up. Even in just those first moments, our hero feels a great bond with their new creature. The next day our hero's journey takes a turn for the worst, and their first creature is taken from them by an Enforcer while they were training in an unapproved area. With a newfound mission, our hero sets out to get back their first creature that was taken from them.
+
 # Characters
 
 ## Protagonists
+
+The hero of Tuxemon was raised in a small Bazaar town just outside one of the great pillars. 
 
 ![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/tux_trainers_zpsuxfp2xg5.jpg)
 
@@ -31,6 +37,8 @@ It is in one of these remote Bazaar towns where the story begins...
 Dameon is the leader and founder of the Great Cathedral. With the help of a group of other like-minded programs, he initiated the great ritual to reshape the world and form the 7 pillars of the Great Cathedral. Dameon truly believes in the Cathedral model, and believes that the Seven Pillars competing against each other will lead to better Tuxemon than the old free-for-all and thinks that Tuxemon creators should get to decide how their Tuxemon are used.
 
 ## World
+
+The world of Tuxemon has many diverse landscapes inspired by Egyptian themes.
 
 ![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/env_4drafts_zpso065v6ai.jpeg)
 
