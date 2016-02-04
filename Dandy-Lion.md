@@ -18,6 +18,9 @@
 |:------|:-----|:-----|
 | ![](http://i.imgur.com/7Do4Kwi.png?1) | | 
 
+![](http://i.imgur.com/eYGHOw5.png)
+![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/tuxemon_sprites/dandylion2_zpsjhrrhd7k.png)
+
 ## Game Locations
 
 | Location | Details
