@@ -4,7 +4,7 @@
 
 ![](https://i.imgur.com/NPjOJrp.png)
 
-[source 1](https://forum.tuxemon.org/viewtopic.php?id=53) [2](http://s1150.photobucket.com/user/w1r3d2/media/tuxemon/tuxemon2_zpsohblt0u2.jpg.html)
+[source 1](https://forum.tuxemon.org/viewtopic.php?id=53) [2](http://s1150.photobucket.com/user/w1r3d2/media/tuxemon/tuxemon2_zpsohblt0u2.jpg.html) [3](https://forum.tuxemon.org/thread.php?id=72)
 
 | Name | Stat
 |:-------|:--------|
@@ -20,6 +20,7 @@
 
 ![](http://i.imgur.com/eYGHOw5.png)
 ![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/tuxemon_sprites/dandylion2_zpsjhrrhd7k.png)
+(From josepharaoh99 and Leo)
 
 ## Game Locations
 
