@@ -37,7 +37,7 @@ Both front sprites and back sprites have a limit of 64x64 pixels, but very few s
 
 In general, creatures fit in a box of one of the following sizes: 40x40px, for small creatures, 48x48px, for medium creatures, 56x56px, for large creatures, and 64x64px, for very large creatures. 
 
-![](http://tuxemon.referata.com/w/images/sizes.png)
+![](http://tuxemon.referata.com/w/images/sizes.png) (http://tuxemon.referata.com/w/images/sizes.png)
 
 ### Dithering
 As mentioned in the style section, sprites should use a minimal amount of dithering. Here is an example of too much dithering compared to one with minimal dithering:
