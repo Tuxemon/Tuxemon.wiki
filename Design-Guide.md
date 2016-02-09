@@ -35,6 +35,10 @@ When creating your sprite, ensure that it is not facing you head-on. All monster
 ### Sizing
 Both front sprites and back sprites have a limit of 64x64 pixels, but very few should get close to that. Only large monsters should reach this full size limit. Monsters that are physically smaller should have smaller sprites, so they look smaller in comparison to the larger monsters in the game.
 
+In general, creatures fit in a box of one of the following sizes: 40x40px, for small creatures, 48x48px, for medium creatures, 56x56px, for large creatures, and 64x64px, for very large creatures. 
+
+![](http://tuxemon.referata.com/w/images/sizes.png)
+
 ### Dithering
 As mentioned in the style section, sprites should use a minimal amount of dithering. Here is an example of too much dithering compared to one with minimal dithering:
 
