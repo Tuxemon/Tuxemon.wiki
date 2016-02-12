@@ -12,6 +12,9 @@
     * [dialog_open](#dialog_open)
     * [variable_set](#variable_set)
     * [npc_exists](#npc_exists)
+    * [npc_at](#npc_at)
+    * [npc_facing](#npc_facing)
+    * [npc_facing_tile](#npc_facing_tile)
     * [facing_npc](#facing_npc)
     * [party_size](#party_size)
     * [music_playing](#music_playing)
@@ -164,6 +167,41 @@ Check to see if an NPC exists on the current map with `npc_name`.
 
 **Examples**  
 `not npc_exists Apple`
+
+
+## npc_at
+Check to see if the npc is inside the event's area. This event will check the event object's `X`, `Y`, `Width`, and `Height` properties and checks to see if the npc is within those bounds. That includes event areas that are greater than one tile in size. You can optionally include an `x,y` parameter to specify a single tile location.
+
+**Parameters**  
+`name`: The name of the NPC.    
+`x`: X tile coordinates that the player is at (optional)  
+`y`: Y tile coordinate that the player is at (optional)
+
+**Examples**  
+`is npc_at Maple`  
+`is npc_at Maple,4,3`
+
+
+## npc_facing
+Check to see if the npc is facing: `up`, `down`, `left` or `right`.
+
+**Parameters**  
+`name`: The name of the NPC.    
+`direction`: Direction to check for: (`up`, `down`, `left`, `right`)
+
+**Examples**  
+`is npc_facing Maple,up`  
+`not npc_facing Maple,down`
+
+
+## npc_facing_tile
+Check to see if the npc is facing a particular tile. This event will check the event object's `X`, `Y` coordinates for the tile to check for.
+
+**Parameters**  
+`name`: The name of the NPC.    
+
+**Examples**  
+`is npc_facing_tile Maple`  
 
 
 ## facing_npc
