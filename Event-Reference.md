@@ -35,6 +35,7 @@
     * [screen_transition](#screen_transition)
     * [create_npc](#create_npc)
     * [remove_npc](#remove_npc)
+    * [npc_face](#npc_face)
     * [pathfind](#pathfind)
     * [start_battle](#start_battle)
     * [add_monster](#add_monster)
@@ -422,6 +423,18 @@ Removes an NPC from the current map.
  **Examples**  
 `remove_npc Maple`  
 `remove_npc Pine`  
+
+
+## npc_face
+Makes the npc face a particular direction. Parameter can be set to: `left`, `right`, `up`, or `down`.
+
+**Parameters**  
+`name`: The name of the npc.    
+`direction`: Direction to make the player face. Can be set to: `left`, `right`, `up`, or `down`.
+
+**Examples**  
+`npc_face Maple,left`  
+`npc_face Pine,up`
 
 
 ## pathfind
