@@ -9,6 +9,7 @@
     * [inventory_contains](#inventory_contains)
     * [combat_started](#combat_started)
     * [button_pressed](#button_pressed)
+    * [dialog_open](#dialog_open)
     * [variable_set](#variable_set)
     * [npc_exists](#npc_exists)
     * [facing_npc](#facing_npc)
@@ -130,6 +131,17 @@ Check to see if a particular key has been pressed. E.g. `K_RETURN`.
 `is button_pressed K_RETURN`  
 `is button_pressed K_ESCAPE`  
 `not button_pressed K_SPACE`
+
+
+## dialog_open
+Check to see if a dialog window is currently open.
+
+**Parameters**  
+`None`
+
+**Examples**  
+`is dialog_open`  
+`not dialog_open`
 
 
 ## variable_set
