@@ -22,6 +22,8 @@
     * [play_sound](#play_sound)
     * [play_music](#play_music)
     * [player_face](#player_face)
+    * [player_stop](#player_stop)
+    * [player_resume](#player_resume)
     * [pause_music](#pause_music)
     * [fadeout_music](#fadeout_music)
     * [dialog](#dialog)
@@ -267,6 +269,26 @@ Makes the player face a particular direction. Parameter can be set to: `left`, `
 **Examples**  
 `player_face left`  
 `player_face up`
+
+
+## player_stop
+Stops the player from moving until `player_resume` is called.
+
+**Parameters**  
+`None`  
+
+**Examples**  
+`player_stop`  
+
+
+## player_resume
+Resumes the player's ability to move. Usually used after the `player_stop` action.
+
+**Parameters**  
+`None`  
+
+**Examples**  
+`player_resume`  
 
 
 ## pause_music
