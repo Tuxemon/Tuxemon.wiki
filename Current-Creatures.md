@@ -27,7 +27,7 @@
 
 | Name | Credits | Type | Sprites | Menu Sprites | Notes | Status
 |:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|
-| [Dandy Lion](Dandy-Lion) | ProfessorGreen, josepharaoh99, Leo | Wood | ![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/tuxemon_sprites/dandylion2_zpsjhrrhd7k.png) ![](https://forum.tuxemon.org/viewtopic.php?id=53)| ![](http://i.imgur.com/F2E3DDj.png) ![](http://i.imgur.com/DWgAk45.png) | [From the forum.](https://forum.tuxemon.org/thread.php?id=53#p) | In process of being added to game.
+| [Dandy Lion](Dandy-Lion) | ProfessorGreen, josepharaoh99, Leo | Wood | ![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/tuxemon_sprites/dandylion2_zpsjhrrhd7k.png) ![](http://i.imgur.com/nYm1Bzu.png)| ![](http://i.imgur.com/F2E3DDj.png) ![](http://i.imgur.com/DWgAk45.png) | [From the forum.](https://forum.tuxemon.org/thread.php?id=53#p) | In process of being added to game.
 | Hoarse, Hoarseleg (deprecated), Equill, Hoarseshoo | rsg167 | | ![](http://i.imgur.com/4BlQlAf.png) ![](http://i.imgur.com/XuqzvRx.png) ![](http://i.imgur.com/NYlNmnP.png) ![](http://i.imgur.com/y1E1oa9.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=48) Hoarse evolves into Equill, Equill into Hoarseshoo. | No back sprite
 | Nudiflot | Chris Sakkas | Water | ![](http://faow.referata.com/w/images/Nudiflot_Cropped.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite.
 | Miaownolith | Chris Sakkas | Earth | ![](http://faow.referata.com/w/images/Miaonolith.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | No back sprite. Evolution of Memnomnom.
