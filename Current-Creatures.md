@@ -45,3 +45,4 @@
 | Onaclov | Leo, josepharaoh99 | Metal | ![](http://i.imgur.com/p7WXvSC.png) ![](http://i.imgur.com/BLBSGGr.png)| ![](http://i.imgur.com/ql3jjub.png) ![](http://i.imgur.com/MsFUFAq.png) | [From the forum.](https://forum.tuxemon.org/thread.php?pid=598#p598) | Older version of MagmaTurtle
 | Island Whale | Leo | Water | ![](http://i.imgur.com/dLnaisE.jpg) | | [From the forum.](https://forum.tuxemon.org/thread.php?id=101#p) | No sprites
 | Bugnin | Leo, tamashihoshi, Cavalcadeur | Poison | ![](http://i.imgur.com/8II7GHj.png) | | [From the forum.](https://forum.tuxemon.org/thread.php?id=101#p) | No back or menu sprites
+| Wood Donkey | Leo, Cavalcadeur | Wood | ![](http://i.imgur.com/qBVFTGx.png) | | [From the forum.](https://forum.tuxemon.org/thread.php?id=101#p) | No back or menu sprites
