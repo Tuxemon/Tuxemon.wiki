@@ -26,6 +26,8 @@
 | Onaclov | Leo, josepharaoh99 | Metal | ![](http://i.imgur.com/p7WXvSC.png) ![](http://i.imgur.com/BLBSGGr.png)| ![](http://i.imgur.com/ql3jjub.png) ![](http://i.imgur.com/MsFUFAq.png) |[From the forum.](https://forum.tuxemon.org/thread.php?pid=598#p598) | Older version of MagmaTurtle
 | Sludge-Hog | josepharaoh99 | Wood | ![](http://i.imgur.com/zQuxGWL.png) ![](http://i.imgur.com/8Di2Kqw.png)| ![](http://i.imgur.com/zNJLAHw.png) ![](http://i.imgur.com/5IW1Ex3.png) |[From the forum.](https://forum.tuxemon.org/thread.php?id=72&p=2) | 
 ## Proposed Creatures
+| Tumbleworm | Leo, tamshihoshi | Poison | ![](http://i.imgur.com/JMjAMWS.png) ![](http://i.imgur.com/N9h67gp.png)| ![](http://i.imgur.com/92Zznch.png) |[From the forum.](https://forum.tuxemon.org/thread.php?id=74&p=2) | 
+## Proposed Creatures
 
 | Name | Credits | Type | Sprites | Menu Sprites | Notes | Status
 |:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|
