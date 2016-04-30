@@ -9,35 +9,12 @@ With that out of the way, if you would like to see what has already been done, o
 * [Design Guide (this page)](Design-Guide)    
 * [Contributing Art](contributing-art)    
 * [Current Creatures](Current-Creatures)
-* [Creating Creatures](creating-creatures)    
+* [Creating Creatures](creating-creatures) (extensive instructions for spriting front, back and face sprites)
 * [Creating Tilesets](creating-tilesets)    
 * [Creating Technique Animations](creating-technique-animations)
 
-## In-Battle Sprite Guidelines
-### Getting Started
-[Spriting tutorial link](http://the-godlings-rapture.deviantart.com/art/Spriting-Fakemon-Tutorial-V-3-280927794)
+## General Spriting Guidelines
 
-With enough time and practice, anyone can make sprites. There are many free and open source tools available that you can use for creating sprites. Many use [GIMP](https://www.gimp.org/) or [Aseprite](http://www.aseprite.org/), but even a basic paint program will work fine.
-
-Your first attempts at spriting may be met with criticism, but this criticism should be viewed constructively to help make your sprites better. Ignore the people who say "it's garbage" and take the advice of the others where you can. No one can sprite perfectly at first. 
-
-### Style
-Tuxemon sprites should be created with minimal highlights and dithering. The color limit for a sprite should be 16 unique colors: transparency, white, black, and 13 other colors. If black or white is not being used, then that color space can be used for an extra color. New art should adhere to the palette in this image, which can also download this palette as a GPL file [here](http://www.tuxemon.org/files/Tuxemon.gpl):     
-
-![Need a graphical web browser.](https://i.imgur.com/6CkNRC9.png)
-
-If the palette lacks a color you need, mention it on the forums! Alternatively, artwork colors can be converted to fit the Tuxemon palette by using the [PySNESify](https://github.com/ShadowApex/pysnesify) utility, which will change each pixel color to its closest color available from the SNES/GBA era platforms.
-
-All sprite images should also be saved as .png files. The PNG format is a lossless image format that will make sure that your images do not degrade in quality when you save them.
-
-When creating your sprite, ensure that it is not facing you head-on. All monster sprites should be facing in way that makes it look like they are facing their opponent.
-
-### Sizing
-Both front sprites and back sprites have a limit of 64x64 pixels, but very few should get close to that. Only large monsters should reach this full size limit. Monsters that are physically smaller should have smaller sprites, so they look smaller in comparison to the larger monsters in the game.
-
-In general, creatures fit in a box of one of the following sizes: 40x40px, for small creatures, 48x48px, for medium creatures, 56x56px, for large creatures, and 64x64px, for very large creatures. 
-
-![](http://tuxemon.referata.com/w/images/sizes.png) (http://tuxemon.referata.com/w/images/sizes.png)
 
 ### Dithering
 As mentioned in the style section, sprites should use a minimal amount of dithering. Here is an example of too much dithering compared to one with minimal dithering:
