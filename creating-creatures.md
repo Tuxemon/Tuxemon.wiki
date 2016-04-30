@@ -77,17 +77,23 @@ Also useful are:
 I use Krita, but others work in GIMP, Photoshop or other drawing software.
 
 ## Sprites ##
+With enough time and practice, anyone can make sprites. There are many free and open source tools available that you can use for creating sprites. Many use [GIMP](https://www.gimp.org/) or [Aseprite](http://www.aseprite.org/), but even a basic paint program will work fine.
+
+Your first attempts at spriting may be met with criticism, but this criticism should be viewed constructively to help make your sprites better. Ignore the people who say "it's garbage" and take the advice of the others where you can. No one can sprite perfectly at first. 
+
 Sprites should ideally be done using the Tuxemon Default Palette ([download it as a GPL file](http://www.tuxemon.org/files/Tuxemon.gpl)).
+
+Alternatively, artwork colors can be converted to fit the Tuxemon palette by using the [PySNESify](https://github.com/ShadowApex/pysnesify) utility, which will change each pixel color to its closest color available from the SNES/GBA era platforms.
 
 ![](https://camo.githubusercontent.com/ade59ce282fc46512b80e3a26980c095cd13d6e1/68747470733a2f2f692e696d6775722e636f6d2f36436b4e5243392e706e67)
 
-Sprites should be saved as PNG files. Do not save them as JPG files: they will lose quality.
+Sprites should be saved as PNG files. Do not save them as JPG files: they will lose quality. The PNG format is a lossless image format that will make sure that your images do not degrade in quality when you save them.
 
 ### Software
 
-I recommend [Aseprite](http://www.aseprite.org/). 
+I recommend [Aseprite](http://www.aseprite.org/), but any painting program can be used. 
 
-### Front and Back Sprites ###
+### Battle Sprites (Front and Back Sprites) ###
 Front and back sprites are 64 by 64 pixels.
 
 **Light Source:** Upper left corner.
