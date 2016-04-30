@@ -1,62 +1,188 @@
-**Contents**
-* [Creating Creatures](#creating-creatures)
-* [Creature Design](#creature-design)
-* [Designing the sprites](#designing-the-sprites)
-* [Adding your creature to the monsters database](#adding-your-creature-to-the-monsters-database)
-* [Adding techniques to your monster](#adding-techniques-to-your-monster)
-* [Using your creature in Tuxemon](#using-your-creature-in-tuxemon)
+# Making a Creature #
+This is a guide to creating your own creatures for the Tuxemon open source monster battling game. We are pretty tolerant of designs that vary from these specifications, and we're always happy to help out with advice and feedback.
 
-# Creating Creatures
+You don't have to do all of these steps yourself! Just post whichever you feel like doing, and we might be able to find someone to help fill in the rest. 
 
-When creating content, you might want to create a cool new creature. This page will walk you through the creation of a new creature and discuss how you can use it in-game. 
+## Design ##
+It is difficult to provide concrete advice for the design of a tuxemon. Look at other monster battling games, especially Pokemon, and think about:
 
-# Creature Design
+* What the creatures are based on: puns (like Farfetch'd), obscure animals, animals with an elemental twist, etc. 
+* How they are represented: How detailed are they? How are complex concepts communicated in simple shapes? How cute are they? Is there a difference between how basic Pokemon, first stage Pokemon and second stage Pokemon are depicted?
+* What is added to the Pokemon to make it distinctive, appealing and iconic
+* What is missing from Pokemon that might be added to other cartoon creatures: What is the Pokemon style?
 
---------------------
+[blazeknight-94's tutorial](http://blazeknight-94.deviantart.com/art/Fakemon-Tutorial-283276446) describes six origins:
 
-Before creating your creature, consider reading the [Tuxemon Design Guide](Design-Guide) for more information on the style your monster should have.
+* Logical associations
+* Shape associations
+* Cliches
+* Behavioural associations
+* Famous character tributes
+* Puns
 
-Creatures in Tuxemon can have up to **two types**. Consider looking at the [creature types page](creature-types) for the current list of available types. If your creature doesn't fall into one of these types, you may want to propose a new type to be included in the game on the [Tuxemon Ideas Forum](http://forum.tuxemon.org/viewforum.php?id=9), the [Tuxemon subreddit](http://www.reddit.com/r/tuxemon), or [emailing us](mailto:info@tuxemon.org) directly.
+[FrozenFeather's eye chart](http://frozenfeather.deviantart.com/art/eye-chart-251804495) could be useful.
 
-Once you have decided on the type(s) of your creature, consider what the creature might morph into, what [techniques](techniques) your creature might learn, and at what level it will learn them.
+### Mechanical Conceit ###
+It is also possible to start your design from the other direction: choose a mechanical role that you want the creature to play in battle, and then design it from the bottom up. 
 
-# Designing the sprites
+This is the approach of the [Create-a-Pokemon project](http://www.smogon.com/cap/).
 
----------------------------
+### Name ###
+There are no hard-and-fast rules for names, but consider:
 
-Once you have an idea about your creature's [types](creature-types) and [techniques](techniques), you'll want to create the sprites that will be used in battle and menus. All creature sprites should conform to the size information specified on the [graphics sizes page](graphics-sizes). You can view a very good spriting tutorial [here](http://the-godlings-rapture.deviantart.com/art/Spriting-Fakemon-Tutorial-V-3-280927794) for pointers on creating monster sprites. Battle sprites should be **64 x 64** and menu sprites should be **24 x 24**:
+* Tuxemon on the same evolutionary chain often have similar names
+* Names are often based on puns or references
+* Names are often compounds of two different words
 
-Front Sprite: 64 x 64
+[blazeknight-94's tutorial](http://blazeknight-94.deviantart.com/art/Fakemon-Tutorial-283276446) describes four naming conventions:
 
-![Front Sprite](http://placehold.it/64x64) ![Front Tuxemon Sprite](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bigfin-front.png)
+* Pure word associations
+* Clever word associations
+* Anagrams
+* Saying misspellings
 
-Back Sprite: 64 x 64
+### Type(s) ###
+In Tuxemon, there are five types, and a tuxemon can belong to one or two of them:
 
-![Back Sprite](http://placehold.it/64x64) ![Back Tuxemon Sprite](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bigfin-back.png)
+* **Fire:** Includes creatures associated with energy, like electricity and heat, dragons and other legendary beings, and poison.  
+* **Water:** Includes creatures associated with the sea, lakes and swamps, ice and snow, the weather, and fish and amphibians. 
+* **Wood:** Includes creatures associated with plants, lichen and fungi, forests, the natural environment, the wind and flying, and the wilderness. 
+* **Earth:** Includes creatures associated with the ground and underground, dirt and soil, mountains and rocks, caves, and ancient and buried things.
+* **Metal:** Includes creatures associated with steel, darkness, mechanical and robotic things, psychic powers and other unnatural things, humankind, and the undead.
 
+### Evolutions ###
+A creature can have any number of evolution options. However, it will typically not evolve more than twice. For example, Botbot can evolve into Beaverbot, Fishbot, Petbot or Monkeybot. However, once it's evolved into one of those, it cannot evolve again. 
 
-Menu Sprite: 24 x 24
+An unevolved tuxemon is in its "basic stage". A tuxemon that has evolved once is in its "first stage"; if it has evolved twice, it is in its "second stage". 
 
-Menu sprites are two frames of animation in *separate* PNG files.
+Evolution can result from the tuxemon reaching a certain level, from it consuming a particular item, or from some other criterion being satisfied. 
 
-![Menu Sprite](http://placehold.it/24x24) ![Tuxemon Menu Sprite](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bigfin-menu01.png) ![Tuxemon Menu Sprite](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bigfin-menu02.png) ![Tuxemon Menu Sprite](http://i.imgur.com/IGxf46S.gif)
+## Illustration ##
 
-All creature sprites should be PNG images placed under `resources/gfx/sprites/battle`.
+There is a distinctive style, the "Sugimori style", that Tuxemon is sometimes faithful to. 
 
-# Adding your creature to the monsters database
+There are many tutorials for this style. My preferred one is:
 
--------------------------------
+* [NachtBeirmann's](http://nachtbeirmann.deviantart.com/art/Ken-Sugimori-Tutorial-Pt-1-420735324)
 
-After creating your creature's sprites, you'll need to add your creature's details to the [monsters directory](monster-data). You can do this by creating a simple text file under `resources/db/monster` that ends in ".json". Monsters' details are defined in [JSON format](http://en.wikipedia.org/wiki/JSON) and contain everything about the monster, including stats, name, descriptions, techniques they learn, etc. The simplest way to do this is to copy an existing monster file and edit it to your liking.
+Also useful are:
 
+* [Phatmon's](http://phatmon.deviantart.com/art/Phatmon66-s-Tutorial-on-Ken-Sugimori-style-art-436043210)
+* [JelloJolteon2000's](http://jellojolteon2000.deviantart.com/art/A-GIMP-Sugimori-Walkthrough-256907607)
+* [imp709's video tutorial](https://www.youtube.com/watch?v=8O13LCI192I)
+* [jesgrad07's](http://jesgrad07.deviantart.com/art/Fakemon-Tutorial-138143305)
+* [oripoke's](https://oripoke.wordpress.com/2014/12/05/fakemon-designs-masking-dramsama/)
 
-# Using your creature in Tuxemon
+### Software ###
+I use Krita, but others work in GIMP, Photoshop or other drawing software.
 
-----------------------------
+## Sprites ##
+Sprites should ideally be done using the Tuxemon Default Palette ([download it as a GPL file](http://www.tuxemon.org/files/Tuxemon.gpl)).
 
+![](https://camo.githubusercontent.com/ade59ce282fc46512b80e3a26980c095cd13d6e1/68747470733a2f2f692e696d6775722e636f6d2f36436b4e5243392e706e67)
+
+Sprites should be saved as PNG files. Do not save them as JPG files: they will lose quality.
+
+### Software
+
+I recommend [Aseprite](http://www.aseprite.org/). 
+
+### Front and Back Sprites ###
+Front and back sprites are 64 by 64 pixels.
+
+**Light Source:** Upper left corner.
+
+**Angle:** The tuxemon should be facing the viewer, but at an angle so the left side of its body is also partly visible. 
+
+**Techniques:** [Sel-out](http://www.yarrninja.com/pixeltutorial/chapter12.htm), Minimal Dithering, No Anti-Aliasing
+
+**Colour Palette:** 16 colours selected from the palette, including white, almost-black and transparency.
+ 
+#### Sizes ####
+Although the total canvas is 64 by 64 pixels, only the largest tuxemon should fill up the entire space. 
+
+The smallest creatures should occupy about 40 by 40 pixels, with small-to-medium creatures occupying 48 by 48 and medium-to-large ones 56 by 56.
+
+![](http://tuxemon.referata.com/w/images/sizes.png)
+
+The back sprite should fill about about the same amount of the canvas as the front sprite does. Generally, the back sprite is of the head and shoulders.
+
+The only edge that should be cut off is the bottom. For example, this sprite is incorrect because the left-hand-side is cut off:
+
+![](http://tuxemon.referata.com/w/images/Nemo01-back.png)
+
+#### Tutorials
+My preferred tutorial is:
+
+* [The-Godlings-Rapture](http://the-godlings-rapture.deviantart.com/art/Spriting-Fakemon-Tutorial-V-3-280927794)
+
+Other good ones include:
+
+* [blazeknight-94's](http://blazeknight-94.deviantart.com/art/Fakemon-Tutorial-283276446)
+* [Dragonfly Cave includes good basic skills on outlines, shading, etc.](http://www.dragonflycave.com/recoloring.aspx)
+* [Chesu's spriting series](http://www.pokecommunity.com/showthread.php?t=176686)
+
+### Face Sprites ###
+
+Face sprites are two frames of an animation, saved as two separate 24 by 24 pixel PNG files. 
+
+The face should fill most of the canvas, regardless of the size of the tuxemon. 
+
+The faces are animated, but it is okay for them to move by only a pixel or two. For example, to represent bobbing just move the image in the second sprite up by one pixel. 
+
+Generally, sel-out is not necessary for an image this size. A uniform almost-black outline is fine. 
+
+The light source, if one exists, should be by the top-left.
+
+Typically, the face is drawn as if the creature were facing directly ahead, but the same angle that is used in the sprites (facing the left of the viewer) is also acceptable. 
+
+## Rules ##
+
+A tuxemon's stats and other in-game rules are defined in a JSON text file in the game's `resources/db/monster` folder. 
+
+Tuxemon have a number of stats:
+
+* Type(s)	
+* ID	
+* Weight	
+* Attack*
+* Defense*
+* HP*
+* Special Attack Base*
+* Special Defense*
+* Speed*
+* XP Give Modifier	
+* XP Require Modifier
+
+\* These stats also have a range of stat modifiers, to reflect how the stat changes as the creature levels ups. 
+
+We haven't set particular rules for stats yet. Just assign what you believe makes sense.
+
+### Techniques
+
+We haven't set particular rules for techniques yet. Just assign what you believe makes sense. 
+
+## Other Details
+At the moment, we do not describe or create cries, body shapes, egg groups, etc., for tuxemon. 
+
+On the wiki we do record a tuxemon's "species name" - a word or two that describes an aspect of their nature. It is used in the format: "The X Tuxemon", like "The Flame Tuxemon" or "The Dark Forest Tuxemon". 
+
+It's okay for multiple tuxemon - even unrelated tuxemon - to have the same species name.
+
+## Distribution
+
+When you've created your tuxemon (or part of it), you should:
+
+* Upload any sprites and illustrations to the wiki 
+* Post about it on a new thread in the forums
+
+You might also want to post it on [r/fakemon](https://www.reddit.com/r/fakemon) or on DeviantArt. When I do this, I include a little link back to the project so we can promote Tuxemon. 
+ 
+### Directly adding them to the Tuxemon game
+Upload the creature's JSON file to the `resources/db/monster` folder and the creature's four PNG sprites (two face sprites, front sprite, back sprite) to the `resources/gfx/sprites/battle` folder.
+ 
 To test out your new creature in Tuxemon, you'll need to use the [Tiled map editor](http://www.mapeditor.org) to edit one of the existing maps in `resources/maps` and add an **event action** to add your new creature to your party! For more information on adding event actions and conditions to a map, check out the [Quests/Events](map-editor-events) page.
 
 ![get-monster](http://www.tuxemon.org/images/wiki/tutorial/action_example.png)
 
 Now when you launch Tuxemon, get your newly created monster and enter combat to see them in action!
-
