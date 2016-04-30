@@ -77,9 +77,7 @@ Also useful are:
 I use Krita, but others work in GIMP, Photoshop or other drawing software.
 
 ## Sprites ##
-With enough time and practice, anyone can make sprites. There are many free and open source tools available that you can use for creating sprites. Many use [GIMP](https://www.gimp.org/) or [Aseprite](http://www.aseprite.org/), but even a basic paint program will work fine.
-
-Your first attempts at spriting may be met with criticism, but this criticism should be viewed constructively to help make your sprites better. Ignore the people who say "it's garbage" and take the advice of the others where you can. No one can sprite perfectly at first. 
+With enough time and practice, anyone can make sprites. There are many free and open source tools available that you can use for creating sprites. Your first attempts at spriting may be met with criticism, but this criticism should be viewed constructively to help make your sprites better. Ignore the people who say "it's garbage" and take the advice of the others where you can. No one can sprite perfectly at first. 
 
 Sprites should ideally be done using the Tuxemon Default Palette ([download it as a GPL file](http://www.tuxemon.org/files/Tuxemon.gpl)).
 
