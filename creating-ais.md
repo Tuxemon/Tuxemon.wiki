@@ -6,7 +6,7 @@ At the beginning of each turn in combat, the AI will execute the "make_decision"
 Here is an example of what a decision tuple might look like if the AI decided to use their monster's *first* technique:
 
 ```python
-(technique_to_use, target_monster)
+return technique_to_use, target_monster
 ```
 
 The decision tuple can contain one of the following "technique" object types:
