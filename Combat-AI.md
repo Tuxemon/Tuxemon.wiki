@@ -1,6 +1,6 @@
 # Combat AI
 
-Combat monster AI is a work in progress right now.  Any thoughtful suggestions are welcome.  Currently, the only implemented and useful AI simply does actions randomly.
+Combat monster AI is a work in progress right now.  Any thoughtful suggestions are welcome.  Currently, the only implemented and useful AI simply does actions randomly.  Once you implement AI for your monster, the AI class will be used in combat without any further changes needed.
 
 # Developing your own AI
 
@@ -11,6 +11,8 @@ Combat monster AI is a work in progress right now.  Any thoughtful suggestions a
 ## Develop AI Class
 
 AI.make_decison should just return a tuple of a monster's technique and the target of the action.
+
+https://github.com/bitcraft/Tuxemon/blob/master/tuxemon/core/components/ai.py
 
 ## Change monster AI
 
