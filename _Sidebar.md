@@ -37,6 +37,7 @@
 
 #### Combat
 * [Combat State Overview](Combat-State-Overview)
+* [Combat AI](Combat-AI)
 
 #### Networking
 * [Neteria Networking](neteria-networking)
