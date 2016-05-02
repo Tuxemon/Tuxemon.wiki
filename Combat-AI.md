@@ -12,7 +12,7 @@ Combat monster AI is a work in progress right now.  Any thoughtful suggestions a
 
 AI.make_decison should just return a tuple of a monster's technique and the target of the action.
 
-https://github.com/bitcraft/Tuxemon/blob/development/tuxemon/core/components/ai.py
+https://github.com/Tuxemon/Tuxemon/blob/development/tuxemon/core/components/ai.py
 
 ## Change monster AI
 
@@ -22,4 +22,4 @@ Open the json file for the monster from tuxemon/resources/db/monster and change 
 
 This step may change in the future.  Currently, you will need to add an elif statement to test the ai value in the json you just edited.  Just follow the other statements to add your AI Class.
 
-https://github.com/bitcraft/Tuxemon/blob/development/tuxemon/core/components/monster.py#L220-L226
+https://github.com/Tuxemon/Tuxemon/blob/development/tuxemon/core/components/monster.py#L220-L226
