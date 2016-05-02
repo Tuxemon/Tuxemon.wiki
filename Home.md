@@ -20,7 +20,7 @@ http://docs.tuxemon.org/
 * [Art](contributing-art)
 * [Music](creating-music)
 * [Writing](create-writing)
-* [Artificial Intelligence](creating-ais) - how to create and modify AI behavior
+* [Artificial Intelligence](Combat-AI) - how to create and modify AI behavior
 * [Code Contributions](contributing-code)
 
 #### Artwork
@@ -42,6 +42,7 @@ http://docs.tuxemon.org/
 
 #### Combat
 * [Combat State Overview](Combat-State-Overview)
+* [Combat AI](Combat-AI)
 
 #### Networking
 * [Neteria Networking](neteria-networking)
