@@ -70,6 +70,8 @@ In Tuxemon, there are five types, and a tuxemon can belong to one or two of them
 * **Earth:** Includes creatures associated with the ground and underground, dirt and soil, mountains and rocks, caves, and ancient and buried things.
 * **Metal:** Includes creatures associated with steel, darkness, mechanical and robotic things, psychic powers and other unnatural things, humankind, and the undead.
 
+![](http://www.macrobiotics.co.uk/articles/images/five-elements.jpg)
+
 ### Evolutions ###
 A creature can have any number of evolution options. However, it will typically not evolve more than twice. For example, Botbot can evolve into Beaverbot, Fishbot, Petbot or Monkeybot. However, once it's evolved into one of those, it cannot evolve again. 
 
