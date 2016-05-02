@@ -12,7 +12,7 @@ Combat monster AI is a work in progress right now.  Any thoughtful suggestions a
 
 AI.make_decison should just return a tuple of a monster's technique and the target of the action.
 
-https://github.com/bitcraft/Tuxemon/blob/master/tuxemon/core/components/ai.py
+https://github.com/bitcraft/Tuxemon/blob/development/tuxemon/core/components/ai.py
 
 ## Change monster AI
 
