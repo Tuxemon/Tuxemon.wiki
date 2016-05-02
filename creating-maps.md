@@ -8,6 +8,9 @@
 
 This tutorial will show you how you can create your own maps that can be used in Tuxemon. Tuxemon maps can all be created using the free and open source [Tiled](http://www.mapeditor.org) map editor. Once you've downloaded and installed Tiled, let's get started!
 
+## Video Tutorials
+* [[Part 1] Getting Started Creating Maps](https://www.youtube.com/watch?v=-qbeFy1qcl8)
+
 ## Tile Layers
 
 Tiles are drawn in-game in the following way:
