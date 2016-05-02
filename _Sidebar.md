@@ -15,7 +15,7 @@
 * [Art](contributing-art)
 * [Music](creating-music)
 * [Writing](create-writing)
-* [Artificial Intelligence](creating-ais)
+* [Artificial Intelligence](Combat-AI)
 * [Code Contributions](contributing-code)
 
 #### Artwork
