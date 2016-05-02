@@ -6,7 +6,7 @@ Combat monster AI is a work in progress right now.  Any thoughtful suggestions a
 
 - Develop an AI class that follows the AI api
 - Change a monster to use the AI: edit the json
-- Edit core.components.ai to recognize the new one (https://github.com/bitcraft/Tuxemon/blob/development/tuxemon/core/components/monster.py#L220-L226)
+- Edit core.components.ai to recognize the new one
 
 ## Develop AI Class
 
@@ -19,3 +19,5 @@ Open the json file for the monster from tuxemon/resources/db/monster and change 
 ## Edit the monster class
 
 This step may change in the future.  Currently, you will need to add an elif statement to test the ai value in the json you just edited.  Just follow the other statements to add your AI Class.
+
+https://github.com/bitcraft/Tuxemon/blob/development/tuxemon/core/components/monster.py#L220-L226
