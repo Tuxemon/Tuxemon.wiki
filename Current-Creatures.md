@@ -1,5 +1,7 @@
 ## Current Creatures
 
+Number of Creatures in the Game: 25
+
 | Creature Name  | [Credits](https://github.com/Tuxemon/Tuxemon/blob/master/CREDITS.md) | Type | Sprites | Menu Sprites | Description
 |:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|
 | [Bamboon](Bamboon) | Mike Bramson | Wood | <img src="https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bamboon-front.png" style="width: 64px" /> ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bamboon-back.png) | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bamboon-menu01.png) ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/master/tuxemon/resources/gfx/sprites/battle/bamboon-menu02.png) | .
