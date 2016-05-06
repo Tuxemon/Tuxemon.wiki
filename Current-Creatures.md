@@ -29,7 +29,7 @@ Number of Creatures in the Game: 25
 | [Dandylion](Dandylion) | Leo, josepharaoh99 | Wood | ![](http://i1150.photobucket.com/albums/o606/w1r3d2/tuxemon/tuxemon_sprites/dandylion2_zpsjhrrhd7k.png) ![](http://i.imgur.com/nYm1Bzu.png) | ![](http://i.imgur.com/F2E3DDj.png) ![](ttp://i.imgur.com/DWgAk45.png) | [From the forum.](https://forum.tuxemon.org/thread.php?id=53#p)  | 
 | Onaclov | Leo, josepharaoh99 | Metal | ![](http://i.imgur.com/p7WXvSC.png) ![](http://i.imgur.com/BLBSGGr.png)| ![](http://i.imgur.com/ql3jjub.png) ![](http://i.imgur.com/MsFUFAq.png) |[From the forum.](https://forum.tuxemon.org/thread.php?pid=598#p598) | Older version of MagmaTurtle
 | Sludge-Hog | josepharaoh99 | Wood | ![](http://i.imgur.com/zQuxGWL.png) ![](http://i.imgur.com/8Di2Kqw.png)| ![](http://i.imgur.com/zNJLAHw.png) ![](http://i.imgur.com/5IW1Ex3.png) |[From the forum.](https://forum.tuxemon.org/thread.php?id=72&p=2) | 
-| Tux | Hyperdriveguy | Water | ![](http://i.imgur.com/FTmW9Vh.png) ![](http://i.imgur.com/ksXCOyV.png)| ![](http://i.imgur.com/UCPH4S6.png) ![](http://i.imgur.com/gPOt8hS.png) |[From Tuxemon Github Page.]| 
+| Tux | Hyperdriveguy | Water | ![](http://i.imgur.com/FTmW9Vh.png) ![](http://i.imgur.com/ksXCOyV.png)| ![](http://i.imgur.com/UCPH4S6.png) ![](http://i.imgur.com/gPOt8hS.png) |From Tuxemon Github Page.| 
 ## Proposed Creatures
 ## Proposed Creatures
 
