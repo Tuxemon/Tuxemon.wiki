@@ -34,6 +34,7 @@
 * [Roadmap](roadmap)
 * [Game Data](Game-Data)
 * [Debug Console](Tuxemon-Debug-Console)
+* [Translations](Translations)
 
 #### Combat
 * [Combat State Overview](Combat-State-Overview)
