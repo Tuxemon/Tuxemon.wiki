@@ -31,6 +31,7 @@ Number of Creatures in the Game: 25
 | Sludge-Hog | josepharaoh99 | Wood | ![](http://i.imgur.com/zQuxGWL.png) ![](http://i.imgur.com/8Di2Kqw.png)| ![](http://i.imgur.com/zNJLAHw.png) ![](http://i.imgur.com/5IW1Ex3.png) |[From the forum.](https://forum.tuxemon.org/thread.php?id=72&p=2) | 
 | Tux | Hyperdriveguy | Water | ![](http://i.imgur.com/FTmW9Vh.png) ![](http://i.imgur.com/ksXCOyV.png)| ![](http://i.imgur.com/UCPH4S6.png) ![](http://i.imgur.com/gPOt8hS.png) |From Tuxemon Github Page.| 
 | Simba | Leo, josepharaoh99 | Poison | ![](http://i.imgur.com/UVnQAUp.png) ![](http://i.imgur.com/E4uwuMB.png)| ![](http://i.imgur.com/HKzXKi1.png) ![](http://i.imgur.com/AFq76hB.png) |[From the forum.](https://forum.tuxemon.org/thread.php?id=91#p) | 
+| Nudiflot | Sanglorian | Water | ![](http://i.imgur.com/UNGOgo7.png) ![](http://i.imgur.com/KPuMZUz.png)| ![](http://i.imgur.com/ECzJGR8.png) ![](http://i.imgur.com/AITSLzp.png) |[From the forum.](https://forum.tuxemon.org/thread.php?id=65#p264) | 
 ## Proposed Creatures
 ## Proposed Creatures
 
