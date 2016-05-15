@@ -142,10 +142,9 @@ The only edge that should be cut off is the bottom. For example, this sprite is 
 
 #### Great sprites
 Many great sprites have been submitted for Tuxemon. Here are some examples:
-![](http://tuxemon.referata.com/w/images/dune-pincher-front.png)
-Dune Pincher by tamashihoshi.
 
-Notice how tamashihoshi didn't make the legs by copying one leg and using it multiple times. This should almost always be avoided, even for very small parts of the creature like eyes. In general, you should redraw each element. 
+![](http://tuxemon.referata.com/w/images/dune-pincher-front.png)
+Dune Pincher by tamashihoshi.Notice how tamashihoshi didn't make the legs by copying one leg and using it multiple times. This should almost always be avoided, even for very small parts of the creature like eyes. In general, you should redraw each element. 
 
 ![](http://tuxemon.referata.com/w/images/anu_front.png)
 Anu is very well put together by princess-phoenix. Because it's only a medium-sized creature, it doesn't take up the whole 64 by 64 pixels, only part of it. princess-phoenix has also made some parts more detailed and other parts less detailed: for example, the legs just end in points but the face is very complex. This suits the cartoony style of Tuxemon. 
