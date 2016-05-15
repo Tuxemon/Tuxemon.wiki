@@ -1,7 +1,7 @@
 # Making a Creature #
 This is a guide to creating your own creatures for the Tuxemon open source monster battling game. We are pretty tolerant of designs that vary from these specifications, and we're always happy to help out with advice and feedback.
 
-You don't have to do all of these steps yourself! Just post whichever you feel like doing, and we might be able to find someone to help fill in the rest. 
+You don't have to do all of these steps yourself! Just post whichever you feel like doing [in the forum](https://forum.tuxemon.org/), and we might be able to find someone to help fill in the rest. 
 
 **Contents**
 * [Design](#design)
@@ -9,7 +9,7 @@ You don't have to do all of these steps yourself! Just post whichever you feel l
   * [Name](#name)
   * [Type(s)](#types)
   * [Evolutions](#evolutions)
-* [Illustration](#illustration)
+* [Graphic Design](#graphic-design)
   * [Software](#software)
 * [Sprites](#sprites)
   * [Software](#software-1)
@@ -70,6 +70,7 @@ In Tuxemon, there are five types, and a tuxemon can belong to one or two of them
 * **Earth:** Includes creatures associated with the ground and underground, dirt and soil, mountains and rocks, caves, and ancient and buried things.
 * **Metal:** Includes creatures associated with steel, darkness, mechanical and robotic things, psychic powers and other unnatural things, humankind, and the undead.
 
+The origin of the five types is the [Wu Xing of Chinese mysticism](https://en.wikipedia.org/wiki/Wu_Xing).
 ![](http://www.macrobiotics.co.uk/articles/images/five-elements.jpg)
 
 ### Evolutions ###
@@ -79,7 +80,9 @@ An unevolved tuxemon is in its "basic stage". A tuxemon that has evolved once is
 
 Evolution can result from the tuxemon reaching a certain level, from it consuming a particular item, or from some other criterion being satisfied. 
 
-## Illustration ##
+## Graphic Design ##
+
+Although there is no direct use for illustrations in the Tuxemon game, artworks are excellent for developing the creatures, promoting the game, and serving as references during spriting. 
 
 There is a distinctive style, the "Sugimori style", that Tuxemon is sometimes faithful to. 
 
@@ -137,6 +140,29 @@ The only edge that should be cut off is the bottom. For example, this sprite is 
 
 ![](http://tuxemon.referata.com/w/images/Nemo01-back.png)
 
+#### Great sprites
+Many great sprites have been submitted for Tuxemon. Here are some examples:
+![](http://tuxemon.referata.com/w/images/dune-pincher-front.png)
+Dune Pincher by tamashihoshi.
+
+Notice how tamashihoshi didn't make the legs by copying one leg and using it multiple times. This should almost always be avoided, even for very small parts of the creature like eyes. In general, you should redraw each element. 
+
+![](http://tuxemon.referata.com/w/images/anu_front.png)
+Anu is very well put together by princess-phoenix. Because it's only a medium-sized creature, it doesn't take up the whole 64 by 64 pixels, only part of it. princess-phoenix has also made some parts more detailed and other parts less detailed: for example, the legs just end in points but the face is very complex. This suits the cartoony style of Tuxemon. 
+
+![](http://tuxemon.referata.com/w/images/Hoarse-front.png)
+rsg167's Hoarse is dynamic and interesting. 
+
+![](http://tuxemon.referata.com/w/images/sumobug_front.png)
+tamashihoshi's Sumobug is cute, well-proportioned and takes a concept - a sumo wrestler insect - to its natural conclusion.
+
+![](http://tuxemon.referata.com/w/images/dracune.png)
+Spalding004's Dracune is the cocoon of a blood-sucking butterfly, so of course it looks like a vampire hanging upside with its cloak wrapped around it! A very clever design. 
+
+![](http://tuxemon.referata.com/w/images/wooden-donkey-front-alt.png)
+Leo's unnamed wooden donkey looks adorable, and has a lovely mix of colours. The leaf hat is a nice touch!
+
+
 #### Tutorials
 My preferred tutorial is:
 
@@ -161,6 +187,15 @@ Generally, sel-out is not necessary for an image this size. A uniform almost-bla
 The light source, if one exists, should be by the top-left.
 
 Typically, the face is drawn as if the creature were facing directly ahead, but the same angle that is used in the sprites (facing the left of the viewer) is also acceptable. 
+
+#### Examples
+![](http://tuxemon.referata.com/w/images/sumoworm_face_1.png) ![](http://tuxemon.referata.com/w/images/sumoworm_face_2.png)
+
+tamashihoshi's face sprites for the unnamed prevolution of Sumobug is my favourite. It is an iconic face, with an obvious but appealing motion (the chomping of the mandibles) and the shading is really nice. 
+
+![](http://tuxemon.referata.com/w/images/dandicub_face.png) ![](http://tuxemon.referata.com/w/images/dandicub_face_2.png)
+
+Face sprites don't have to be elaborate. Here, the animation is just moving one pixel up and then one pixel down, to reflect the bobbing motion of the floating Dandicub. 
 
 ## Rules ##
 
