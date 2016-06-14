@@ -172,6 +172,7 @@ Other good ones include:
 * [blazeknight-94's](http://blazeknight-94.deviantart.com/art/Fakemon-Tutorial-283276446)
 * [Dragonfly Cave includes good basic skills on outlines, shading, etc.](http://www.dragonflycave.com/recoloring.aspx)
 * [Chesu's spriting series](http://www.pokecommunity.com/showthread.php?t=176686)
+* [SirAquakip's](http://siraquakip.deviantart.com/art/Spriting-Tutorial-SirAquakip-401222417?q=favby%3Athefirebreather%2F12505205&qo=23)
 
 ### Face Sprites ###
 
