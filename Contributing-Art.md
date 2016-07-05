@@ -9,6 +9,7 @@ Before submitting your artwork, be sure to read over the Tuxemon Design Guide fo
 * [Creating Creatures](creating-creatures)    
 * [Creating Tilesets](creating-tilesets)    
 * [Creating Technique Animations](creating-technique-animations)
+* [Creating Graphic Borders](creating-graphic-borders)
 
 All artwork assets contributed should adhere to the sizes listed on [this page](graphics-sizes). All graphical assets are all located under the `resources/` directory in the project. 
 
