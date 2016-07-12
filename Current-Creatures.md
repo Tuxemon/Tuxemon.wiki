@@ -37,6 +37,8 @@ Number of Creatures in the Game: 25
 
 | Name | Credits | Type | Sprites | Menu Sprites | Notes | Status
 |:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|
+| Bunny | Cavalcadeur | Type? | ![](http://home.tolokoban.org/memora/wp-content/uploads/2016/02/lambert.png) | | [From the forum.](https://forum.tuxemon.org/thread.php?id=43&p=2) | No back or menu sprites.
+| Lapinou | Cavalcadeur | Type? | ![](http://home.tolokoban.org/memora/wp-content/uploads/2016/06/lapinou.png) | | [From the forum.](https://forum.tuxemon.org/thread.php?id=43&p=2) | No back or menu sprites.
 | Araignee | Cavalcadeur | Poison | ![](http://home.tolokoban.org/memora/wp-content/uploads/2016/06/araignee.png) | | [From the forum.](https://forum.tuxemon.org/thread.php?id=43&p=2) | No back or menu sprites.
 | Math | Cavalcadeur | Type? | ![](http://home.tolokoban.org/memora/wp-content/uploads/2016/06/math.png) | | [From the forum.](https://forum.tuxemon.org/thread.php?id=43&p=2) | No back or menu sprites.
 | Hoarse, Hoarseleg (deprecated), Equill, Hoarseshoo | rsg167 | | ![](http://i.imgur.com/4BlQlAf.png) ![](http://i.imgur.com/XuqzvRx.png) ![](http://i.imgur.com/NYlNmnP.png) ![](http://i.imgur.com/y1E1oa9.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=48) Hoarse evolves into Equill, Equill into Hoarseshoo. | No back sprite
