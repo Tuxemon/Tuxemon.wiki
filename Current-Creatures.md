@@ -37,6 +37,7 @@ Number of Creatures in the Game: 25
 
 | Name | Credits | Type | Sprites | Menu Sprites | Notes | Status
 |:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|
+| Aardart (http://tuxemon.referata.com/wiki/Aardart) | Magic-Purple-Hermit | Earth | ![](http://tuxemon.referata.com/w/images/aardorn_64px.png) ![] (http://tuxemon.referata.com/w/images/aardorn_64.png)| | [From DeviantArt.](http://magic-purple-hermit.deviantart.com/art/Aardvark-Fakemon-155672307) | No complete menu sprites. It keeps count of every ant it has eaten, and celebrates significant numbers.
 | Bunny | Cavalcadeur | Type? | ![](http://home.tolokoban.org/memora/wp-content/uploads/2016/02/lambert.png) | | [From the forum.](https://forum.tuxemon.org/thread.php?id=43&p=2) | No back or menu sprites.
 | Lapinou | Cavalcadeur | Type? | ![](http://home.tolokoban.org/memora/wp-content/uploads/2016/06/lapinou.png) | | [From the forum.](https://forum.tuxemon.org/thread.php?id=43&p=2) | No back or menu sprites.
 | Araignee | Cavalcadeur | Poison | ![](http://home.tolokoban.org/memora/wp-content/uploads/2016/06/araignee.png) | | [From the forum.](https://forum.tuxemon.org/thread.php?id=43&p=2) | No back or menu sprites.
