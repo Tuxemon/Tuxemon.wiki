@@ -9,6 +9,7 @@
 * [Maps](creating-maps)
 * [Quests/Events](map-editor-events)
 * [Tilesets](creating-tilesets)
+* [Translations](Translations)
 * [Creatures](creating-creatures)
 * [Items](creating-items)
 * [Techniques](creating-techniques)
