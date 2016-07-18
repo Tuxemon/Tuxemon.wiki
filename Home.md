@@ -14,6 +14,7 @@ http://docs.tuxemon.org/
 * [Maps](creating-maps) - the world the player walks around in
 * [Quests/Events](map-editor-events) - the events and stories that take place in the game
 * [Tilesets](creating-tilesets) - the tiles used to create maps
+* [Translations](Translations)
 * [Creatures](creating-creatures)
 * [Items](creating-items)
 * [Techniques](creating-techniques)
