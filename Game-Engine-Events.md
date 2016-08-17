@@ -15,7 +15,7 @@ class SomeState(state.State):
    def process_event(self, event):
 
       # Handle text input events.
-      # This input is used after a player has used the input state and inputted some text.
+      # The INPUT_EVENT is used after a player has used the input state.
       if event.type == GAME_EVENT and event.event_type == INPUT_EVENT:
          # do something with the text
          print(event.text)
