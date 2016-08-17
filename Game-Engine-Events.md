@@ -1,7 +1,7 @@
 Game Engine Events
 ==================
 
-Game engine events are used byt the Tuxemon game engine to handle some high level input operations.  Currently, just keyboard input is implemented, but in the future more uses can be used.
+Game engine events are used by the Tuxemon game engine to handle some high level input operations.  Currently, just keyboard input is implemented, but in the future more uses can be used.
 
 Game Engine Events (GME) are used like pygame events, and are found in the pygame event queue.  To test for them in a game state, follow the sample code below:
 
@@ -24,4 +24,4 @@ class SomeState(state.State):
 
 These are the implemented GMEs:
 
-- INPUT_EVENT
+- `INPUT_EVENT`
