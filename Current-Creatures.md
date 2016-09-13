@@ -37,6 +37,7 @@ Number of Creatures in the Game: 25
 
 | Name | Credits | Type | Sprites | Menu Sprites | Notes | Status
 |:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|
+| [Squabbit] | NikitaKurylev | Normal | ![](https://i.imgsafe.org/49eb24d94c.png) ![] (https://i.imgsafe.org/49eb2637e5.png)| ![] (https://i.imgsafe.org/49eb30e6ae.png) ![] (https://i.imgsafe.org/49eb3c5485.png) | [From the forum] (https://forum.tuxemon.org/thread.php?id=72&p=2) |
 | [Snio] | tamashihoshi | Wood | ![](http://i.imgur.com/sCEzF5W.png) ![] (http://i.imgur.com/1EYmQJy.png)| ![] (http://i.imgur.com/z4PDJXH.png) ![] (http://i.imgur.com/YnbHVhL.png) | [From the forum] (https://forum.tuxemon.org/thread.php?id=74&p=3) |
 | [Masksnake] | tamashihoshi | Fire | ![](http://i.imgur.com/V1HR1eB.png) ![] (http://i.imgur.com/dzqP1FH.png)| ![] (http://i.imgur.com/ydViY2N.png) ![] (http://i.imgur.com/6OyW1G7.png) | [From the forum] (https://forum.tuxemon.org/thread.php?id=74&p=3) |
 | [Firomenis] (http://tuxemon.referata.com/wiki/Firomenis) | princess-phoenix | Fire | ![](http://tuxemon.referata.com/w/images/firomenis_front_64px.png)| | [From DeviantArt.](http://princess-phoenix.deviantart.com/art/Firomenis-340145234) | No back or complete menu sprites.
