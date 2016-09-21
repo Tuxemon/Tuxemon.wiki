@@ -37,7 +37,7 @@ Number of Creatures in the Game: 25
 
 | Name | Credits | Type | Sprites | Menu Sprites | Notes | Status
 |:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|
-| [Embazook] (Embazook) | Leo, josepharaoh99 | Fire | ![](http://i.imgur.com/HUbYs4G.png)  | ![] [From the Forum.](https://forum.tuxemon.org/thread.php?id=101&p=2) | 
+| [Embazook] (Embazook) | Leo, josepharaoh99 | Fire | ![](http://i.imgur.com/HUbYs4G.png)  | | [From the Forum.](https://forum.tuxemon.org/thread.php?id=101&p=2) | 
 | [Flambear] (http://tuxemon.referata.com/wiki/Flambear) | Spalding004 | Fire | ![](http://tuxemon.referata.com/w/images/flambear.png) ![] (http://tuxemon.referata.com/w/images/flambear_3.png) | ![] (http://i.imgur.com/gxktJF8.png) ![] (http://i.imgur.com/eIrKq2Y.png) ![] (http://i.imgur.com/EftNLcv.gif) | [From DeviantArt.](http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685) | 
 | [Bursa] (http://tuxemon.referata.com/wiki/Bursa) | Spalding004 | Fire | ![](http://tuxemon.referata.com/w/images/bursa.png) ![] (http://tuxemon.referata.com/w/images/bursa_3.png) | ![] (http://i.imgur.com/TMYOoZg.png) ![] (http://i.imgur.com/C8Mv6Jp.png) ![] (http://i.imgur.com/4lACUMT.gif) | [From DeviantArt.](http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685) | 
 | Tikorch | Spalding004 | Fire | ![](http://tuxemon.referata.com/w/images/tikorch.png) ![] (http://tuxemon.referata.com/w/images/backs2.png) | ![] (https://wiki.tuxemon.org/images/1/15/Tikorch_face_1.png) ![] (https://wiki.tuxemon.org/images/8/8f/Tikorch_face_2.png) | [From Deviantart.](http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685) | No second menu sprite
