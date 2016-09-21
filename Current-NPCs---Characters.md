@@ -1,4 +1,4 @@
-## Current NPCs
+## Current NPCs / Characters
 
 Number of NPCs in game: 8
 
