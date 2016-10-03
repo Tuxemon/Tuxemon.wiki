@@ -28,7 +28,7 @@
 * [Items](current-items)
 * [Techniques](techniques)
 * [Creatures](Current-Creatures)
-* [NPCs, Characters](Current-NPCs, Characters)
+* [NPCs](Current-NPCs, Characters)
 
 # Development
 
