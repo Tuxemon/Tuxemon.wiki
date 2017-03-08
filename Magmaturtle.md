@@ -12,11 +12,17 @@
 | Type 2 | [Earth](Earth-Type)
 | Weight | ##
 
-## Sprites
+## Old Sprites
 
 | Front | Back | Menu
 |:------|:-----|:-----|
 | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/development/tuxemon/resources/gfx/sprites/battle/magmaturtle-front.png) | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/development/tuxemon/resources/gfx/sprites/battle/magmaturtle-back.png) | ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/development/tuxemon/resources/gfx/sprites/battle/magmaturtle-menu01.png) ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/development/tuxemon/resources/gfx/sprites/battle/magmaturtle-menu02.png)
+
+## New Sprites
+
+| Front | Back | Menu
+|:------|:-----|:-----|
+| ![](https://raw.githubusercontent.com/Tuxemon/Tuxemon/development/tuxemon/resources/gfx/sprites/battle/magmaturtle-front.png) | ![](https://wiki.tuxemon.org/images/2/29/Magmaturtle_back.png) | ![](https://wiki.tuxemon.org/images/8/82/Magmaturtle_face_1.png) ![](https://wiki.tuxemon.org/images/1/14/Magmaturtle_face_2.png)
 
 ## Game Locations
 
