@@ -66,6 +66,6 @@ Number of Creatures in the Game: 25
 | Ghosteeth | tamashihoshi | Metal | ![](http://i.imgur.com/ovpFK7A.png) ![](http://i.imgur.com/lR8FURn.png) | ![](http://i.imgur.com/9IaBHYf.png) ![](http://i.imgur.com/QRximra.png) | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=74) | 
 | Maloch | Chris Sakkas | Wood | ![](http://faow.referata.com/w/images/Sprite-0001.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?id=65) | Second evolution of Lambert.
 | Dandicub | Chris Sakkas | Wood | ![](http://faow.referata.com/w/images/Dandycub_2.png) | | [From the forum.](https://forum.tuxemon.org/viewtopic.php?pid=472#p472) | Prevolution of Dandy Lion
-| Island Whale | Leo | Water | ![](http://i.imgur.com/dLnaisE.jpg) | | [From the forum.](https://forum.tuxemon.org/thread.php?id=101#p) | No sprites
+| Island Whale | Leo, Sanglorian | Water | ![](https://wiki.tuxemon.org/images/9/9f/10_by_levaine-dabti5x.png) | | [From the forum.](https://forum.tuxemon.org/thread.php?id=101#p) | No back or menu sprites.
 | Bugnin | Leo, tamashihoshi, Cavalcadeur, josepharaoh99 | Poison | ![](http://i.imgur.com/8II7GHj.png) ![] (http://i.imgur.com/g5FFjo0.png) | ![] (http://i.imgur.com/7O6qPJr.png) ![] (http://i.imgur.com/7OiMbyv.png)| | [From the forum.](https://forum.tuxemon.org/thread.php?id=101#p) | No back or menu sprites
 | Wood Donkey | Leo, Cavalcadeur | Wood | ![](http://i.imgur.com/qBVFTGx.png) | | [From the forum.](https://forum.tuxemon.org/thread.php?id=101#p) | No back or menu sprites
