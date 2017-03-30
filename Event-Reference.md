@@ -399,20 +399,6 @@ Deprecated. Use [dialog](#dialog)
 
 ## translated_dialog_chain
 Deprecated. Use [translated_dialog](#translated_dialog)
-Opens a chain of dialogs with translated text for a given key found in `resources/db/locale/<locale>.json`. Optional variable replacement will also be translated if the value is a key in the locale file. For line breaks, use the `\n` character. To end a chain of dialog, you **must** have the `${{end}}` special keyword as its own action. You may also use special variables in dialog events. Here is a list of available variables:
-    
-* `${{name}}` - The current player's name.
-
-**Parameters**  
-`dialog_key`: The translated text for a given key found in `resources/db/locale/<locale>.json` to display in a dialog window.    
-`parameters`: Optional comma-separated `var=value` parameters to replace variables in the translation text. The `value` can either be text or a key found in `resources/db/locale/<locale>.json`.
-
-**Examples**  
-`translated_dialog_chain received_x,name=a brand new car!`  
-`translated_dialog_chain received_x,name=item_potion`  
-`translated_dialog_chain combat_fainted,name=${{name}}`  
-`translated_dialog_chain combat_opponent_call_tuxemon,user=${{name}},name=some guy`  
-`translated_dialog_chain ${{end}}`  
 
 
 ## screen_transition
