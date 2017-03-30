@@ -6,6 +6,7 @@
     * [player_facing](#player_facing)
     * [player_facing_tile](#player_facing_tile)
     * [player_moved](#player_moved)
+    * [has_monster](#has_monster)
     * [inventory_contains](#inventory_contains)
     * [combat_started](#combat_started)
     * [button_pressed](#button_pressed)
@@ -43,6 +44,7 @@
     * [pathfind](#pathfind)
     * [start_battle](#start_battle)
     * [add_monster](#add_monster)
+    * [remove_monster](#remove_monster)
     * [random_encounter](#random_encounter)
     * [play_map_animation](#play_map_animation)
 
@@ -107,6 +109,16 @@ Checks to see if the player has just moved. If the player is standing still, thi
 **Examples**  
 `is player_moved`  
 `not player_moved`
+
+
+## has_monster
+Checks to see the player is has a monster in his party.
+
+**Parameters**  
+`monser_slug`: The slug of the monster to check for.
+
+**Examples**  
+`is has_monster txmn_pigabyte`
 
 
 ## inventory_contains
@@ -528,7 +540,17 @@ Add the specified monster to the player's party.
 `monster_lvl`: The level of the monster to start at.
 
 **Examples**  
-`add_monster Fruitera,10`
+`add_monster txmn_fruitera,10`
+
+
+## remove_monster
+Removes the specified monster to the player's party.
+
+**Parameters**  
+`monster_slug`: The slug of the monster to add as defined in the monster JSON under `resources/db/monster`.  
+
+**Examples**  
+`remove_monster txmn_fruitera`
 
 
 ## random_encounter
