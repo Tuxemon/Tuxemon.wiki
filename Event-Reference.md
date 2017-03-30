@@ -34,6 +34,8 @@
     * [translated_dialog](#translated_dialog)
     * [dialog_chain](#dialog_chain)
     * [translated_dialog_chain](#translated_dialog_chain)
+    * [dialog_choice](#dialog_choice)
+    * [translated_dialog_choice](#translated_dialog_choice)
     * [screen_transition](#screen_transition)
     * [create_npc](#create_npc)
     * [remove_npc](#remove_npc)
@@ -399,6 +401,28 @@ Deprecated. Use [dialog](#dialog)
 
 ## translated_dialog_chain
 Deprecated. Use [translated_dialog](#translated_dialog)
+
+
+## dialog_choice
+Asks the player to select a choice.
+
+**Parameters**  
+`choices`: The possible choices separated by colons.
+`variable`: The variable to store the answer.
+
+**Examples**  
+`dialog_choice Yes:No:Maybe,myvariable`  
+
+
+## translated_dialog_choice
+Asks the player to select a choice. The translations for the text are looked up based on a given key.
+
+**Parameters**  
+`choice_keys`: Keys to reference translated text choices separated by colons.
+`variable`: The variable to store the answer which will be the key for the translated text.
+
+**Examples**  
+`dialog_choice yes:no,myvariable`  
 
 
 ## screen_transition
