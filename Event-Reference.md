@@ -365,7 +365,7 @@ Fades out music over `x` seconds.
 
 
 ## dialog
-Opens the dialog box with provided text. For line breaks, use the `\n` character. You may also use special variables in dialog events. Here is a list of available variables:
+Opens the dialog box with provided text. For line breaks, use the `\n` character. You may also use special variables in dialog events. If you have multiple dialog commands they will display sequentially. Using `${{end}}` does nothing as it used to denote the end of a dialog chain. Here is a list of available variables:
     
 * `${{name}}` - The current player's name.
 
@@ -378,7 +378,7 @@ Opens the dialog box with provided text. For line breaks, use the `\n` character
 
 
 ## translated_dialog
-Opens the dialog box with translated text for a given key found in `resources/db/locale/<locale>.json`. Optional variable replacement will also be translated if the value is a key in the locale file. For line breaks, use the `\n` character. You may also use special variables in dialog events. Here is a list of available variables:
+Opens the dialog box with translated text for a given key found in `resources/db/locale/<locale>.json`. Optional variable replacement will also be translated if the value is a key in the locale file. For line breaks, use the `\n` character. If you have multiple translated_dialog commands they will display sequentially. Using `${{end}}` does nothing as it used to denote the end of a dialog chain. You may also use special variables in dialog events. Here is a list of available variables:
     
 * `${{name}}` - The current player's name.
 
@@ -394,20 +394,11 @@ Opens the dialog box with translated text for a given key found in `resources/db
 
 
 ## dialog_chain
-Opens a chain of dialog with provided text. For line breaks, use the `\n` character. To end a chain of dialog, you **must** have the `${{end}}` special keyword as its own action. You may also use special variables in dialog events. Here is a list of available variables:
-    
-* `${{name}}` - The current player's name.
-
-**Parameters**  
-`text`: The text to display in a dialog window.
-
-**Examples**  
-`dialog_chain Red:\n This is some dialog!`  
-`dialog_chain ${{name}}:\n Hello there! \nHow are you?`  
-`dialog_chain ${{end}}`    
+Deprecated. Use [dialog](#dialog)
 
 
 ## translated_dialog_chain
+Deprecated. Use [translated_dialog](#translated_dialog)
 Opens a chain of dialogs with translated text for a given key found in `resources/db/locale/<locale>.json`. Optional variable replacement will also be translated if the value is a key in the locale file. For line breaks, use the `\n` character. To end a chain of dialog, you **must** have the `${{end}}` special keyword as its own action. You may also use special variables in dialog events. Here is a list of available variables:
     
 * `${{name}}` - The current player's name.
