@@ -21,8 +21,10 @@ Events are defined in an **"Object Layer"**. Click on the **"Objects"** tab and 
 
 ![](http://www.tuxemon.org/images/wiki/tutorial/map-tutorial11.png)
 
+You create an event by adding an object on the "Events" layer and specifying it's type using a TMX map editor like [Tiled](http://www.mapeditor.org/). There are three types of events in Tuxemon: "init", "event", and "interact". Init types only run once when the map is loaded. Event types run every event loop. Interact types run when a player is next to a location with the event and presses the action button.
+
 ## Event Conditions
-You can create an event condition by adding an object with a type of "event" to an object layer using a TMX map editor like [Tiled](http://www.mapeditor.org/). After creating an event, add a custom property and name it "**cond1**". You can have any number of conditions tied to a single event.
+Event conditions can be defined within a map editor such as [Tiled](http://www.mapeditor.org/). After creating an event, add a custom property and name it "**cond1**". You can have any number of conditions tied to a single event.
 
 Each condition property's values are formatted in the following way separated by spaces:
 
