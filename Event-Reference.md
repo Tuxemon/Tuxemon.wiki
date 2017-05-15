@@ -48,6 +48,7 @@
     * [random_encounter](#random_encounter)
     * [play_map_animation](#play_map_animation)
     * [wait_for_input](#wait_for_input)
+    * [wait_for_secs](#wait_for_secs)
 
 # Introduction
 
