@@ -47,6 +47,7 @@
     * [remove_monster](#remove_monster)
     * [random_encounter](#random_encounter)
     * [play_map_animation](#play_map_animation)
+    * [wait_for_input](#wait_for_input)
 
 # Introduction
 
@@ -611,4 +612,25 @@ Plays an animation on the map. The `position` parameter can also be `player` if 
 `play_map_animation grass,0.1,noloop,player`  
 `play_map_animation sign01,0.4,loop,33,10`
 
+
+## wait_for_input
+Pauses execution of all events until the given input is received.
+
+**Parameters**  
+`input: The pygame input to wait for.  
+
+**Examples**  
+`wait_for_input K_RETURN`  
+`wait_for_input K_Q`
+
+
+## wait_for_secs
+Pauses execution of all events for the given amount of time in seconds.
+
+**Parameters**  
+`seconds: The amount of time in seconds to wait for.  
+
+**Examples**  
+`wait_for_secs 2.0`  
+`wait_for_secs 5.2`
 
