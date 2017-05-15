@@ -618,7 +618,7 @@ Plays an animation on the map. The `position` parameter can also be `player` if 
 Pauses execution of all events until the given input is received.
 
 **Parameters**  
-`input: The pygame input to wait for.  
+`input`: The pygame input to wait for.  
 
 **Examples**  
 `wait_for_input K_RETURN`  
@@ -629,7 +629,7 @@ Pauses execution of all events until the given input is received.
 Pauses execution of all events for the given amount of time in seconds.
 
 **Parameters**  
-`seconds: The amount of time in seconds to wait for.  
+`seconds`: The amount of time in seconds to wait for.  
 
 **Examples**  
 `wait_for_secs 2.0`  
