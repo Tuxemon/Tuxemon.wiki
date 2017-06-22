@@ -28,7 +28,7 @@
 * [Items](current-items)
 * [Techniques](techniques)
 * [Creatures](Current-Creatures)
-* [NPCs](Current-NPCs, Characters)
+* [NPCs](Current-NPCs)
 
 # Development
 
@@ -36,6 +36,7 @@
 * [Roadmap](roadmap)
 * [Game Data](Game-Data)
 * [Game Engine Events](game-engine-events)
+* [Event Reference](event-reference)
 * [Debug Console](Tuxemon-Debug-Console)
 * [Translations](Translations)
 
