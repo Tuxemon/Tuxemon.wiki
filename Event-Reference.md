@@ -291,7 +291,7 @@ Teleports the player to a given position on a map with a screen transition over 
 Executes the actions from another event, ignoring its conditions. This can be especially useful for scenarios where you might need multiple sets of conditions that could be true, such as executing an action when the player is at a certain position OR has a certain item in their inventory.
 
 **Parameters**  
-`event_id`: The id of the event whos actions should be executed.  
+`event_id`: The id of the event whose actions should be executed.  
 
 **Examples**   
 `call_event 11`    
@@ -514,7 +514,7 @@ Here is an example NPC file:
             "name": "Snowball", 
             "special_attack": 9, 
             "level": 5, 
-            "monster_id": 1, 
+            "monster_slug": 1, 
             "hp": 50, 
             "speed": 7, 
             "special_defense": 7,
@@ -528,10 +528,10 @@ Here is an example NPC file:
 ```
 
 **Parameters**  
-`npc_id`: The NPC's ID as defined in the NPC's JSON file in `resources/db/npc`.
+`npc_slug`: The NPC's slug as defined in the NPC's JSON file in `resources/db/npc`.
 
 **Examples**  
-`start_battle 1`
+`start_battle npc_maple`
 
 
 ## add_monster
@@ -566,7 +566,7 @@ Here is an example encounter file:
     "id": 1, 
     "monsters": [
         {
-            "monster_id": 1, 
+            "monster_slug": "txmn_bigfin", 
             "encounter_rate": 10, 
             "level_range": [
                 1, 
@@ -574,7 +574,7 @@ Here is an example encounter file:
             ]
         },
         {
-            "monster_id": 4, 
+            "monster_slug": "txmn_dandylion", 
             "encounter_rate": 10, 
             "level_range": [
                 1, 
@@ -582,7 +582,7 @@ Here is an example encounter file:
             ]
         },
         {
-            "monster_id": 2, 
+            "monster_slug": "txmn_tux", 
             "encounter_rate": 10, 
             "level_range": [
                 1, 
