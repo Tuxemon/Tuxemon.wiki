@@ -4,7 +4,7 @@ Here is the layout of the encounter data structure with descriptions of each col
 
 | Name                 | Description                  |
 | -------------------- | :----------------------------|
-| `id`                 | The monster encounter group id. You can specify this id as an event in a map file to allow random battles of monsters in this encounter group. |
+| `stub`                 | The monster encounter group id. You can specify this id as an event in a map file to allow random battles of monsters in this encounter group. |
 | `monster_id`         | The id of the monster from the [monster database](monster-table) that can be encountered. |
 | `encounter_rate`     | The rate at which you will encounter this monster where the chance of encounter is 1/x. |
 | `level_range`        | A hyphen-separated value of levels that the encountered monster will be. E.g. 5-10. |
@@ -15,7 +15,7 @@ Here is the layout of the encounter data structure with descriptions of each col
 
 ```json
 {
-    "id": 1, 
+    "stub": 1, 
     "monsters": [
         {
             "monster_id": 1, 
