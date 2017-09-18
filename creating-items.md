@@ -1,1 +1,1 @@
-[https://wiki.tuxemon.org/index.php?title=Creating_Items Creating Items]
+[Creating Items](https://wiki.tuxemon.org/index.php?title=Creating_Items)
