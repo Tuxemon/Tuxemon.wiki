@@ -3,6 +3,8 @@ http://docs.tuxemon.org/
 
 ![Keyboard scrolling](http://tuxemon.org/images/tuxemon_logo.png)
 
+This wiki has some legacy information. The rest has been transferred to the new wiki, [wiki.tuxemon.org](http://wiki.tuxemon.org/).
+
 # Game
 
 #### Lore
