@@ -6,7 +6,7 @@ Tuxemon comes with command line that you can use for debugging purposes. The Tux
 Enabling the CLI
 ------------
 
-To enable to Tuxemon command line, edit the ``` tuxemon.cfg``` configuration file with a text editor and change ```cli_enabled``` to ```1```.
+To enable to Tuxemon command line, edit the ``` ~/.tuxemon/tuxemon.cfg``` configuration file with a text editor and change ```cli_enabled``` to ```1```.
 
 After enabling the CLI, run Tuxemon from the command line:
 
